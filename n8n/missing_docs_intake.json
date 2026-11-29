@@ -1,0 +1,27 @@
+{
+  "name": "Missing-Docs Agent: intake to approved chase (SCAFFOLD, untested in n8n)",
+  "nodes": [
+    {"parameters": {"httpMethod": "POST", "path": "client-docs", "responseMode": "onReceived"},
+     "name": "Documents arrived (webhook)", "type": "n8n-nodes-base.webhook", "typeVersion": 1, "position": [200, 300],
+     "notes": "Body: {\"client_dir\": \"data/synthetic_clients/vat02\"}. In production this is fed by an email/upload trigger. Synthetic data only."},
+    {"parameters": {"command": "=cd /path/to/missing-docs-agent && python src/pipeline.py {{ $json.body.client_dir }} --provider gemini,gemini_backup,groq"},
+     "name": "Extract + checklist + draft (pipeline.py)", "type": "n8n-nodes-base.executeCommand", "typeVersion": 1, "position": [460, 300],
+     "notes": "Set GEMINI_API_KEY / GEMINI_API_KEY_BACKUP / GROQ_API_KEY as n8n credentials or env. Prints JSON with chase_status."},
+    {"parameters": {"conditions": {"string": [{"value1": "={{ JSON.parse($json.stdout).chase_status }}", "operation": "equal", "value2": "awaiting_human_approval"}]}},
+     "name": "Anything missing?", "type": "n8n-nodes-base.if", "typeVersion": 1, "position": [720, 300]},
+    {"parameters": {"resume": "webhook", "options": {}},
+     "name": "Wait for human approve/reject", "type": "n8n-nodes-base.wait", "typeVersion": 1, "position": [980, 220],
+     "notes": "HUMAN GATE. The accountant opens the dashboard, reviews the draft, clicks Approve or Reject, which calls this resume URL."},
+    {"parameters": {"command": "=cd /path/to/missing-docs-agent && python src/approve.py {{ JSON.parse($('Extract + checklist + draft (pipeline.py)').item.json.stdout).client_id }} --user {{ $json.query.user }}"},
+     "name": "Record approval (writes outbox, no send)", "type": "n8n-nodes-base.executeCommand", "typeVersion": 1, "position": [1240, 220],
+     "notes": "Writes outbox/<id>.json marked READY_FOR_HUMAN_SEND and schedules day 3/7/14 reminders. Sending stays a manual step."},
+    {"parameters": {}, "name": "Nothing to chase (end)", "type": "n8n-nodes-base.noOp", "typeVersion": 1, "position": [980, 400]}
+  ],
+  "connections": {
+    "Documents arrived (webhook)": {"main": [[{"node": "Extract + checklist + draft (pipeline.py)", "type": "main", "index": 0}]]},
+    "Extract + checklist + draft (pipeline.py)": {"main": [[{"node": "Anything missing?", "type": "main", "index": 0}]]},
+    "Anything missing?": {"main": [[{"node": "Wait for human approve/reject", "type": "main", "index": 0}], [{"node": "Nothing to chase (end)", "type": "main", "index": 0}]]},
+    "Wait for human approve/reject": {"main": [[{"node": "Record approval (writes outbox, no send)", "type": "main", "index": 0}]]}
+  },
+  "settings": {"executionOrder": "v1"}
+}
