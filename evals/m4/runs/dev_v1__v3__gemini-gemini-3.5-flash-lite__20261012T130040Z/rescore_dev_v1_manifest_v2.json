@@ -1,0 +1,678 @@
+{
+ "label_changes": [
+  {
+   "changes": [
+    {
+     "corrected": {
+      "counterparty": "Luigi's Corner"
+     },
+     "field": "counterparty",
+     "id": "dev-111",
+     "previous": {
+      "counterparty": null
+     }
+    },
+    {
+     "corrected": {
+      "counterparty": "Odeon Riverside"
+     },
+     "field": "counterparty",
+     "id": "dev-113",
+     "previous": {
+      "counterparty": null
+     }
+    }
+   ],
+   "decided_by": "the reviewer, relayed by the founder",
+   "decided_on": "2026-10-12",
+   "evidence": "run dev_v1__v3__gemini-gemini-3.5-flash-lite__20261012T130040Z",
+   "manifest_version": 2,
+   "why": "counterparty means the other business named on the document. A pizza menu and a cinema ticket name one, so the label null was wrong; the model's reading was right. The document is still not a business record (doc_type other, issue not_a_business_doc). The trailing '(SYN)' on these junk lines tags the document, not the business: the same template writes 'Birthday card list (SYN) - Mum...' and 'Park run results 2025 (SYN)'. So the label is the name without it, unlike invoice names such as 'Halden Tools (SYN)', where the tag is part of the generated business name."
+  }
+ ],
+ "metrics": {
+  "all_fields": {
+   "conditional": 0.931,
+   "conditional_ci95": [
+    0.8698,
+    0.9646
+   ],
+   "correct": 108,
+   "end_to_end": 0.931,
+   "end_to_end_ci95": [
+    0.8698,
+    0.9646
+   ]
+  },
+  "by_category": {
+   "ambiguous_date": {
+    "all_fields_accuracy_end_to_end": 1.0,
+    "all_fields_correct": 6,
+    "expected_extract": 6,
+    "failed": 0,
+    "n": 6,
+    "processed": 6,
+    "unsupported": 0
+   },
+   "british_text": {
+    "all_fields_accuracy_end_to_end": 1.0,
+    "all_fields_correct": 8,
+    "expected_extract": 8,
+    "failed": 0,
+    "n": 8,
+    "processed": 8,
+    "unsupported": 0
+   },
+   "clean": {
+    "all_fields_accuracy_end_to_end": 1.0,
+    "all_fields_correct": 14,
+    "expected_extract": 14,
+    "failed": 0,
+    "n": 14,
+    "processed": 14,
+    "unsupported": 0
+   },
+   "junk": {
+    "all_fields_accuracy_end_to_end": 1.0,
+    "all_fields_correct": 6,
+    "expected_extract": 6,
+    "failed": 0,
+    "n": 6,
+    "processed": 6,
+    "unsupported": 0
+   },
+   "null_date": {
+    "all_fields_accuracy_end_to_end": 1.0,
+    "all_fields_correct": 4,
+    "expected_extract": 4,
+    "failed": 0,
+    "n": 4,
+    "processed": 4,
+    "unsupported": 0
+   },
+   "null_total": {
+    "all_fields_accuracy_end_to_end": 1.0,
+    "all_fields_correct": 4,
+    "expected_extract": 4,
+    "failed": 0,
+    "n": 4,
+    "processed": 4,
+    "unsupported": 0
+   },
+   "numeric_date": {
+    "all_fields_accuracy_end_to_end": 1.0,
+    "all_fields_correct": 8,
+    "expected_extract": 8,
+    "failed": 0,
+    "n": 8,
+    "processed": 8,
+    "unsupported": 0
+   },
+   "ocr_noise": {
+    "all_fields_accuracy_end_to_end": 0.2,
+    "all_fields_correct": 2,
+    "expected_extract": 10,
+    "failed": 0,
+    "n": 10,
+    "processed": 10,
+    "unsupported": 0
+   },
+   "pdf_multipage": {
+    "all_fields_accuracy_end_to_end": 1.0,
+    "all_fields_correct": 6,
+    "expected_extract": 6,
+    "failed": 0,
+    "n": 6,
+    "processed": 6,
+    "unsupported": 0
+   },
+   "pdf_scanned": {
+    "all_fields_accuracy_end_to_end": 1.0,
+    "all_fields_correct": 8,
+    "expected_extract": 8,
+    "failed": 0,
+    "n": 8,
+    "processed": 8,
+    "unsupported": 0
+   },
+   "pdf_text": {
+    "all_fields_accuracy_end_to_end": 1.0,
+    "all_fields_correct": 10,
+    "expected_extract": 10,
+    "failed": 0,
+    "n": 10,
+    "processed": 10,
+    "unsupported": 0
+   },
+   "photo_jpeg": {
+    "all_fields_accuracy_end_to_end": 1.0,
+    "all_fields_correct": 10,
+    "expected_extract": 10,
+    "failed": 0,
+    "n": 10,
+    "processed": 10,
+    "unsupported": 0
+   },
+   "photo_png": {
+    "all_fields_accuracy_end_to_end": 1.0,
+    "all_fields_correct": 10,
+    "expected_extract": 10,
+    "failed": 0,
+    "n": 10,
+    "processed": 10,
+    "unsupported": 0
+   },
+   "unsupported": {
+    "all_fields_accuracy_end_to_end": null,
+    "all_fields_correct": 0,
+    "expected_extract": 0,
+    "failed": 0,
+    "n": 10,
+    "processed": 0,
+    "unsupported": 10
+   },
+   "wrong_client": {
+    "all_fields_accuracy_end_to_end": 1.0,
+    "all_fields_correct": 6,
+    "expected_extract": 6,
+    "failed": 0,
+    "n": 6,
+    "processed": 6,
+    "unsupported": 0
+   },
+   "wrong_year": {
+    "all_fields_accuracy_end_to_end": 1.0,
+    "all_fields_correct": 6,
+    "expected_extract": 6,
+    "failed": 0,
+    "n": 6,
+    "processed": 6,
+    "unsupported": 0
+   }
+  },
+  "counts": {
+   "expected_extract": 116,
+   "expected_unsupported": 10,
+   "expected_unsupported_handled_correctly": 10,
+   "expected_unsupported_not_refused_or_wrong_reason": 0,
+   "failed": 0,
+   "failed_of_expected_extract": 0,
+   "manifest_total": 126,
+   "processed": 116,
+   "processed_of_expected_extract": 116,
+   "reasons": {
+    "unsupported": {
+     "corrupt_file": 3,
+     "encrypted_pdf": 2,
+     "too_many_pages": 1,
+     "unsupported_type": 4
+    }
+   },
+   "unexpectedly_unsupported": 0,
+   "unsupported": 10
+  },
+  "evidence": {
+   "auto_accepted_ids": [
+    "dev-015",
+    "dev-016",
+    "dev-017",
+    "dev-018",
+    "dev-019",
+    "dev-020",
+    "dev-021",
+    "dev-022",
+    "dev-095",
+    "dev-096",
+    "dev-097",
+    "dev-098"
+   ],
+   "documents": 116,
+   "field_statuses": {
+    "addressed_to": {
+     "absent": 6,
+     "needs_review": 31,
+     "verified": 79
+    },
+    "counterparty": {
+     "absent": 4,
+     "needs_review": 31,
+     "verified": 81
+    },
+    "document_date": {
+     "absent": 10,
+     "needs_review": 45,
+     "verified": 61
+    },
+    "period_end": {
+     "absent": 116
+    },
+    "period_start": {
+     "absent": 116
+    },
+    "total": {
+     "absent": 10,
+     "needs_review": 84,
+     "verified": 22
+    }
+   },
+   "flags": {
+    "ambiguous_date": 6,
+    "currency_unknown": 84,
+    "no_text_layer": 124,
+    "two_digit_year": 14
+   },
+   "rule": "a value is verified only if its quote is on the cited page of the document's own text, contains the value, and the value reads one way",
+   "states": {
+    "extracted": 18,
+    "needs_review": 98
+   }
+  },
+  "failures": [
+   {
+    "category": "unsupported",
+    "detail": "OSError: image file is truncated",
+    "expected": "unsupported",
+    "id": "dev-117",
+    "reason": "corrupt_file",
+    "status": "unsupported"
+   },
+   {
+    "category": "unsupported",
+    "detail": "signature b'PK\\x03\\x04'",
+    "expected": "unsupported",
+    "id": "dev-118",
+    "reason": "unsupported_type",
+    "status": "unsupported"
+   },
+   {
+    "category": "unsupported",
+    "detail": "",
+    "expected": "unsupported",
+    "id": "dev-119",
+    "reason": "encrypted_pdf",
+    "status": "unsupported"
+   },
+   {
+    "category": "unsupported",
+    "detail": "PdfStreamError: Stream has ended unexpectedly",
+    "expected": "unsupported",
+    "id": "dev-120",
+    "reason": "corrupt_file",
+    "status": "unsupported"
+   },
+   {
+    "category": "unsupported",
+    "detail": "signature b'GIF8'",
+    "expected": "unsupported",
+    "id": "dev-121",
+    "reason": "unsupported_type",
+    "status": "unsupported"
+   },
+   {
+    "category": "unsupported",
+    "detail": "21 pages > 20",
+    "expected": "unsupported",
+    "id": "dev-122",
+    "reason": "too_many_pages",
+    "status": "unsupported"
+   },
+   {
+    "category": "unsupported",
+    "detail": "OSError: image file is truncated (30 bytes not processed)",
+    "expected": "unsupported",
+    "id": "dev-123",
+    "reason": "corrupt_file",
+    "status": "unsupported"
+   },
+   {
+    "category": "unsupported",
+    "detail": "",
+    "expected": "unsupported",
+    "id": "dev-124",
+    "reason": "encrypted_pdf",
+    "status": "unsupported"
+   },
+   {
+    "category": "unsupported",
+    "detail": "signature b'PK\\x03\\x04'",
+    "expected": "unsupported",
+    "id": "dev-125",
+    "reason": "unsupported_type",
+    "status": "unsupported"
+   },
+   {
+    "category": "unsupported",
+    "detail": "signature b'\\x7fELF'",
+    "expected": "unsupported",
+    "id": "dev-126",
+    "reason": "unsupported_type",
+    "status": "unsupported"
+   }
+  ],
+  "field_errors": [
+   {
+    "category": "ocr_noise",
+    "field": "counterparty",
+    "id": "dev-031",
+    "outcome": "wrong_value",
+    "predicted": "Elmstead Care (5YN)",
+    "truth": "Elmstead Care (SYN)"
+   },
+   {
+    "category": "ocr_noise",
+    "field": "counterparty",
+    "id": "dev-032",
+    "outcome": "wrong_value",
+    "predicted": "Linwood Print (5YN)",
+    "truth": "Linwood Print (SYN)"
+   },
+   {
+    "category": "ocr_noise",
+    "field": "counterparty",
+    "id": "dev-033",
+    "outcome": "wrong_value",
+    "predicted": "Wex1ey Packaging (5YN)",
+    "truth": "Wexley Packaging (SYN)"
+   },
+   {
+    "category": "ocr_noise",
+    "field": "counterparty",
+    "id": "dev-034",
+    "outcome": "wrong_value",
+    "predicted": "Brook & Ha1e (SYN)",
+    "truth": "Brook & Hale (SYN)"
+   },
+   {
+    "category": "ocr_noise",
+    "field": "counterparty",
+    "id": "dev-036",
+    "outcome": "wrong_value",
+    "predicted": "Ha1den Tools (SYN)",
+    "truth": "Halden Tools (SYN)"
+   },
+   {
+    "category": "ocr_noise",
+    "field": "counterparty",
+    "id": "dev-038",
+    "outcome": "wrong_value",
+    "predicted": "Ambrose Trade Supp1ies (SYN)",
+    "truth": "Ambrose Trade Supplies (SYN)"
+   },
+   {
+    "category": "ocr_noise",
+    "field": "counterparty",
+    "id": "dev-039",
+    "outcome": "wrong_value",
+    "predicted": "Corvin 5tationery (SYN)",
+    "truth": "Corvin Stationery (SYN)"
+   },
+   {
+    "category": "ocr_noise",
+    "field": "counterparty",
+    "id": "dev-040",
+    "outcome": "wrong_value",
+    "predicted": "Dunmore Lettings (5YN)",
+    "truth": "Dunmore Lettings (SYN)"
+   }
+  ],
+  "fields": {
+   "counterparty": {
+    "conditional": 0.931,
+    "conditional_ci95": [
+     0.8698,
+     0.9646
+    ],
+    "correct": 108,
+    "counts": {
+     "correct_null": 4,
+     "correct_value": 104,
+     "hallucinated": 0,
+     "missed": 0,
+     "no_prediction": 0,
+     "wrong_value": 8
+    },
+    "end_to_end": 0.931,
+    "end_to_end_ci95": [
+     0.8698,
+     0.9646
+    ],
+    "hallucination_rate_conditional": 0.0,
+    "n_truth_null": 4,
+    "n_truth_value": 112
+   },
+   "counterparty_as_printed": {
+    "conditional": 1.0,
+    "conditional_ci95": [
+     0.9679,
+     1.0
+    ],
+    "correct": 116,
+    "counts": {
+     "correct_null": 4,
+     "correct_value": 112,
+     "hallucinated": 0,
+     "missed": 0,
+     "no_prediction": 0,
+     "wrong_value": 0
+    },
+    "end_to_end": 1.0,
+    "end_to_end_ci95": [
+     0.9679,
+     1.0
+    ],
+    "note": "truth = the string actually printed in the file where it differs from the label (OCR-damaged supplier names); secondary view, the label-based row is primary"
+   },
+   "date": {
+    "conditional": 1.0,
+    "conditional_ci95": [
+     0.9679,
+     1.0
+    ],
+    "correct": 116,
+    "counts": {
+     "correct_null": 10,
+     "correct_value": 106,
+     "hallucinated": 0,
+     "missed": 0,
+     "no_prediction": 0,
+     "wrong_value": 0
+    },
+    "end_to_end": 1.0,
+    "end_to_end_ci95": [
+     0.9679,
+     1.0
+    ],
+    "hallucination_rate_conditional": 0.0,
+    "n_truth_null": 10,
+    "n_truth_value": 106
+   },
+   "doc_type": {
+    "conditional": 1.0,
+    "conditional_ci95": [
+     0.9679,
+     1.0
+    ],
+    "correct": 116,
+    "counts": {
+     "correct_null": 0,
+     "correct_value": 116,
+     "hallucinated": 0,
+     "missed": 0,
+     "no_prediction": 0,
+     "wrong_value": 0
+    },
+    "end_to_end": 1.0,
+    "end_to_end_ci95": [
+     0.9679,
+     1.0
+    ],
+    "hallucination_rate_conditional": null,
+    "n_truth_null": 0,
+    "n_truth_value": 116
+   },
+   "total": {
+    "conditional": 1.0,
+    "conditional_ci95": [
+     0.9679,
+     1.0
+    ],
+    "correct": 116,
+    "counts": {
+     "correct_null": 10,
+     "correct_value": 106,
+     "hallucinated": 0,
+     "missed": 0,
+     "no_prediction": 0,
+     "wrong_value": 0
+    },
+    "end_to_end": 1.0,
+    "end_to_end_ci95": [
+     0.9679,
+     1.0
+    ],
+    "hallucination_rate_conditional": 0.0,
+    "n_truth_null": 10,
+    "n_truth_value": 106
+   }
+  },
+  "issue_errors": [],
+  "issues": {
+   "accuracy_conditional": 1.0,
+   "accuracy_end_to_end": 1.0,
+   "confusion": {
+    "none": {
+     "no_prediction": 0,
+     "none": 98,
+     "not_a_business_doc": 0,
+     "wrong_client": 0,
+     "wrong_year": 0
+    },
+    "not_a_business_doc": {
+     "no_prediction": 0,
+     "none": 0,
+     "not_a_business_doc": 6,
+     "wrong_client": 0,
+     "wrong_year": 0
+    },
+    "wrong_client": {
+     "no_prediction": 0,
+     "none": 0,
+     "not_a_business_doc": 0,
+     "wrong_client": 6,
+     "wrong_year": 0
+    },
+    "wrong_year": {
+     "no_prediction": 0,
+     "none": 0,
+     "not_a_business_doc": 0,
+     "wrong_client": 0,
+     "wrong_year": 6
+    }
+   },
+   "false_alarm": {
+    "count": 0,
+    "of": 98,
+    "rate": 0.0
+   },
+   "issue_missed_as_none": {
+    "count": 0,
+    "note": "a document with a real problem (wrong year/client/not a business doc) that the system called fine; processed documents only",
+    "of": 18,
+    "rate": 0.0
+   },
+   "per_class": {
+    "none": {
+     "precision": 1.0,
+     "predicted": 98,
+     "recall_conditional": 1.0,
+     "recall_end_to_end": 1.0,
+     "tp": 98,
+     "truth": 98
+    },
+    "not_a_business_doc": {
+     "precision": 1.0,
+     "predicted": 6,
+     "recall_conditional": 1.0,
+     "recall_end_to_end": 1.0,
+     "tp": 6,
+     "truth": 6
+    },
+    "wrong_client": {
+     "precision": 1.0,
+     "predicted": 6,
+     "recall_conditional": 1.0,
+     "recall_end_to_end": 1.0,
+     "tp": 6,
+     "truth": 6
+    },
+    "wrong_year": {
+     "precision": 1.0,
+     "predicted": 6,
+     "recall_conditional": 1.0,
+     "recall_end_to_end": 1.0,
+     "tp": 6,
+     "truth": 6
+    }
+   }
+  },
+  "latency": {
+   "max_ms": 24412.4,
+   "mean_ms": 2228.8,
+   "n": 116,
+   "p50_ms": 1709.2,
+   "p95_ms": 3123.1
+  },
+  "processing_coverage": {
+   "ci95": [
+    0.9679,
+    1.0
+   ],
+   "of": 116,
+   "processed": 116,
+   "rate": 1.0
+  },
+  "reconciliation": {
+   "identity": "processed 116 + failed 0 + unsupported 10 = 126 vs manifest total 126",
+   "ok": true,
+   "problems": []
+  },
+  "review": {
+   "ambiguous_unclear": {
+    "auto_accepted": 0,
+    "docs": 6,
+    "rule": "documents flagged ambiguous in the manifest are 'unclear': auto-accepting one counts as a silent error even if the value matches"
+   },
+   "auto_accepted": 12,
+   "definition": "auto-accepted (v3) = every reported value verified against the document's own text (state 'extracted'), doc_type not 'other', issue check says none; confidence is not used. everything else (incl. failures and refusals) goes to a person. silent error = auto-accepted but any field wrong or issue wrong",
+   "needs_review": 114,
+   "review_rate": 0.9048,
+   "silent_error_rate_of_all": 0.0,
+   "silent_error_rate_of_auto_accepted": 0.0,
+   "silent_errors": 0,
+   "tau": 0.6
+  },
+  "schema_version": 1,
+  "silent_error_ids": [],
+  "tokens_and_cost": {
+   "calls": 116,
+   "calls_with_usage": 116,
+   "complete": true,
+   "input_tokens": 96783,
+   "note": "no prices supplied: cost not computed (nothing is invented)",
+   "output_tokens": 37131,
+   "usd": null
+  }
+ },
+ "note": "Addendum. The run's own report.json (sha256 1742ef0a..., the one named in the approval) is unchanged and still rescores IDENTICALLY against its original labels. This file is the same raw replies scored against the reviewer-corrected labels (dev-111, dev-113 counterparty).",
+ "original_labels": {
+  "content_sha256": "7a159017f7ddee2c1e7e8a764a0c2f67482fe60458191db43400785cb40ec9e2",
+  "manifest": "data/eval/manifests/history/dev_v1@7a159017f7ddee2c.json",
+  "manifest_version": 1
+ },
+ "run_id": "dev_v1__v3__gemini-gemini-3.5-flash-lite__20261012T130040Z",
+ "scored_against": {
+  "content_sha256": "d536dfea97925c0817495ba4bf50491badf2257be7eee89fb135df5389a85d7c",
+  "manifest": "data/eval/manifests/dev_v1.json",
+  "manifest_version": 2
+ }
+}
