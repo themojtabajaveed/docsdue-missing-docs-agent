@@ -1,0 +1,11 @@
+{
+  "synthetic": true,
+  "id": "vat01",
+  "name": "Linden Interiors Ltd (SYNTHETIC)",
+  "client_type": "vat_quarterly",
+  "flags": {
+    "vat_scheme": "standard"
+  },
+  "first_period": "2026-01",
+  "months": 3
+}

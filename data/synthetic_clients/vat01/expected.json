@@ -1,0 +1,103 @@
+{
+  "synthetic": true,
+  "note": "COMPLETE",
+  "present": [
+    {
+      "file": "bank_2026-01.csv",
+      "doc_type": "bank_statement",
+      "period": "2026-01"
+    },
+    {
+      "file": "bank_2026-02.csv",
+      "doc_type": "bank_statement",
+      "period": "2026-02"
+    },
+    {
+      "file": "bank_2026-03.csv",
+      "doc_type": "bank_statement",
+      "period": "2026-03"
+    },
+    {
+      "file": "sales_invoice_01.txt",
+      "doc_type": "sales_invoice",
+      "date": "2026-01-22",
+      "total": 180.6,
+      "supplier_or_customer": "Foxley Homes (SYN)",
+      "flags": []
+    },
+    {
+      "file": "sales_invoice_02.txt",
+      "doc_type": "sales_invoice",
+      "date": "2026-03-07",
+      "total": 1470.84,
+      "supplier_or_customer": "Meridian Estates (SYN)",
+      "flags": []
+    },
+    {
+      "file": "sales_invoice_03.txt",
+      "doc_type": "sales_invoice",
+      "date": "2026-03-07",
+      "total": 1754.87,
+      "supplier_or_customer": "Penrose Cafe (SYN)",
+      "flags": []
+    },
+    {
+      "file": "sales_invoice_04.txt",
+      "doc_type": "sales_invoice",
+      "date": "2026-02-10",
+      "total": 548.8,
+      "supplier_or_customer": "Northgate Dental (SYN)",
+      "flags": []
+    },
+    {
+      "file": "sales_invoice_05.txt",
+      "doc_type": "sales_invoice",
+      "date": "2026-01-24",
+      "total": 555.63,
+      "supplier_or_customer": "Calder & Webb (SYN)",
+      "flags": []
+    },
+    {
+      "file": "purchase_invoice_01.txt",
+      "doc_type": "purchase_invoice",
+      "date": "2026-01-16",
+      "total": 1807.7,
+      "supplier_or_customer": "BT Business (SYN)",
+      "flags": []
+    },
+    {
+      "file": "purchase_invoice_02.txt",
+      "doc_type": "purchase_invoice",
+      "date": "2026-01-07",
+      "total": 1687.77,
+      "supplier_or_customer": "Costa Meeting (SYN)",
+      "flags": []
+    },
+    {
+      "file": "purchase_invoice_03.txt",
+      "doc_type": "purchase_invoice",
+      "date": "2026-02-11",
+      "total": 2201.4,
+      "supplier_or_customer": "Toolstation (SYN)",
+      "flags": []
+    },
+    {
+      "file": "purchase_invoice_04.txt",
+      "doc_type": "purchase_invoice",
+      "date": "2026-02-21",
+      "total": 950.75,
+      "supplier_or_customer": "Toolstation (SYN)",
+      "flags": []
+    },
+    {
+      "file": "purchase_invoice_05.txt",
+      "doc_type": "purchase_invoice",
+      "date": "2026-02-17",
+      "total": 781.71,
+      "supplier_or_customer": "Adobe Subscription (SYN)",
+      "flags": []
+    }
+  ],
+  "expected_missing": [],
+  "status": "complete"
+}
