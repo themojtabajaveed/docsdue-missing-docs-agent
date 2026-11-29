@@ -1,0 +1,10 @@
+__pycache__/
+.env
+*.key
+data/rendered/
+outbox/
+outputs/
+
+# Local Python virtual environment
+.venv
+.hypothesis/

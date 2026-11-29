@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest
+playwright==1.56.0   # dev only: browser tests of the client upload page (uses the pre-installed Chromium; no browser download)
+hypothesis==6.140.2  # dev only: property tests of date and amount normalisation (M4)

@@ -1,0 +1,5 @@
+# The public demo site's runtime packages only (M10). Pinned to the versions in requirements-dev.lock; compiled with hashes into requirements-public.txt by:
+#   uv pip compile requirements-public.in --python-version 3.12 --python-platform linux --generate-hashes -c <(grep -oE '^[A-Za-z0-9_.-]+==[^ ]+' requirements-dev.lock) -o requirements-public.txt
+fastapi==0.143.0
+uvicorn==0.54.0
+psycopg2-binary==2.9.13
