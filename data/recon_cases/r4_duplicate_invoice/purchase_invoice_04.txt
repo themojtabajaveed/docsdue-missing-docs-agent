@@ -1,0 +1,5 @@
+*** SYNTHETIC ***
+PURCHASE INVOICE
+Date: 2026-01-20
+Supplier: Adobe Subscription (SYN)
+Total GBP: 895.28

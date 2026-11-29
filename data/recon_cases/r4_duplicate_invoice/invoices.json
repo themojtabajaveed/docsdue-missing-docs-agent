@@ -1,0 +1,44 @@
+[
+  {
+    "file": "sales_invoice_01.txt",
+    "doc_type": "sales_invoice",
+    "date": "2026-03-01",
+    "total": 596.67,
+    "counterparty": "Meridian Estates (SYN)"
+  },
+  {
+    "file": "sales_invoice_01_copy.txt",
+    "doc_type": "sales_invoice",
+    "date": "2026-03-01",
+    "total": 596.67,
+    "counterparty": "Meridian Estates (SYN)"
+  },
+  {
+    "file": "purchase_invoice_02.txt",
+    "doc_type": "purchase_invoice",
+    "date": "2026-02-15",
+    "total": 988.62,
+    "counterparty": "BT Business (SYN)"
+  },
+  {
+    "file": "sales_invoice_03.txt",
+    "doc_type": "sales_invoice",
+    "date": "2026-02-10",
+    "total": 256.75,
+    "counterparty": "Calder & Webb (SYN)"
+  },
+  {
+    "file": "purchase_invoice_04.txt",
+    "doc_type": "purchase_invoice",
+    "date": "2026-01-20",
+    "total": 895.28,
+    "counterparty": "Adobe Subscription (SYN)"
+  },
+  {
+    "file": "sales_invoice_05.txt",
+    "doc_type": "sales_invoice",
+    "date": "2026-02-18",
+    "total": 2413.06,
+    "counterparty": "Meridian Estates (SYN)"
+  }
+]
