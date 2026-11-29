@@ -1,0 +1,75 @@
+id,path,category,why_queued,reviewer1_label,reviewer2_label,agreed_label,status
+heldout-111,data/eval/heldout_v1/111_pdf_scanned.pdf,pdf_scanned,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-112,data/eval/heldout_v1/112_pdf_scanned.pdf,pdf_scanned,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-113,data/eval/heldout_v1/113_pdf_scanned.pdf,pdf_scanned,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-114,data/eval/heldout_v1/114_pdf_scanned.pdf,pdf_scanned,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-115,data/eval/heldout_v1/115_pdf_scanned.pdf,pdf_scanned,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-116,data/eval/heldout_v1/116_pdf_scanned.pdf,pdf_scanned,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-117,data/eval/heldout_v1/117_pdf_scanned.pdf,pdf_scanned,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-118,data/eval/heldout_v1/118_pdf_scanned.pdf,pdf_scanned,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-119,data/eval/heldout_v1/119_pdf_scanned.pdf,pdf_scanned,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-120,data/eval/heldout_v1/120_pdf_scanned.pdf,pdf_scanned,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-121,data/eval/heldout_v1/121_pdf_scanned.pdf,pdf_scanned,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-122,data/eval/heldout_v1/122_pdf_scanned.pdf,pdf_scanned,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-123,data/eval/heldout_v1/123_pdf_scanned.pdf,pdf_scanned,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-124,data/eval/heldout_v1/124_pdf_scanned.pdf,pdf_scanned,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-125,data/eval/heldout_v1/125_pdf_scanned.pdf,pdf_scanned,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-126,data/eval/heldout_v1/126_pdf_scanned.pdf,pdf_scanned,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-127,data/eval/heldout_v1/127_photo_png.png,photo_png,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-128,data/eval/heldout_v1/128_photo_png.png,photo_png,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-129,data/eval/heldout_v1/129_photo_png.png,photo_png,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-130,data/eval/heldout_v1/130_photo_png.png,photo_png,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-131,data/eval/heldout_v1/131_photo_png.png,photo_png,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-132,data/eval/heldout_v1/132_photo_png.png,photo_png,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-133,data/eval/heldout_v1/133_photo_png.png,photo_png,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-134,data/eval/heldout_v1/134_photo_png.png,photo_png,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-135,data/eval/heldout_v1/135_photo_png.png,photo_png,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-136,data/eval/heldout_v1/136_photo_png.png,photo_png,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-137,data/eval/heldout_v1/137_photo_png.png,photo_png,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-138,data/eval/heldout_v1/138_photo_png.png,photo_png,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-139,data/eval/heldout_v1/139_photo_png.png,photo_png,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-140,data/eval/heldout_v1/140_photo_png.png,photo_png,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-141,data/eval/heldout_v1/141_photo_png.png,photo_png,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-142,data/eval/heldout_v1/142_photo_png.png,photo_png,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-143,data/eval/heldout_v1/143_photo_png.png,photo_png,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-144,data/eval/heldout_v1/144_photo_png.png,photo_png,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-145,data/eval/heldout_v1/145_photo_png.png,photo_png,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-146,data/eval/heldout_v1/146_photo_png.png,photo_png,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-147,data/eval/heldout_v1/147_photo_jpeg.jpg,photo_jpeg,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-148,data/eval/heldout_v1/148_photo_jpeg.jpg,photo_jpeg,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-149,data/eval/heldout_v1/149_photo_jpeg.jpg,photo_jpeg,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-150,data/eval/heldout_v1/150_photo_jpeg.jpg,photo_jpeg,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-151,data/eval/heldout_v1/151_photo_jpeg.jpg,photo_jpeg,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-152,data/eval/heldout_v1/152_photo_jpeg.jpg,photo_jpeg,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-153,data/eval/heldout_v1/153_photo_jpeg.jpg,photo_jpeg,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-154,data/eval/heldout_v1/154_photo_jpeg.jpg,photo_jpeg,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-155,data/eval/heldout_v1/155_photo_jpeg.jpg,photo_jpeg,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-156,data/eval/heldout_v1/156_photo_jpeg.jpg,photo_jpeg,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-157,data/eval/heldout_v1/157_photo_jpeg.jpg,photo_jpeg,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-158,data/eval/heldout_v1/158_photo_jpeg.jpg,photo_jpeg,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-159,data/eval/heldout_v1/159_photo_jpeg.jpg,photo_jpeg,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-160,data/eval/heldout_v1/160_photo_jpeg.jpg,photo_jpeg,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-161,data/eval/heldout_v1/161_photo_jpeg.jpg,photo_jpeg,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-162,data/eval/heldout_v1/162_photo_jpeg.jpg,photo_jpeg,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-163,data/eval/heldout_v1/163_photo_jpeg.jpg,photo_jpeg,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-164,data/eval/heldout_v1/164_photo_jpeg.jpg,photo_jpeg,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-165,data/eval/heldout_v1/165_photo_jpeg.jpg,photo_jpeg,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-166,data/eval/heldout_v1/166_photo_jpeg.jpg,photo_jpeg,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-167,data/eval/heldout_v1/167_ambiguous_date.txt,ambiguous_date,date format ambiguous (dd/mm vs mm/dd): confirm UK reading,,,,unreviewed
+heldout-168,data/eval/heldout_v1/168_ambiguous_date.txt,ambiguous_date,date format ambiguous (dd/mm vs mm/dd): confirm UK reading,,,,unreviewed
+heldout-169,data/eval/heldout_v1/169_ambiguous_date.txt,ambiguous_date,date format ambiguous (dd/mm vs mm/dd): confirm UK reading,,,,unreviewed
+heldout-170,data/eval/heldout_v1/170_ambiguous_date.txt,ambiguous_date,date format ambiguous (dd/mm vs mm/dd): confirm UK reading,,,,unreviewed
+heldout-171,data/eval/heldout_v1/171_ambiguous_date.txt,ambiguous_date,date format ambiguous (dd/mm vs mm/dd): confirm UK reading,,,,unreviewed
+heldout-172,data/eval/heldout_v1/172_ambiguous_date.txt,ambiguous_date,date format ambiguous (dd/mm vs mm/dd): confirm UK reading,,,,unreviewed
+heldout-173,data/eval/heldout_v1/173_ambiguous_date.txt,ambiguous_date,date format ambiguous (dd/mm vs mm/dd): confirm UK reading,,,,unreviewed
+heldout-174,data/eval/heldout_v1/174_ambiguous_date.txt,ambiguous_date,date format ambiguous (dd/mm vs mm/dd): confirm UK reading,,,,unreviewed
+heldout-175,data/eval/heldout_v1/175_ambiguous_date.txt,ambiguous_date,date format ambiguous (dd/mm vs mm/dd): confirm UK reading,,,,unreviewed
+heldout-176,data/eval/heldout_v1/176_ambiguous_date.txt,ambiguous_date,date format ambiguous (dd/mm vs mm/dd): confirm UK reading,,,,unreviewed
+heldout-177,data/eval/heldout_v1/177_ambiguous_date.txt,ambiguous_date,date format ambiguous (dd/mm vs mm/dd): confirm UK reading,,,,unreviewed
+heldout-178,data/eval/heldout_v1/178_ambiguous_date.txt,ambiguous_date,date format ambiguous (dd/mm vs mm/dd): confirm UK reading,,,,unreviewed
+heldout-208,data/eval/heldout_v1/208_wrong_client.png,wrong_client,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-210,data/eval/heldout_v1/210_wrong_client.png,wrong_client,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-212,data/eval/heldout_v1/212_wrong_client.png,wrong_client,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-214,data/eval/heldout_v1/214_wrong_client.png,wrong_client,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-216,data/eval/heldout_v1/216_wrong_client.png,wrong_client,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+heldout-218,data/eval/heldout_v1/218_wrong_client.png,wrong_client,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed

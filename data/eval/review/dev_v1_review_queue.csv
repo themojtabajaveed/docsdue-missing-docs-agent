@@ -1,0 +1,38 @@
+id,path,category,why_queued,reviewer1_label,reviewer2_label,agreed_label,status
+dev-057,data/eval/dev_v1/057_pdf_scanned.pdf,pdf_scanned,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+dev-058,data/eval/dev_v1/058_pdf_scanned.pdf,pdf_scanned,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+dev-059,data/eval/dev_v1/059_pdf_scanned.pdf,pdf_scanned,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+dev-060,data/eval/dev_v1/060_pdf_scanned.pdf,pdf_scanned,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+dev-061,data/eval/dev_v1/061_pdf_scanned.pdf,pdf_scanned,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+dev-062,data/eval/dev_v1/062_pdf_scanned.pdf,pdf_scanned,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+dev-063,data/eval/dev_v1/063_pdf_scanned.pdf,pdf_scanned,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+dev-064,data/eval/dev_v1/064_pdf_scanned.pdf,pdf_scanned,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+dev-065,data/eval/dev_v1/065_photo_png.png,photo_png,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+dev-066,data/eval/dev_v1/066_photo_png.png,photo_png,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+dev-067,data/eval/dev_v1/067_photo_png.png,photo_png,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+dev-068,data/eval/dev_v1/068_photo_png.png,photo_png,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+dev-069,data/eval/dev_v1/069_photo_png.png,photo_png,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+dev-070,data/eval/dev_v1/070_photo_png.png,photo_png,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+dev-071,data/eval/dev_v1/071_photo_png.png,photo_png,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+dev-072,data/eval/dev_v1/072_photo_png.png,photo_png,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+dev-073,data/eval/dev_v1/073_photo_png.png,photo_png,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+dev-074,data/eval/dev_v1/074_photo_png.png,photo_png,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+dev-075,data/eval/dev_v1/075_photo_jpeg.jpg,photo_jpeg,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+dev-076,data/eval/dev_v1/076_photo_jpeg.jpg,photo_jpeg,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+dev-077,data/eval/dev_v1/077_photo_jpeg.jpg,photo_jpeg,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+dev-078,data/eval/dev_v1/078_photo_jpeg.jpg,photo_jpeg,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+dev-079,data/eval/dev_v1/079_photo_jpeg.jpg,photo_jpeg,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+dev-080,data/eval/dev_v1/080_photo_jpeg.jpg,photo_jpeg,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+dev-081,data/eval/dev_v1/081_photo_jpeg.jpg,photo_jpeg,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+dev-082,data/eval/dev_v1/082_photo_jpeg.jpg,photo_jpeg,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+dev-083,data/eval/dev_v1/083_photo_jpeg.jpg,photo_jpeg,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+dev-084,data/eval/dev_v1/084_photo_jpeg.jpg,photo_jpeg,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+dev-085,data/eval/dev_v1/085_ambiguous_date.txt,ambiguous_date,date format ambiguous (dd/mm vs mm/dd): confirm UK reading,,,,unreviewed
+dev-086,data/eval/dev_v1/086_ambiguous_date.txt,ambiguous_date,date format ambiguous (dd/mm vs mm/dd): confirm UK reading,,,,unreviewed
+dev-087,data/eval/dev_v1/087_ambiguous_date.txt,ambiguous_date,date format ambiguous (dd/mm vs mm/dd): confirm UK reading,,,,unreviewed
+dev-088,data/eval/dev_v1/088_ambiguous_date.txt,ambiguous_date,date format ambiguous (dd/mm vs mm/dd): confirm UK reading,,,,unreviewed
+dev-089,data/eval/dev_v1/089_ambiguous_date.txt,ambiguous_date,date format ambiguous (dd/mm vs mm/dd): confirm UK reading,,,,unreviewed
+dev-090,data/eval/dev_v1/090_ambiguous_date.txt,ambiguous_date,date format ambiguous (dd/mm vs mm/dd): confirm UK reading,,,,unreviewed
+dev-106,data/eval/dev_v1/106_wrong_client.png,wrong_client,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+dev-108,data/eval/dev_v1/108_wrong_client.png,wrong_client,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
+dev-110,data/eval/dev_v1/110_wrong_client.png,wrong_client,image/scan legibility not checked by a person: confirm labels are readable,,,,unreviewed
