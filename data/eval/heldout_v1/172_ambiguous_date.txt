@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE RECEIPT
+Paid on: 03/10/25
+Supplier: Fenwick Hardware (SYN)
+Billed to: Harlow Heldout Services (SYNTHETIC)
+Line 1 ........ 574.12
+Line 2 ........ 58.37
+Amount due: 632.49 GBP

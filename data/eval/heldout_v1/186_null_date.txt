@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE INVOICE
+Invoice date: ________
+Supplier: Marlow Printers (SYN)
+Billed to: Harlow Heldout Services (SYNTHETIC)
+Line 1 ........ 475.11
+Line 2 ........ 950.19
+Grand total: 1425.30

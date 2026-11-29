@@ -1,0 +1,9 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE INVOICE
+Issued: 09/02/26
+Supplier: Jessop Packaging (SYN)
+Billed to: Harlow Heldout Services (SYNTHETIC)
+VAT No: GB 999 9999 99 (SYN)
+Line 1 ........ 300.07
+Line 2 ........ 951.78
+Amount due: 1251.85 GBP

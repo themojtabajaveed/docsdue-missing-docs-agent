@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE RECEIPT
+Date: ________
+Supplier: Nethergate Courier (SYN)
+Billed to: Harlow Heldout Services (SYNTHETIC)
+Line 1 ........ 1462.79
+Line 2 ........ 459.66
+Grand total: 1922.45

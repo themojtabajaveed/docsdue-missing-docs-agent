@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+SALES INVOICE
+Date: 03/08/25
+Customer: Rudgwick Lettings (SYN)
+Billed to: Harlow Heldout Services (SYNTHETIC)
+Line 1 ........ 624.18
+Line 2 ........ 1887.25
+Grand total: 2511.43 GBP

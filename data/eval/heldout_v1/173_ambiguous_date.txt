@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+SALES INVOICE
+Date: 04/12/25
+Customer: Pemberton & Rye (SYN)
+Billed to: Harlow Heldout Services (SYNTHETIC)
+Line 1 ........ 495.32
+Line 2 ........ 1889.50
+Total GBP: 2384.82 GBP

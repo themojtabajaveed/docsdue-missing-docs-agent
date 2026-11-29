@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE RECEIPT
+Date: 2024-11-06
+Supplier: Fenwick Hardware (SYN)
+Billed to: Harlow Heldout Services (SYNTHETIC)
+Line 1 ........ 351.53
+Line 2 ........ 283.72
+Grand total: 635.25

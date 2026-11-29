@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE INVOICE
+Invoice date: 05/06/25
+Supplier: Kilner Cloud (SYN)
+Billed to: Harlow Heldout Services (SYNTHETIC)
+Line 1 ........ 1484.10
+Line 2 ........ 1376.06
+Amount due: 2860.16 GBP

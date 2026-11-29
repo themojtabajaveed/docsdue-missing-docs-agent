@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE RECEIPT
+Date: 06/08/25
+Supplier: Marlow Printers (SYN)
+Billed to: Harlow Heldout Services (SYNTHETIC)
+Line 1 ........ 194.57
+Line 2 ........ 1881.90
+Amount due: 2076.47 GBP

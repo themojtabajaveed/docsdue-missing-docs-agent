@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+SALES INVOICE
+Date: ________
+Customer: Sandown Care (SYN)
+Billed to: Harlow Heldout Services (SYNTHETIC)
+Line 1 ........ 2112.49
+Line 2 ........ 43.71
+Grand total: 2156.20

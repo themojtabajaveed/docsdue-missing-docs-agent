@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE RECEIPT
+Paid on: 02/10/25
+Supplier: Garrow Office Supply (SYN)
+Billed to: Harlow Heldout Services (SYNTHETIC)
+Line 1 ........ 53.15
+Line 2 ........ 493.55
+Grand total: 546.70 GBP
