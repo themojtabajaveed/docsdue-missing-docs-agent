@@ -1,0 +1,6359 @@
+{
+ "client": "Harlow Heldout Services (SYNTHETIC)",
+ "content_sha256": "1f9bc4406d6788e53e3a603efe3d7d448fee858c1fa4f96236146c3aedfe28d1",
+ "docs": [
+  {
+   "bytes": 217,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-001",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Oakhurst Surveyors (SYN)",
+    "date": "2025-05-05",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 47.45,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/001_clean.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "0db1ae5982bf2f845004feba4f84a4425299792c95edcb55e1eb7e97b466f5fa"
+  },
+  {
+   "bytes": 248,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-002",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Fenwick Hardware (SYN)",
+    "date": "2025-08-01",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 2104.79,
+    "vat_number_present": true
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/002_clean.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "d3ebef870811b97c7104f83116ce67189a12905a89b1d8f4af3f0d4279049a64"
+  },
+  {
+   "bytes": 227,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-003",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Garrow Office Supply (SYN)",
+    "date": "2026-01-21",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 1261.56,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/003_clean.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "493806b45cdbf6bc31eb22d4c89bca44a91512090c515faa86bd9debc4c3e8a4"
+  },
+  {
+   "bytes": 220,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-004",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Quarry Dental (SYN)",
+    "date": "2025-06-14",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 476.11,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/004_clean.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "a0c3edd551b4cd98a69c45e686f94e153d04ec89dfb27c2196d1cea74c1cbc2b"
+  },
+  {
+   "bytes": 220,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-005",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Jessop Packaging (SYN)",
+    "date": "2025-11-26",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 367.98,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/005_clean.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "44cf34decc163596c97ef6e76657a8bfb93d4a370b7f8db4c01f7f571658f993"
+  },
+  {
+   "bytes": 245,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-006",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Kilner Cloud (SYN)",
+    "date": "2025-11-30",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 2917.45,
+    "vat_number_present": true
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/006_clean.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "5025bcd580a192972cb171b3d3b735ec95f5521889b1e1cc80b185890a6a526d"
+  },
+  {
+   "bytes": 246,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-007",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Quarry Dental (SYN)",
+    "date": "2025-06-13",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 2165.22,
+    "vat_number_present": true
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/007_clean.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "407192e8189576e99d4dac98987b241b7d398fa48fd8f76fd1ab78167076adcd"
+  },
+  {
+   "bytes": 222,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-008",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Nethergate Courier (SYN)",
+    "date": "2025-05-18",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 1580.76,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/008_clean.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "ffc77e980ea08c6d9ab313b34934b0794296aba18f32395ab9701518f5458b03"
+  },
+  {
+   "bytes": 215,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-009",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Kilner Cloud (SYN)",
+    "date": "2025-05-20",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 1221.19,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/009_clean.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "55932c627bb85a32e2b7dbe4bcc444688747b232f1bc5eff10e65adb2691f0f9"
+  },
+  {
+   "bytes": 225,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-010",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Thornley Architects (SYN)",
+    "date": "2026-01-06",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 254.0,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/010_clean.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "316f57226a8287341c95b00011e57a0e7bff084a03291d64e5df1b800ca3556e"
+  },
+  {
+   "bytes": 224,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-011",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Marlow Printers (SYN)",
+    "date": "2025-11-07",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 923.31,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/011_clean.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "1dc05d19e0db0cd25c2785f89a2b33c5728fe74d43014a32da5ed9c970287c7e"
+  },
+  {
+   "bytes": 251,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-012",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Nethergate Courier (SYN)",
+    "date": "2025-05-24",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 3075.05,
+    "vat_number_present": true
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/012_clean.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "7e8525676f942c6b6c22bcfac149b5b33e50de15fe7004bf541399b6dced7150"
+  },
+  {
+   "bytes": 220,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-013",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Quarry Dental (SYN)",
+    "date": "2025-08-06",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 780.63,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/013_clean.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "e2f808e2f6ceabd955a583d5819c7cd9b2ce0f3c133086333677a284a9a3b57c"
+  },
+  {
+   "bytes": 251,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-014",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Lathom Trade Centre (SYN)",
+    "date": "2025-06-27",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 1205.55,
+    "vat_number_present": true
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/014_clean.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "b3070c8333c0353d3974e5a7c045ca21d842678486752b5af4cc99802d3d787d"
+  },
+  {
+   "bytes": 242,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-015",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Hollis Diesel (SYN)",
+    "date": "2025-06-07",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 347.15,
+    "vat_number_present": true
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/015_clean.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "95fa44466730a0092dda07c628507d222c81ec7220413ebcd8b416adaef5e2e9"
+  },
+  {
+   "bytes": 244,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-016",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Rudgwick Lettings (SYN)",
+    "date": "2025-11-04",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 983.94,
+    "vat_number_present": true
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/016_clean.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "c8c2cfeb3f68cc9446481d2b38cd02c695d4f486ed9cc3632b261043ed35d9bb"
+  },
+  {
+   "bytes": 222,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-017",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Ivywell Broadband (SYN)",
+    "date": "2025-09-15",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 946.71,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/017_clean.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "76aeaba2dbb66ae0bb3daf6a567b06761f0e5d406ca195076b4133996f7db586"
+  },
+  {
+   "bytes": 219,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-018",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Hollis Diesel (SYN)",
+    "date": "2025-10-15",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 2392.36,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/018_clean.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "cbd4335434d5d479317bccb3765bfa3a1f3a0e59b45c5124b643539491c4c07d"
+  },
+  {
+   "bytes": 254,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-019",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Pemberton & Rye (SYN)",
+    "date": "2025-04-18",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 3072.13,
+    "vat_number_present": true
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/019_clean.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "06e05063e8abbfad80a63f4d6a9b6af3dd4a3e01bcf49bd17e0d7c0952bb965a"
+  },
+  {
+   "bytes": 231,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-020",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Lathom Trade Centre (SYN)",
+    "date": "2025-07-01",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 1741.53,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/020_clean.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "26cbadd58adb545ff79c0810dd767ee26f9a841e93a46ebf06b8a1c50441159a"
+  },
+  {
+   "bytes": 214,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-021",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Kilner Cloud (SYN)",
+    "date": "2025-10-31",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 233.16,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/021_clean.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "3e792e25809881dd18f91464737b2fb1430fcfe2c70eab898666ec6d92351f66"
+  },
+  {
+   "bytes": 219,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-022",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Rudgwick Lettings (SYN)",
+    "date": "2025-07-06",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 1258.01,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/022_clean.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "d374bdcaf618e861e0a1f3bf66eabbca9c54b96bd918f5f999cd22ab2d237e50"
+  },
+  {
+   "bytes": 220,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-023",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Ivywell Broadband (SYN)",
+    "date": "2025-05-22",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 2139.95,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/023_clean.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "87f9d3aeaf9e35a242168ef71d91d2f87e0250fd5f2011dea3fb21433a855d0c"
+  },
+  {
+   "bytes": 217,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-024",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Hollis Diesel (SYN)",
+    "date": "2025-07-06",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 393.33,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/024_clean.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "a7e2bdb17e748dbaa34dbf10c4c5e2a32d900334e8bfbf3bbe7464907e5fb29a"
+  },
+  {
+   "bytes": 225,
+   "category": "british_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-025",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Quarry Dental (SYN)",
+    "date": "2025-12-22",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 2998.96,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/025_british_text.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "2d21e132056db70a7a9c01b8a615aab503a33c5830a2ce4682aede8f44251c59"
+  },
+  {
+   "bytes": 228,
+   "category": "british_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-026",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Jessop Packaging (SYN)",
+    "date": "2026-01-21",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 125.91,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/026_british_text.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "406d36721a2439c6ab3a96a58b13e687d27267d02fe71f9b2252452915bf5957"
+  },
+  {
+   "bytes": 233,
+   "category": "british_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-027",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Hollis Diesel (SYN)",
+    "date": "2025-09-29",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 2858.14,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/027_british_text.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "1b7ec0805a28a9d1f4d6200daef082d9a26963c490391fcaa7405a4ab02f6d76"
+  },
+  {
+   "bytes": 230,
+   "category": "british_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-028",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Oakhurst Surveyors (SYN)",
+    "date": "2026-01-20",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 2806.81,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/028_british_text.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "db98a8adba904aed11fc625b0d680f3e4f73ac6132d4f6b2cec232688b6accf8"
+  },
+  {
+   "bytes": 229,
+   "category": "british_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-029",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Lathom Trade Centre (SYN)",
+    "date": "2025-06-29",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 1530.85,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/029_british_text.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "0a8e87b74355dbd95d13951d6975feb76a093dde6c65eb8000e8eebea212f456"
+  },
+  {
+   "bytes": 228,
+   "category": "british_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-030",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Kilner Cloud (SYN)",
+    "date": "2026-02-14",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 1647.65,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/030_british_text.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "b43c089a59f620da22a512b8ba1767654b5197543ba3632be644fee7325ce9d3"
+  },
+  {
+   "bytes": 221,
+   "category": "british_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-031",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Oakhurst Surveyors (SYN)",
+    "date": "2025-07-06",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 401.13,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/031_british_text.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "a53c8a525ff4609cd5a561ea05121586d51581db7185f9d9cbe3f809a3a9c5a5"
+  },
+  {
+   "bytes": 264,
+   "category": "british_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-032",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Nethergate Courier (SYN)",
+    "date": "2026-01-10",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 2209.92,
+    "vat_number_present": true
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/032_british_text.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "1ca081d5aea2f410964bab155e4dad4d330dbcc8062376ef6d6b41d7fa99d61c"
+  },
+  {
+   "bytes": 228,
+   "category": "british_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-033",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Marlow Printers (SYN)",
+    "date": "2025-08-24",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 429.75,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/033_british_text.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "d49299e61e288a4de741f466aa79cb269ec50c1e08a4ad0546c8b1c8072bc9d2"
+  },
+  {
+   "bytes": 224,
+   "category": "british_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-034",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Quarry Dental (SYN)",
+    "date": "2026-01-31",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 739.3,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/034_british_text.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "eccb3817042078e0a9e113df1486f3a0624fef24e780e7eb02cef89cc012ac49"
+  },
+  {
+   "bytes": 226,
+   "category": "british_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-035",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Hollis Diesel (SYN)",
+    "date": "2025-12-01",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 962.09,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/035_british_text.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "4ff6ccb3bb2cdc80121596368ffe1db794f3d41c3282d61582797e49c592e67c"
+  },
+  {
+   "bytes": 226,
+   "category": "british_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-036",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Kilner Cloud (SYN)",
+    "date": "2025-11-02",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 1525.24,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/036_british_text.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "d3df9f93613cd38926ac6e6de46b8efe403ac17f01938662d8b23b7945bd2dd0"
+  },
+  {
+   "bytes": 262,
+   "category": "british_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-037",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Oakhurst Surveyors (SYN)",
+    "date": "2025-08-07",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 672.52,
+    "vat_number_present": true
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/037_british_text.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "3a5019ee122e43fd477d20c92c2473a2db9cca3e525149bce43f25054e07ee7d"
+  },
+  {
+   "bytes": 226,
+   "category": "british_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-038",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Kilner Cloud (SYN)",
+    "date": "2025-06-03",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 365.24,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/038_british_text.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "4a3c25509bbf607d26419c2980f7501d9ae1bdfe0ed796ef9c525bd32dccaacf"
+  },
+  {
+   "bytes": 227,
+   "category": "british_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-039",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Hollis Diesel (SYN)",
+    "date": "2026-03-13",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 2802.15,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/039_british_text.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "7d15b6f586614fb66eec6d6a96a2b7c118d1f6837c601de4044e1b6fa29becd7"
+  },
+  {
+   "bytes": 228,
+   "category": "british_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-040",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Thornley Architects (SYN)",
+    "date": "2026-03-16",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 1151.57,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/040_british_text.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "03bd9aee91519f8193ea3feb080a1844978f04a4527e0ee0e0d2373185c0c7a9"
+  },
+  {
+   "bytes": 225,
+   "category": "numeric_date",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-041",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Thornley Architects (SYN)",
+    "date": "2026-02-17",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 2334.15,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/041_numeric_date.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "72719ef3ad6627070fc96ea27b35159f9d9a376003f0a812a156d1cf2c674322"
+  },
+  {
+   "bytes": 251,
+   "category": "numeric_date",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-042",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Marlow Printers (SYN)",
+    "date": "2025-06-17",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 679.68,
+    "vat_number_present": true
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/042_numeric_date.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "1456026a3b38a5e0ac113317acc008b7244515e624e71ac83a9b483cb724fbce"
+  },
+  {
+   "bytes": 251,
+   "category": "numeric_date",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-043",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Fenwick Hardware (SYN)",
+    "date": "2026-02-15",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 2893.84,
+    "vat_number_present": true
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/043_numeric_date.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "7a03b607f5e71ca35c0e920503ef8998e945de4a1d7488d99165147918e370fd"
+  },
+  {
+   "bytes": 213,
+   "category": "numeric_date",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-044",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Sandown Care (SYN)",
+    "date": "2025-07-30",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 86.98,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/044_numeric_date.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "a9ad991c0847b580043cd1e0a1445ba14eddc0c7174893ad1c9c7ce73b96ace0"
+  },
+  {
+   "bytes": 253,
+   "category": "numeric_date",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-045",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Nethergate Courier (SYN)",
+    "date": "2025-11-21",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 2662.1,
+    "vat_number_present": true
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/045_numeric_date.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "13102939d5adda640e8d40fa398848a051b1c30c6c01b6b93dc5ee07c1e86fcd"
+  },
+  {
+   "bytes": 248,
+   "category": "numeric_date",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-046",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Ivywell Broadband (SYN)",
+    "date": "2025-05-31",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 303.91,
+    "vat_number_present": true
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/046_numeric_date.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "cfdaa1b9dd3ca6dab2d5e342f7e3c796a8157c9042d589cdf5d13156196a0a65"
+  },
+  {
+   "bytes": 221,
+   "category": "numeric_date",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-047",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Thornley Architects (SYN)",
+    "date": "2025-08-24",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 2703.39,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/047_numeric_date.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "53dfa9ae1cac1a43bc3cd7ade255a3d12d65f718f59c76cfd60d059254610555"
+  },
+  {
+   "bytes": 221,
+   "category": "numeric_date",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-048",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Ivywell Broadband (SYN)",
+    "date": "2025-09-30",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 1205.9,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/048_numeric_date.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "fddc6c560efe5a1289ddc95d1cdd4dcb32fc45c8c4ad17398eb4ec870a567295"
+  },
+  {
+   "bytes": 253,
+   "category": "numeric_date",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-049",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Garrow Office Supply (SYN)",
+    "date": "2025-08-17",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 1235.14,
+    "vat_number_present": true
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/049_numeric_date.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "dd83ac89a73abb98151e1a944e494aa6a022a60469497ce8d2fcf9caa473100b"
+  },
+  {
+   "bytes": 219,
+   "category": "numeric_date",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-050",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Rudgwick Lettings (SYN)",
+    "date": "2025-10-30",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 2855.73,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/050_numeric_date.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "0b47a787ce67405c3256033cdb730af3e598d725d1000d5c6c865a156a53aa9b"
+  },
+  {
+   "bytes": 221,
+   "category": "numeric_date",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-051",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Jessop Packaging (SYN)",
+    "date": "2026-01-25",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 270.4,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/051_numeric_date.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "f9fa0ea85218b138db6169b8e70c47e93bc5d626fb455f4d1f2da05268660de6"
+  },
+  {
+   "bytes": 255,
+   "category": "numeric_date",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-052",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Garrow Office Supply (SYN)",
+    "date": "2025-05-22",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 1924.4,
+    "vat_number_present": true
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/052_numeric_date.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "d60ae9a24a0bcb1ed6964de4ffc63259b00417077bad7406c241bacd565fec34"
+  },
+  {
+   "bytes": 241,
+   "category": "numeric_date",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-053",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Quarry Dental (SYN)",
+    "date": "2025-10-24",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 366.6,
+    "vat_number_present": true
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/053_numeric_date.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "701c73ca5c78dbb7a13565831eb7c24c3b90bca90a3dcefa02050ce64f5f8ee0"
+  },
+  {
+   "bytes": 219,
+   "category": "numeric_date",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-054",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Ivywell Broadband (SYN)",
+    "date": "2025-04-21",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 359.81,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/054_numeric_date.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "8091e457e5211708b3e1197bff7c1e8773d41631ab6cf82d9a5f5c5e7b3e887c"
+  },
+  {
+   "bytes": 222,
+   "category": "numeric_date",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-055",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Kilner Cloud (SYN)",
+    "date": "2025-08-31",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 3161.18,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/055_numeric_date.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "1208702d2f733a943aae2913abaddf991fa9a81545a10326746f13b676e5e043"
+  },
+  {
+   "bytes": 227,
+   "category": "numeric_date",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-056",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Thornley Architects (SYN)",
+    "date": "2025-06-22",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 102.94,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/056_numeric_date.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "91a998058a9cf6348f8dc7fd2de48d46c9c1988b0b2df6931c2793c8d829dc0a"
+  },
+  {
+   "bytes": 217,
+   "category": "ocr_noise",
+   "expected_outcome": "extract",
+   "flags": {
+    "ocr_damage_in_counterparty": false
+   },
+   "format": "txt",
+   "id": "heldout-057",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Pemberton & Rye (SYN)",
+    "date": "2026-02-04",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 1441.41,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/057_ocr_noise.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "200a7281fc8dcaf74323d29aefccd12f8ccdf3ef85b55d5fbd79a99b50bf9cd1"
+  },
+  {
+   "bytes": 257,
+   "category": "ocr_noise",
+   "counterparty_printed": "Nethergate Courier (5YN)",
+   "expected_outcome": "extract",
+   "flags": {
+    "ocr_damage_in_counterparty": true
+   },
+   "format": "txt",
+   "id": "heldout-058",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Nethergate Courier (SYN)",
+    "date": "2025-09-01",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 1402.08,
+    "vat_number_present": true
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/058_ocr_noise.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "53ec72028c3f6eda0f8d1df329f57046c5dd907d1ae121ddd06b3c2d7fbf496f"
+  },
+  {
+   "bytes": 217,
+   "category": "ocr_noise",
+   "expected_outcome": "extract",
+   "flags": {
+    "ocr_damage_in_counterparty": false
+   },
+   "format": "txt",
+   "id": "heldout-059",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Nethergate Courier (SYN)",
+    "date": "2025-07-26",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 150.42,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/059_ocr_noise.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "3f1d3c9628bd062078cd430860e65dbe34991a438403b616fdaa03b2139bbbd4"
+  },
+  {
+   "bytes": 220,
+   "category": "ocr_noise",
+   "counterparty_printed": "0akhurst Surveyors (SYN)",
+   "expected_outcome": "extract",
+   "flags": {
+    "ocr_damage_in_counterparty": true
+   },
+   "format": "txt",
+   "id": "heldout-060",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Oakhurst Surveyors (SYN)",
+    "date": "2025-10-15",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 2147.64,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/060_ocr_noise.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "2c2442b39c31c9b4624bc17149c838d60c40a2c26c6fef372412389bd40f4c85"
+  },
+  {
+   "bytes": 224,
+   "category": "ocr_noise",
+   "counterparty_printed": "Ho1lis Diesel (5YN)",
+   "expected_outcome": "extract",
+   "flags": {
+    "ocr_damage_in_counterparty": true
+   },
+   "format": "txt",
+   "id": "heldout-061",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Hollis Diesel (SYN)",
+    "date": "2025-10-17",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 2861.54,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/061_ocr_noise.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "6272d162b5b49e3aff5c411c59d351f3fc769aeb1bc49cc537afb6d442060e79"
+  },
+  {
+   "bytes": 217,
+   "category": "ocr_noise",
+   "expected_outcome": "extract",
+   "flags": {
+    "ocr_damage_in_counterparty": false
+   },
+   "format": "txt",
+   "id": "heldout-062",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Jessop Packaging (SYN)",
+    "date": "2026-01-21",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 989.11,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/062_ocr_noise.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "48ca38d85f06bda94e33ceb101813d9dac8069dd1b15e913e4c3d9b199e2b52d"
+  },
+  {
+   "bytes": 217,
+   "category": "ocr_noise",
+   "counterparty_printed": "Pemberton & Rye (5YN)",
+   "expected_outcome": "extract",
+   "flags": {
+    "ocr_damage_in_counterparty": true
+   },
+   "format": "txt",
+   "id": "heldout-063",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Pemberton & Rye (SYN)",
+    "date": "2025-05-27",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 1395.42,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/063_ocr_noise.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "0d2f733609def79f296a8bc3655978aa12b800399ed587e4841ec2e81f27ea5a"
+  },
+  {
+   "bytes": 248,
+   "category": "ocr_noise",
+   "expected_outcome": "extract",
+   "flags": {
+    "ocr_damage_in_counterparty": false
+   },
+   "format": "txt",
+   "id": "heldout-064",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Marlow Printers (SYN)",
+    "date": "2026-02-20",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 3188.29,
+    "vat_number_present": true
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/064_ocr_noise.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "669b6dc6c0d43d889e10ab901ab94ee79a1422b34433e4bfc487eab42ac508fb"
+  },
+  {
+   "bytes": 222,
+   "category": "ocr_noise",
+   "counterparty_printed": "Ivywe1l Broadband (5YN)",
+   "expected_outcome": "extract",
+   "flags": {
+    "ocr_damage_in_counterparty": true
+   },
+   "format": "txt",
+   "id": "heldout-065",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Ivywell Broadband (SYN)",
+    "date": "2025-07-11",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 1525.49,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/065_ocr_noise.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "e10f747a933a8803f10fca9de7c0e56f8440677e60a4e1564ff513202257fac3"
+  },
+  {
+   "bytes": 209,
+   "category": "ocr_noise",
+   "expected_outcome": "extract",
+   "flags": {
+    "ocr_damage_in_counterparty": false
+   },
+   "format": "txt",
+   "id": "heldout-066",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Sandown Care (SYN)",
+    "date": "2025-05-18",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 384.74,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/066_ocr_noise.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "71b5f384677c0c08c717b47fa07de6c749b24b95329e1c2fb300c3967d997133"
+  },
+  {
+   "bytes": 223,
+   "category": "ocr_noise",
+   "expected_outcome": "extract",
+   "flags": {
+    "ocr_damage_in_counterparty": false
+   },
+   "format": "txt",
+   "id": "heldout-067",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Nethergate Courier (SYN)",
+    "date": "2025-06-09",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 2972.54,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/067_ocr_noise.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "57c2bb1c4be986016fb89945b54ca63221f815749e22c183bb1acb11187ab4d7"
+  },
+  {
+   "bytes": 219,
+   "category": "ocr_noise",
+   "counterparty_printed": "Lathom Trade Centre (5YN)",
+   "expected_outcome": "extract",
+   "flags": {
+    "ocr_damage_in_counterparty": true
+   },
+   "format": "txt",
+   "id": "heldout-068",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Lathom Trade Centre (SYN)",
+    "date": "2025-06-20",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 586.34,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/068_ocr_noise.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "ec6a7efebbaea115e1bc32df75d92b8d3934b074ee222cdf876253eb5da77df1"
+  },
+  {
+   "bytes": 217,
+   "category": "ocr_noise",
+   "counterparty_printed": "Rudgwick Lettings (5YN)",
+   "expected_outcome": "extract",
+   "flags": {
+    "ocr_damage_in_counterparty": true
+   },
+   "format": "txt",
+   "id": "heldout-069",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Rudgwick Lettings (SYN)",
+    "date": "2026-02-11",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 1567.9,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/069_ocr_noise.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "81f1820a69a46e60d0b5b8139c9b48cfe82bf582f37d5c85ef4aa550c41266f8"
+  },
+  {
+   "bytes": 228,
+   "category": "ocr_noise",
+   "counterparty_printed": "Ivywe1l Broadband (SYN)",
+   "expected_outcome": "extract",
+   "flags": {
+    "ocr_damage_in_counterparty": true
+   },
+   "format": "txt",
+   "id": "heldout-070",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Ivywell Broadband (SYN)",
+    "date": "2026-03-12",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 1285.06,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/070_ocr_noise.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "f908e5ef1d2c7714da9fce3e86be4cef239fd534daddcd3594ddfea188980d33"
+  },
+  {
+   "bytes": 217,
+   "category": "ocr_noise",
+   "counterparty_printed": "Marlow Printers (5YN)",
+   "expected_outcome": "extract",
+   "flags": {
+    "ocr_damage_in_counterparty": true
+   },
+   "format": "txt",
+   "id": "heldout-071",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Marlow Printers (SYN)",
+    "date": "2026-01-26",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 1606.23,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/071_ocr_noise.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "7b2b39789fef5ad4bfe0dfad6c225d6256850bcece642d27c6db90c833c3b89c"
+  },
+  {
+   "bytes": 218,
+   "category": "ocr_noise",
+   "counterparty_printed": "0akhurst Surveyors (SYN)",
+   "expected_outcome": "extract",
+   "flags": {
+    "ocr_damage_in_counterparty": true
+   },
+   "format": "txt",
+   "id": "heldout-072",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Oakhurst Surveyors (SYN)",
+    "date": "2025-09-07",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 1703.67,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/072_ocr_noise.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "ff00b0d44876eef301a85f638743f3bd6104d9b2904124a1c1d68d9bd13cecfa"
+  },
+  {
+   "bytes": 243,
+   "category": "ocr_noise",
+   "counterparty_printed": "Ki1ner Cloud (5YN)",
+   "expected_outcome": "extract",
+   "flags": {
+    "ocr_damage_in_counterparty": true
+   },
+   "format": "txt",
+   "id": "heldout-073",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Kilner Cloud (SYN)",
+    "date": "2025-08-11",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 593.05,
+    "vat_number_present": true
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/073_ocr_noise.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "f69ed590a840f3af79f334e4f5659f7d349bb838ca89597d3efa8014f84b4bb4"
+  },
+  {
+   "bytes": 215,
+   "category": "ocr_noise",
+   "counterparty_printed": "Ki1ner Cloud (5YN)",
+   "expected_outcome": "extract",
+   "flags": {
+    "ocr_damage_in_counterparty": true
+   },
+   "format": "txt",
+   "id": "heldout-074",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Kilner Cloud (SYN)",
+    "date": "2025-11-24",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 2851.62,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/074_ocr_noise.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "542b867df56eb5f71cd60bdee05741fb15bd5291542f5ef747427110de2e3ff9"
+  },
+  {
+   "bytes": 225,
+   "category": "ocr_noise",
+   "expected_outcome": "extract",
+   "flags": {
+    "ocr_damage_in_counterparty": false
+   },
+   "format": "txt",
+   "id": "heldout-075",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Oakhurst Surveyors (SYN)",
+    "date": "2026-01-23",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 2915.69,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/075_ocr_noise.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "d989b36a9fe9f81ea5d6fb1862d9e562923d84c029c03b1ab8fd46793a3d6175"
+  },
+  {
+   "bytes": 225,
+   "category": "ocr_noise",
+   "expected_outcome": "extract",
+   "flags": {
+    "ocr_damage_in_counterparty": false
+   },
+   "format": "txt",
+   "id": "heldout-076",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Garrow Office Supply (SYN)",
+    "date": "2025-12-01",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 2182.52,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/076_ocr_noise.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "2bd8a94dbcd76ded6a46510d78a459901517e3596e90120a9a71796b6becde40"
+  },
+  {
+   "bytes": 1615,
+   "category": "pdf_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-077",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Quarry Dental (SYN)",
+    "date": "2025-09-07",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 3151.52,
+    "vat_number_present": true
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/heldout_v1/077_pdf_text.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "cc9963f6fe1ad92d9c25e011fd34191a38cd63e587e0e0450873412761536ac6"
+  },
+  {
+   "bytes": 1617,
+   "category": "pdf_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-078",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Marlow Printers (SYN)",
+    "date": "2026-03-04",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 738.62,
+    "vat_number_present": true
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/heldout_v1/078_pdf_text.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "a286b68d8d3c93a871fd8c546d539b8f2d6a9025b8bfcd2b53cb643905e01e1d"
+  },
+  {
+   "bytes": 1590,
+   "category": "pdf_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-079",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Hollis Diesel (SYN)",
+    "date": "2025-07-02",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 1082.68,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/heldout_v1/079_pdf_text.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "37543025b361df16fd3a1421f6408cd4183c703bf6d2ee46c0d561b61144389d"
+  },
+  {
+   "bytes": 1627,
+   "category": "pdf_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-080",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Thornley Architects (SYN)",
+    "date": "2025-08-17",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 1539.5,
+    "vat_number_present": true
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/heldout_v1/080_pdf_text.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "5f0e7d4f8736083ece99588844974e1688b0140026e69f1511a68be3b696414e"
+  },
+  {
+   "bytes": 1596,
+   "category": "pdf_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-081",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Lathom Trade Centre (SYN)",
+    "date": "2025-05-01",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 1991.74,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/heldout_v1/081_pdf_text.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "67ac348e12f6307d814517ceae7fd5926ece6ed6591c692a8d606ca99eca5e21"
+  },
+  {
+   "bytes": 1591,
+   "category": "pdf_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-082",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Nethergate Courier (SYN)",
+    "date": "2025-06-03",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 114.29,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/heldout_v1/082_pdf_text.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "f92c29d0ab10ec46d1cc2ec45d34ed2a582ee46376acc817ced15274af2ca909"
+  },
+  {
+   "bytes": 1590,
+   "category": "pdf_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-083",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Sandown Care (SYN)",
+    "date": "2025-12-16",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 1971.84,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/heldout_v1/083_pdf_text.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "0ac8681fe39519ef9cf7d45d197c98b7c349f102ba3cd81b8e1d6666d562fd85"
+  },
+  {
+   "bytes": 1597,
+   "category": "pdf_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-084",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Garrow Office Supply (SYN)",
+    "date": "2025-12-02",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 2334.36,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/heldout_v1/084_pdf_text.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "ad87a725c8cda066566412a5ac6ead1d63ea734b2b88813c3c78d73d8bafaa21"
+  },
+  {
+   "bytes": 1617,
+   "category": "pdf_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-085",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Hollis Diesel (SYN)",
+    "date": "2025-05-06",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 1477.12,
+    "vat_number_present": true
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/heldout_v1/085_pdf_text.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "7308d7004c8470dead15937a36dcc22bda92de96c21ce4d14f3b748b635d9e07"
+  },
+  {
+   "bytes": 1626,
+   "category": "pdf_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-086",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Rudgwick Lettings (SYN)",
+    "date": "2026-02-08",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 1436.9,
+    "vat_number_present": true
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/heldout_v1/086_pdf_text.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "5ca9d1e810c96a735f6a1a922d112e2da2112a36da21aa607830c82f405985a6"
+  },
+  {
+   "bytes": 1591,
+   "category": "pdf_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-087",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Kilner Cloud (SYN)",
+    "date": "2025-05-18",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 1908.39,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/heldout_v1/087_pdf_text.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "2d3ca9979ff5708fc6efcb7eda77a37e0f2bffbdd512b1c034010ce846116838"
+  },
+  {
+   "bytes": 1612,
+   "category": "pdf_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-088",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Kilner Cloud (SYN)",
+    "date": "2025-08-30",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 830.26,
+    "vat_number_present": true
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/heldout_v1/088_pdf_text.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "6a7251071696cc7bcba5f9c71710288ca82bcc36fdf58287bbd6eb57f5425abb"
+  },
+  {
+   "bytes": 1591,
+   "category": "pdf_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-089",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Pemberton & Rye (SYN)",
+    "date": "2025-12-11",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 1544.95,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/heldout_v1/089_pdf_text.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "2d06ff2b1061f7f213fa6189c631f07252746caa0333817aba19aa1857be9c59"
+  },
+  {
+   "bytes": 1613,
+   "category": "pdf_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-090",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Hollis Diesel (SYN)",
+    "date": "2026-02-16",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 713.96,
+    "vat_number_present": true
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/heldout_v1/090_pdf_text.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "e7483e640bbb4cf02e12d0dd4804c1728ca5403303a4856f1bd114a123b86745"
+  },
+  {
+   "bytes": 1590,
+   "category": "pdf_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-091",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Hollis Diesel (SYN)",
+    "date": "2025-12-04",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 1033.02,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/heldout_v1/091_pdf_text.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "2c13b8101605eebcef81d1f71347c0b6861c11f0c629dbf4510ffb38ac0d8375"
+  },
+  {
+   "bytes": 1600,
+   "category": "pdf_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-092",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Pemberton & Rye (SYN)",
+    "date": "2025-04-12",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 2446.78,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/heldout_v1/092_pdf_text.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "02783ce3647f3273e8c5fcc265c2495d44a3643670f0907c26b9283c79b432d0"
+  },
+  {
+   "bytes": 1593,
+   "category": "pdf_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-093",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Kilner Cloud (SYN)",
+    "date": "2025-11-14",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 1472.26,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/heldout_v1/093_pdf_text.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "d4a914284a8a24f0358b9103e412b82887b3ff1f71c437b728f52ead9e1d8c10"
+  },
+  {
+   "bytes": 1618,
+   "category": "pdf_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-094",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Kilner Cloud (SYN)",
+    "date": "2026-02-03",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 3064.93,
+    "vat_number_present": true
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/heldout_v1/094_pdf_text.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "7c3bcba7f7c086e3e4b020ffedfb158bdd4b880fc2205e5f222d7a50d7e32af2"
+  },
+  {
+   "bytes": 1625,
+   "category": "pdf_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-095",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Pemberton & Rye (SYN)",
+    "date": "2025-12-10",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 1058.77,
+    "vat_number_present": true
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/heldout_v1/095_pdf_text.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "8af0003865ef7e5881cf65d78bcc1136892283100f9d380b906f50eeee42d562"
+  },
+  {
+   "bytes": 1605,
+   "category": "pdf_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-096",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Jessop Packaging (SYN)",
+    "date": "2026-01-06",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 1955.21,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/heldout_v1/096_pdf_text.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "69126afbc96d9932dcca3b58d398b694c4e35a7d058593ff26a32737798dccb4"
+  },
+  {
+   "bytes": 2694,
+   "category": "pdf_multipage",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-097",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Rudgwick Lettings (SYN)",
+    "date": "2025-10-04",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 400.02,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 3,
+   "path": "data/eval/heldout_v1/097_pdf_multipage.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "dba91cceac30cdcb4efbb187bacda1f077fb821f3248301cf0610f6cce64da16"
+  },
+  {
+   "bytes": 3284,
+   "category": "pdf_multipage",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-098",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Marlow Printers (SYN)",
+    "date": "2025-10-10",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 119.78,
+    "vat_number_present": true
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 4,
+   "path": "data/eval/heldout_v1/098_pdf_multipage.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "f964b1a533b0e5ac236c22295d4729b0dd433cb4a9bd0630453b15f652f186f7"
+  },
+  {
+   "bytes": 2721,
+   "category": "pdf_multipage",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-099",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Marlow Printers (SYN)",
+    "date": "2026-03-07",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 534.41,
+    "vat_number_present": true
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 3,
+   "path": "data/eval/heldout_v1/099_pdf_multipage.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "91f1090180ddfc3053bcbf224a8c33ad0412219abe4ad021662e0ebe97e8e83e"
+  },
+  {
+   "bytes": 3253,
+   "category": "pdf_multipage",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-100",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Quarry Dental (SYN)",
+    "date": "2025-06-21",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 141.19,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 4,
+   "path": "data/eval/heldout_v1/100_pdf_multipage.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "d9f29f671146f29becaa794a978f9bf7f0ebc7229200b82bc77204301d565d8f"
+  },
+  {
+   "bytes": 2702,
+   "category": "pdf_multipage",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-101",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Hollis Diesel (SYN)",
+    "date": "2025-09-25",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 1405.92,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 3,
+   "path": "data/eval/heldout_v1/101_pdf_multipage.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "09422641e9f7569ccfc0a8ab0832be7df22924100e5ca1a15205541870d2ca77"
+  },
+  {
+   "bytes": 3254,
+   "category": "pdf_multipage",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-102",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Kilner Cloud (SYN)",
+    "date": "2025-10-14",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 1219.12,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 4,
+   "path": "data/eval/heldout_v1/102_pdf_multipage.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "20b96c871f09d8f9e2cccab3fde51eaf9a96fc906dbd587c5fb332fae3d9dd80"
+  },
+  {
+   "bytes": 2708,
+   "category": "pdf_multipage",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-103",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Thornley Architects (SYN)",
+    "date": "2025-10-12",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 1949.48,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 3,
+   "path": "data/eval/heldout_v1/103_pdf_multipage.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "d80fd16780b8b5176b05ae3824f576351671203cf9b3216dbf76f253a4bafbb4"
+  },
+  {
+   "bytes": 3265,
+   "category": "pdf_multipage",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-104",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Fenwick Hardware (SYN)",
+    "date": "2026-01-01",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 3177.77,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 4,
+   "path": "data/eval/heldout_v1/104_pdf_multipage.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "01b46845a5ec623426afa2878bb088ab25ac4bc38db60588e11aecf852f9f7a8"
+  },
+  {
+   "bytes": 2721,
+   "category": "pdf_multipage",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-105",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Hollis Diesel (SYN)",
+    "date": "2025-11-27",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 879.97,
+    "vat_number_present": true
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 3,
+   "path": "data/eval/heldout_v1/105_pdf_multipage.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "1c91109bfb73de93e7484ac623f7c66635dd3c808465599fa076e78c684c2b29"
+  },
+  {
+   "bytes": 3284,
+   "category": "pdf_multipage",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-106",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Pemberton & Rye (SYN)",
+    "date": "2025-08-10",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 1303.56,
+    "vat_number_present": true
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 4,
+   "path": "data/eval/heldout_v1/106_pdf_multipage.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "eb4611e6b8ec8f8c430c2b0211f9d32a3aad6be598dcf7b8cce920ab542834dd"
+  },
+  {
+   "bytes": 2704,
+   "category": "pdf_multipage",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-107",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Marlow Printers (SYN)",
+    "date": "2025-11-17",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 2335.14,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 3,
+   "path": "data/eval/heldout_v1/107_pdf_multipage.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "65e865a77d478361fdf26fa9a3b061fbf58218d282adf75fd8c8f414dbf92211"
+  },
+  {
+   "bytes": 3286,
+   "category": "pdf_multipage",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-108",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Hollis Diesel (SYN)",
+    "date": "2025-09-20",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 1463.41,
+    "vat_number_present": true
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 4,
+   "path": "data/eval/heldout_v1/108_pdf_multipage.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "37e0c508761fd6259128f081745b910f7454dba38cc477a26a08a9d8cee2e224"
+  },
+  {
+   "bytes": 2693,
+   "category": "pdf_multipage",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-109",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Sandown Care (SYN)",
+    "date": "2025-04-15",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 417.28,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 3,
+   "path": "data/eval/heldout_v1/109_pdf_multipage.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "e76c02a6dfb763c5f57404893e9bde6a7371a25a513bb13b57281180de634758"
+  },
+  {
+   "bytes": 3266,
+   "category": "pdf_multipage",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-110",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Nethergate Courier (SYN)",
+    "date": "2025-06-27",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 2919.2,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 4,
+   "path": "data/eval/heldout_v1/110_pdf_multipage.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "e7a0fd34160fc76fb86c5769fa2df136c2a9ab57331028e3ec88012474adf6e2"
+  },
+  {
+   "bytes": 26363,
+   "category": "pdf_scanned",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-111",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Oakhurst Surveyors (SYN)",
+    "date": "2025-05-13",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 2295.57,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/heldout_v1/111_pdf_scanned.pdf",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "423f7a29bcd47555bb4510450ab0e21539cadca6e9b59358189d4fd998f5a319"
+  },
+  {
+   "bytes": 25467,
+   "category": "pdf_scanned",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-112",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Nethergate Courier (SYN)",
+    "date": "2025-08-22",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 1470.59,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/heldout_v1/112_pdf_scanned.pdf",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "b5123e13a0b0ca0389f0a5470d1be7907c51c61cc512170749f168d8698cba38"
+  },
+  {
+   "bytes": 24955,
+   "category": "pdf_scanned",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-113",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Marlow Printers (SYN)",
+    "date": "2025-07-28",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 845.5,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/heldout_v1/113_pdf_scanned.pdf",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "a347a90f34667db860eb14daeea482a1cb72dd859f8a417e4b4aabe1fe7cd41e"
+  },
+  {
+   "bytes": 31082,
+   "category": "pdf_scanned",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-114",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Rudgwick Lettings (SYN)",
+    "date": "2026-01-22",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 854.94,
+    "vat_number_present": true
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/heldout_v1/114_pdf_scanned.pdf",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "15e48cdebcd99d9732c9880e7ce698fd202d42dd3979028efb7dd88d66c23530"
+  },
+  {
+   "bytes": 31868,
+   "category": "pdf_scanned",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-115",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Lathom Trade Centre (SYN)",
+    "date": "2025-10-12",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 3125.63,
+    "vat_number_present": true
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/heldout_v1/115_pdf_scanned.pdf",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "a51d3a76a1deafd08ef18398d01bf2c174fa6f5045d080016f1e384647e2917a"
+  },
+  {
+   "bytes": 31875,
+   "category": "pdf_scanned",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-116",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Nethergate Courier (SYN)",
+    "date": "2025-09-25",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 508.35,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/heldout_v1/116_pdf_scanned.pdf",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "006d70e6bc8c5f405f72002c739c1400add72ad48ed46d5d5bd1192d07203e8f"
+  },
+  {
+   "bytes": 27331,
+   "category": "pdf_scanned",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-117",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Thornley Architects (SYN)",
+    "date": "2025-06-20",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 2990.29,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/heldout_v1/117_pdf_scanned.pdf",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "f153b20c79ba00535aa5d886eefe0be19cee739a0483495d608ce58301008538"
+  },
+  {
+   "bytes": 32821,
+   "category": "pdf_scanned",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-118",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Garrow Office Supply (SYN)",
+    "date": "2025-08-05",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 1546.44,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/heldout_v1/118_pdf_scanned.pdf",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "e066acec431f4d7f757f88c6de2d3b3c4d427f5bce8c142f6f677f3a5a5bdbc0"
+  },
+  {
+   "bytes": 31062,
+   "category": "pdf_scanned",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-119",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Fenwick Hardware (SYN)",
+    "date": "2025-07-29",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 926.51,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/heldout_v1/119_pdf_scanned.pdf",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "57d6181284509c36d5f19878a56731b4e24d936c1c697a38446f956c12ce249b"
+  },
+  {
+   "bytes": 32937,
+   "category": "pdf_scanned",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-120",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Rudgwick Lettings (SYN)",
+    "date": "2025-10-18",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 613.07,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/heldout_v1/120_pdf_scanned.pdf",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "5388122ed065dea9824f5885257358072362675ef4b79ab47c6ef8648fa9deca"
+  },
+  {
+   "bytes": 30331,
+   "category": "pdf_scanned",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-121",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Garrow Office Supply (SYN)",
+    "date": "2025-07-07",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 2842.13,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/heldout_v1/121_pdf_scanned.pdf",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "848f6f99c10437bf0ae31f8c0e8b48b161afc0d8e5e7a29128471448d08ac3e4"
+  },
+  {
+   "bytes": 32993,
+   "category": "pdf_scanned",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-122",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Jessop Packaging (SYN)",
+    "date": "2025-05-13",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 2009.76,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/heldout_v1/122_pdf_scanned.pdf",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "765ddc894ba860fe011db71efd862e84128cffbb215a4ba4ac7f93ebe8d02aeb"
+  },
+  {
+   "bytes": 33067,
+   "category": "pdf_scanned",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-123",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Sandown Care (SYN)",
+    "date": "2025-08-02",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 1938.62,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/heldout_v1/123_pdf_scanned.pdf",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "0dceb3574ebba9fab6c810b74e5b525cc1e06596ac842ce3865e031dde22d3fc"
+  },
+  {
+   "bytes": 27981,
+   "category": "pdf_scanned",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-124",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Kilner Cloud (SYN)",
+    "date": "2025-11-12",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 1723.11,
+    "vat_number_present": true
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/heldout_v1/124_pdf_scanned.pdf",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "227660b16fb6bbc2aa8c5ff4e2b255837d44b4d1fa542be8e1d3e7acbf4c79e3"
+  },
+  {
+   "bytes": 33809,
+   "category": "pdf_scanned",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-125",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Nethergate Courier (SYN)",
+    "date": "2025-05-24",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 750.1,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/heldout_v1/125_pdf_scanned.pdf",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "268b399434352ecda615a3fb304e83e97a854433255b2470d608b5e12891e907"
+  },
+  {
+   "bytes": 31393,
+   "category": "pdf_scanned",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-126",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Rudgwick Lettings (SYN)",
+    "date": "2026-01-19",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 592.48,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/heldout_v1/126_pdf_scanned.pdf",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "5add3e0513d8a7dd4f4310ca900808ef74eeb277f22537d946f7c601cf513de6"
+  },
+  {
+   "bytes": 44839,
+   "category": "photo_png",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "heldout-127",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Rudgwick Lettings (SYN)",
+    "date": "2025-12-31",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 786.21,
+    "vat_number_present": true
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/127_photo_png.png",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "03be4e1dfcff02ecb6960f19c14aa05130c5f6720f337a22d7539779aa2b8850"
+  },
+  {
+   "bytes": 43318,
+   "category": "photo_png",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "heldout-128",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Nethergate Courier (SYN)",
+    "date": "2025-12-17",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 3104.59,
+    "vat_number_present": false
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/128_photo_png.png",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "8dd3915c04c13ac0ad5b02d23bbc1848595e3aad7577f05b65e97955294a0dc6"
+  },
+  {
+   "bytes": 48914,
+   "category": "photo_png",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "heldout-129",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Ivywell Broadband (SYN)",
+    "date": "2025-12-24",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 2197.83,
+    "vat_number_present": true
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/129_photo_png.png",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "3aba8f48c45d778c9642c84ebc727eeb8878d648b8a5c6617659541538de519e"
+  },
+  {
+   "bytes": 44122,
+   "category": "photo_png",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "heldout-130",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Pemberton & Rye (SYN)",
+    "date": "2025-09-05",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 524.57,
+    "vat_number_present": false
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/130_photo_png.png",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "a1dc36266a258743cf9d7caaebe169dce9292d34b346e6eb7296e6902c8fe4c9"
+  },
+  {
+   "bytes": 43633,
+   "category": "photo_png",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "heldout-131",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Hollis Diesel (SYN)",
+    "date": "2025-08-17",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 1449.97,
+    "vat_number_present": false
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/131_photo_png.png",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "8e11c9d3d1a88bf5146dc931a610af5407f16a3e267031a9db13cd1dba129e4a"
+  },
+  {
+   "bytes": 48171,
+   "category": "photo_png",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "heldout-132",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Kilner Cloud (SYN)",
+    "date": "2025-08-22",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 1900.85,
+    "vat_number_present": false
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/132_photo_png.png",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "1b0eb3f1d922c43770e230f8b2b3d2b4efed130a5bb9cac8bc2b1722ba663d20"
+  },
+  {
+   "bytes": 46021,
+   "category": "photo_png",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "heldout-133",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Thornley Architects (SYN)",
+    "date": "2026-03-02",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 828.56,
+    "vat_number_present": false
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/133_photo_png.png",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "07a240ad8e33b00405f20bdfd6e462f30f284d3ff82d12fc925976c3d8a58585"
+  },
+  {
+   "bytes": 52980,
+   "category": "photo_png",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "heldout-134",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Fenwick Hardware (SYN)",
+    "date": "2025-07-20",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 2884.21,
+    "vat_number_present": true
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/134_photo_png.png",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "a67e1ae2980d8a2e6fff27b736e4ec4b24d1781907bb7677b9a8e9997f964b0a"
+  },
+  {
+   "bytes": 42142,
+   "category": "photo_png",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "heldout-135",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Ivywell Broadband (SYN)",
+    "date": "2025-06-19",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 3065.71,
+    "vat_number_present": false
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/135_photo_png.png",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "ebe9357c70ed6aafb0b41a1b5432836d07e6132ce68fb3fc5355bb837eb425aa"
+  },
+  {
+   "bytes": 46568,
+   "category": "photo_png",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "heldout-136",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Pemberton & Rye (SYN)",
+    "date": "2026-02-17",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 1958.89,
+    "vat_number_present": false
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/136_photo_png.png",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "6525357123e672361d0adb2645faff392c6275ea324df49bec0fd8037ac41718"
+  },
+  {
+   "bytes": 39758,
+   "category": "photo_png",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "heldout-137",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Jessop Packaging (SYN)",
+    "date": "2026-03-14",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 54.22,
+    "vat_number_present": false
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/137_photo_png.png",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "620e536b48ab42e006987e8b086bff0660faa8cb94a3fa661ace6da352ddf527"
+  },
+  {
+   "bytes": 49876,
+   "category": "photo_png",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "heldout-138",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Marlow Printers (SYN)",
+    "date": "2025-07-08",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 1623.41,
+    "vat_number_present": true
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/138_photo_png.png",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "10794bfa5e50cc30809bf568d28a4aec3e6c19afe8a586d355188fa5ff017a62"
+  },
+  {
+   "bytes": 45306,
+   "category": "photo_png",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "heldout-139",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Rudgwick Lettings (SYN)",
+    "date": "2026-01-27",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 776.07,
+    "vat_number_present": false
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/139_photo_png.png",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "6eb8db1790699954108cdad794af4ce440d11afe8353dc906d434966be606a70"
+  },
+  {
+   "bytes": 40454,
+   "category": "photo_png",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "heldout-140",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Fenwick Hardware (SYN)",
+    "date": "2025-12-22",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 832.05,
+    "vat_number_present": false
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/140_photo_png.png",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "6aafc67a51e7448f39d6714324e93de2b5a19afa38760b36ef71232edf20cda1"
+  },
+  {
+   "bytes": 43545,
+   "category": "photo_png",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "heldout-141",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Hollis Diesel (SYN)",
+    "date": "2025-04-27",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 2012.55,
+    "vat_number_present": false
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/141_photo_png.png",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "e7e3c991c3b091efec841e44047965be4709c1b875bc540cc04de34f9e48c804"
+  },
+  {
+   "bytes": 44415,
+   "category": "photo_png",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "heldout-142",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Pemberton & Rye (SYN)",
+    "date": "2025-04-22",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 361.34,
+    "vat_number_present": false
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/142_photo_png.png",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "25d77b7852a86af3897e3a2bca0c223f157952f27dc06f74d9898bdc3dacc4bb"
+  },
+  {
+   "bytes": 46932,
+   "category": "photo_png",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "heldout-143",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Hollis Diesel (SYN)",
+    "date": "2025-12-09",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 687.43,
+    "vat_number_present": false
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/143_photo_png.png",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "7c54b52626b87dbbaedcb3fd5f29ce502b8e704f0ff3ac079635e0a1d115d035"
+  },
+  {
+   "bytes": 48428,
+   "category": "photo_png",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "heldout-144",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Marlow Printers (SYN)",
+    "date": "2025-07-11",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 1543.03,
+    "vat_number_present": true
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/144_photo_png.png",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "ab6c933abd707c7326ab2dc07a452e0674a74e9ad437b520b801275652ddb4b5"
+  },
+  {
+   "bytes": 42423,
+   "category": "photo_png",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "heldout-145",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Pemberton & Rye (SYN)",
+    "date": "2025-08-09",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 1372.03,
+    "vat_number_present": false
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/145_photo_png.png",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "1758978b2a92d02a787c6274dea8d16dbfe84e025666b98e16e479cd2175c05c"
+  },
+  {
+   "bytes": 40914,
+   "category": "photo_png",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "heldout-146",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Jessop Packaging (SYN)",
+    "date": "2025-10-06",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 2929.73,
+    "vat_number_present": false
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/146_photo_png.png",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "6c5bc1083fdaf1ce13f5a080c94c802dad2800b62fd0e2a0e876ff211cfdb643"
+  },
+  {
+   "bytes": 22076,
+   "category": "photo_jpeg",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "jpg",
+   "id": "heldout-147",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Thornley Architects (SYN)",
+    "date": "2025-10-13",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 1059.54,
+    "vat_number_present": false
+   },
+   "mime": "image/jpeg",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/147_photo_jpeg.jpg",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "77e389fa77c531cbf38f3b374765ca6f53dc9874d2508415560d54305941a8ce"
+  },
+  {
+   "bytes": 22588,
+   "category": "photo_jpeg",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "jpg",
+   "id": "heldout-148",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Fenwick Hardware (SYN)",
+    "date": "2025-10-05",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 1120.6,
+    "vat_number_present": false
+   },
+   "mime": "image/jpeg",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/148_photo_jpeg.jpg",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "248998f2161b67e6210391ac63cb49135cee3ebe1824f3b39a0a09ed50e3aecf"
+  },
+  {
+   "bytes": 24164,
+   "category": "photo_jpeg",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "jpg",
+   "id": "heldout-149",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Marlow Printers (SYN)",
+    "date": "2025-08-08",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 1393.09,
+    "vat_number_present": false
+   },
+   "mime": "image/jpeg",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/149_photo_jpeg.jpg",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "616774e042f34d9acc670147889507840e2ee1d6702583383235ccf4ce0b85ea"
+  },
+  {
+   "bytes": 18951,
+   "category": "photo_jpeg",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "jpg",
+   "id": "heldout-150",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Sandown Care (SYN)",
+    "date": "2025-11-24",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 1320.87,
+    "vat_number_present": false
+   },
+   "mime": "image/jpeg",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/150_photo_jpeg.jpg",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "818008d57c9b89f97f9ad42038cb22ef776654e29546a05e88370c54fe4c73fa"
+  },
+  {
+   "bytes": 21381,
+   "category": "photo_jpeg",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "jpg",
+   "id": "heldout-151",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Marlow Printers (SYN)",
+    "date": "2025-11-13",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 2565.92,
+    "vat_number_present": false
+   },
+   "mime": "image/jpeg",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/151_photo_jpeg.jpg",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "14fcf84d9b1b94a1c75f763d4c7e652169f585fb473ddcebf3931d33c526bc4e"
+  },
+  {
+   "bytes": 22018,
+   "category": "photo_jpeg",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "jpg",
+   "id": "heldout-152",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Kilner Cloud (SYN)",
+    "date": "2025-10-25",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 896.6,
+    "vat_number_present": false
+   },
+   "mime": "image/jpeg",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/152_photo_jpeg.jpg",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "44186ce2d4769e72d10c39090fde5ed4c22f883dab559af7f6de2d1a448b45e4"
+  },
+  {
+   "bytes": 18292,
+   "category": "photo_jpeg",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "jpg",
+   "id": "heldout-153",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Pemberton & Rye (SYN)",
+    "date": "2025-06-19",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 1985.3,
+    "vat_number_present": false
+   },
+   "mime": "image/jpeg",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/153_photo_jpeg.jpg",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "a852ee6531ca7160089c3794590f902a616a682aa22e35c78ec6d4e7db830379"
+  },
+  {
+   "bytes": 18595,
+   "category": "photo_jpeg",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "jpg",
+   "id": "heldout-154",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Fenwick Hardware (SYN)",
+    "date": "2025-05-18",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 2116.87,
+    "vat_number_present": false
+   },
+   "mime": "image/jpeg",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/154_photo_jpeg.jpg",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "a0aee07d99b2f89b0d1f7e98e0abc27a5aa526125e5b5313f38de55efa3d23c6"
+  },
+  {
+   "bytes": 18343,
+   "category": "photo_jpeg",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "jpg",
+   "id": "heldout-155",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Nethergate Courier (SYN)",
+    "date": "2025-08-02",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 254.34,
+    "vat_number_present": false
+   },
+   "mime": "image/jpeg",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/155_photo_jpeg.jpg",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "a60f12f894f73aad906c77a1601725ee1744ac577bd726d4be9b79b173f6caa1"
+  },
+  {
+   "bytes": 18072,
+   "category": "photo_jpeg",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "jpg",
+   "id": "heldout-156",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Oakhurst Surveyors (SYN)",
+    "date": "2025-06-15",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 313.3,
+    "vat_number_present": false
+   },
+   "mime": "image/jpeg",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/156_photo_jpeg.jpg",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "c2b6d190bd3cee3c85307ad9dda2ec66fbb768f89ba5395c5cf48a4503cf4d42"
+  },
+  {
+   "bytes": 23583,
+   "category": "photo_jpeg",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "jpg",
+   "id": "heldout-157",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Nethergate Courier (SYN)",
+    "date": "2026-01-14",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 2690.04,
+    "vat_number_present": true
+   },
+   "mime": "image/jpeg",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/157_photo_jpeg.jpg",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "95fbf7aec9362c19a680245b209d03f27736be39e6469e5d62b75a15cf04b8e8"
+  },
+  {
+   "bytes": 19674,
+   "category": "photo_jpeg",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "jpg",
+   "id": "heldout-158",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Lathom Trade Centre (SYN)",
+    "date": "2026-02-12",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 943.69,
+    "vat_number_present": false
+   },
+   "mime": "image/jpeg",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/158_photo_jpeg.jpg",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "3c40cb8ee15abe7a0a7dc7eb4df96b71dfba39a6e4b879e30bc449d24074eee8"
+  },
+  {
+   "bytes": 22135,
+   "category": "photo_jpeg",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "jpg",
+   "id": "heldout-159",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Sandown Care (SYN)",
+    "date": "2026-01-17",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 1053.11,
+    "vat_number_present": false
+   },
+   "mime": "image/jpeg",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/159_photo_jpeg.jpg",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "0cd7102facfc78bf864e7a65be0c3be16fb3312bd33c60326d151afeefa7a568"
+  },
+  {
+   "bytes": 19640,
+   "category": "photo_jpeg",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "jpg",
+   "id": "heldout-160",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Marlow Printers (SYN)",
+    "date": "2025-07-12",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 2926.69,
+    "vat_number_present": false
+   },
+   "mime": "image/jpeg",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/160_photo_jpeg.jpg",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "ee396b7ccc307021df4521472d503e86eeea2b4d7b731e28bc0fdec21be51c11"
+  },
+  {
+   "bytes": 20855,
+   "category": "photo_jpeg",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "jpg",
+   "id": "heldout-161",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Marlow Printers (SYN)",
+    "date": "2025-12-26",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 2742.81,
+    "vat_number_present": true
+   },
+   "mime": "image/jpeg",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/161_photo_jpeg.jpg",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "0a8ca5e7e24a69a3e9c213bfc52dfd1cfc358d3e34b49a7dfa658c8fc9a4f4fa"
+  },
+  {
+   "bytes": 17607,
+   "category": "photo_jpeg",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "jpg",
+   "id": "heldout-162",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Quarry Dental (SYN)",
+    "date": "2025-11-14",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 449.66,
+    "vat_number_present": false
+   },
+   "mime": "image/jpeg",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/162_photo_jpeg.jpg",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "491035b290d3028274a07ebf6fc3b6f23a9ecd756638f09fbe731ab936c1126e"
+  },
+  {
+   "bytes": 20070,
+   "category": "photo_jpeg",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "jpg",
+   "id": "heldout-163",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Nethergate Courier (SYN)",
+    "date": "2026-02-25",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 2403.92,
+    "vat_number_present": false
+   },
+   "mime": "image/jpeg",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/163_photo_jpeg.jpg",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "d9ef77663a28df955a1370829cd77ccabe4f7e1e2394d7863929ea0b98653163"
+  },
+  {
+   "bytes": 19931,
+   "category": "photo_jpeg",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "jpg",
+   "id": "heldout-164",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Lathom Trade Centre (SYN)",
+    "date": "2026-01-02",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 2801.58,
+    "vat_number_present": true
+   },
+   "mime": "image/jpeg",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/164_photo_jpeg.jpg",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "26e3a01716fa9832818856eb65211f147aa5124493759751354be46921f2abc0"
+  },
+  {
+   "bytes": 19237,
+   "category": "photo_jpeg",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "jpg",
+   "id": "heldout-165",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Thornley Architects (SYN)",
+    "date": "2025-06-16",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 1764.96,
+    "vat_number_present": false
+   },
+   "mime": "image/jpeg",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/165_photo_jpeg.jpg",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "9094b372b1cfbae9d6d24eee9cefed9923468cf858bdf45fc646fc3213507a5f"
+  },
+  {
+   "bytes": 23781,
+   "category": "photo_jpeg",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "jpg",
+   "id": "heldout-166",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Garrow Office Supply (SYN)",
+    "date": "2025-09-16",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 1799.7,
+    "vat_number_present": false
+   },
+   "mime": "image/jpeg",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/166_photo_jpeg.jpg",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "4d119a686d5a84ff0aebf495f8491780aa2831afa213f384b91ffb58ab685bf7"
+  },
+  {
+   "bytes": 221,
+   "category": "ambiguous_date",
+   "expected_outcome": "extract",
+   "flags": {
+    "ambiguous_fields": [
+     "date"
+    ]
+   },
+   "format": "txt",
+   "id": "heldout-167",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Thornley Architects (SYN)",
+    "date": "2025-07-10",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 2049.85,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/167_ambiguous_date.txt",
+   "review": {
+    "status": "needs_double_review"
+   },
+   "sha256": "521171203f9ed4f73bef0ebb0bae04e5341d47fcba908b1f11b042bac373194b"
+  },
+  {
+   "bytes": 247,
+   "category": "ambiguous_date",
+   "expected_outcome": "extract",
+   "flags": {
+    "ambiguous_fields": [
+     "date"
+    ]
+   },
+   "format": "txt",
+   "id": "heldout-168",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Hollis Diesel (SYN)",
+    "date": "2025-09-12",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 2032.42,
+    "vat_number_present": true
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/168_ambiguous_date.txt",
+   "review": {
+    "status": "needs_double_review"
+   },
+   "sha256": "ac78214ab3f46d616bc9a85188ae08be1c733556279b60cde5e4ff129f51865a"
+  },
+  {
+   "bytes": 227,
+   "category": "ambiguous_date",
+   "expected_outcome": "extract",
+   "flags": {
+    "ambiguous_fields": [
+     "date"
+    ]
+   },
+   "format": "txt",
+   "id": "heldout-169",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Garrow Office Supply (SYN)",
+    "date": "2025-10-02",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 546.7,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/169_ambiguous_date.txt",
+   "review": {
+    "status": "needs_double_review"
+   },
+   "sha256": "cfe7ead67e2096422a8f134a273e8641786a9ed1230ce7cfe67d98d740ebb1f8"
+  },
+  {
+   "bytes": 221,
+   "category": "ambiguous_date",
+   "expected_outcome": "extract",
+   "flags": {
+    "ambiguous_fields": [
+     "date"
+    ]
+   },
+   "format": "txt",
+   "id": "heldout-170",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Rudgwick Lettings (SYN)",
+    "date": "2025-08-03",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 2511.43,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/170_ambiguous_date.txt",
+   "review": {
+    "status": "needs_double_review"
+   },
+   "sha256": "705483781953d094e8a6aa612ae04c5507bcafd304fbd10462c4e35085ad4a7a"
+  },
+  {
+   "bytes": 223,
+   "category": "ambiguous_date",
+   "expected_outcome": "extract",
+   "flags": {
+    "ambiguous_fields": [
+     "date"
+    ]
+   },
+   "format": "txt",
+   "id": "heldout-171",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Nethergate Courier (SYN)",
+    "date": "2026-02-01",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 204.84,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/171_ambiguous_date.txt",
+   "review": {
+    "status": "needs_double_review"
+   },
+   "sha256": "9a1e630bb57a3873195af651d94a5e9264eb040488a8ee5e89f5c95064fbd59c"
+  },
+  {
+   "bytes": 222,
+   "category": "ambiguous_date",
+   "expected_outcome": "extract",
+   "flags": {
+    "ambiguous_fields": [
+     "date"
+    ]
+   },
+   "format": "txt",
+   "id": "heldout-172",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Fenwick Hardware (SYN)",
+    "date": "2025-10-03",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 632.49,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/172_ambiguous_date.txt",
+   "review": {
+    "status": "needs_double_review"
+   },
+   "sha256": "3d90223bed73a2b7e6dbdc95291f5fd124bccad8379d73b65c4141394a7901d9"
+  },
+  {
+   "bytes": 217,
+   "category": "ambiguous_date",
+   "expected_outcome": "extract",
+   "flags": {
+    "ambiguous_fields": [
+     "date"
+    ]
+   },
+   "format": "txt",
+   "id": "heldout-173",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Pemberton & Rye (SYN)",
+    "date": "2025-12-04",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 2384.82,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/173_ambiguous_date.txt",
+   "review": {
+    "status": "needs_double_review"
+   },
+   "sha256": "9dd007ba30a0d9e587ed506bc8524630b0c023cc8cb17127897b197e5e349fb1"
+  },
+  {
+   "bytes": 227,
+   "category": "ambiguous_date",
+   "expected_outcome": "extract",
+   "flags": {
+    "ambiguous_fields": [
+     "date"
+    ]
+   },
+   "format": "txt",
+   "id": "heldout-174",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Kilner Cloud (SYN)",
+    "date": "2025-06-05",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 2860.16,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/174_ambiguous_date.txt",
+   "review": {
+    "status": "needs_double_review"
+   },
+   "sha256": "ae96cd2a3e6d99f6d08c8007c64fef86b6d88d7ca3e0f21d218ca714092e75a7"
+  },
+  {
+   "bytes": 222,
+   "category": "ambiguous_date",
+   "expected_outcome": "extract",
+   "flags": {
+    "ambiguous_fields": [
+     "date"
+    ]
+   },
+   "format": "txt",
+   "id": "heldout-175",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Ivywell Broadband (SYN)",
+    "date": "2025-08-06",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 69.61,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/175_ambiguous_date.txt",
+   "review": {
+    "status": "needs_double_review"
+   },
+   "sha256": "fbff8a2230649a128c6c98efc210d0ea01cc55436b5d91e42defb12b2e013eaa"
+  },
+  {
+   "bytes": 215,
+   "category": "ambiguous_date",
+   "expected_outcome": "extract",
+   "flags": {
+    "ambiguous_fields": [
+     "date"
+    ]
+   },
+   "format": "txt",
+   "id": "heldout-176",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Sandown Care (SYN)",
+    "date": "2026-01-11",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 2644.35,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/176_ambiguous_date.txt",
+   "review": {
+    "status": "needs_double_review"
+   },
+   "sha256": "d7674a778c39accf9ff35e6b938734571ccd751829903368d269ffa6a1db3f50"
+  },
+  {
+   "bytes": 252,
+   "category": "ambiguous_date",
+   "expected_outcome": "extract",
+   "flags": {
+    "ambiguous_fields": [
+     "date"
+    ]
+   },
+   "format": "txt",
+   "id": "heldout-177",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Jessop Packaging (SYN)",
+    "date": "2026-02-09",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 1251.85,
+    "vat_number_present": true
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/177_ambiguous_date.txt",
+   "review": {
+    "status": "needs_double_review"
+   },
+   "sha256": "cf2d15c16e137978581a0384612c8877e1ddb2c53e7bf69ef897d42f9888f91a"
+  },
+  {
+   "bytes": 221,
+   "category": "ambiguous_date",
+   "expected_outcome": "extract",
+   "flags": {
+    "ambiguous_fields": [
+     "date"
+    ]
+   },
+   "format": "txt",
+   "id": "heldout-178",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Marlow Printers (SYN)",
+    "date": "2025-08-06",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 2076.47,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/178_ambiguous_date.txt",
+   "review": {
+    "status": "needs_double_review"
+   },
+   "sha256": "2628d3111dd85d09c817d8f2bd2af98c237eaa43e6840479c3bada0c1d4fd74b"
+  },
+  {
+   "bytes": 197,
+   "category": "null_date",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "date"
+    ]
+   },
+   "format": "txt",
+   "id": "heldout-179",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Sandown Care (SYN)",
+    "date": null,
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 3013.59,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/179_null_date.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "862f4f8945f9896733613b3992d9963fafcd8fcecf2fbe953a5460713e2eeb44"
+  },
+  {
+   "bytes": 250,
+   "category": "null_date",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "date"
+    ]
+   },
+   "format": "txt",
+   "id": "heldout-180",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Hollis Diesel (SYN)",
+    "date": null,
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 824.7,
+    "vat_number_present": true
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/180_null_date.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "ea346f7329e97c8a6462d20e945d451a439052afd8c82631882ba7d0a457718f"
+  },
+  {
+   "bytes": 198,
+   "category": "null_date",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "date"
+    ]
+   },
+   "format": "txt",
+   "id": "heldout-181",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Kilner Cloud (SYN)",
+    "date": null,
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 2057.99,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/181_null_date.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "66b3a69f612a4d843b11997767cebed68f1e4b500d6662127a4835704ba1fcb8"
+  },
+  {
+   "bytes": 211,
+   "category": "null_date",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "date"
+    ]
+   },
+   "format": "txt",
+   "id": "heldout-182",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Sandown Care (SYN)",
+    "date": null,
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 2156.2,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/182_null_date.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "486e843a1e9ce9154f1d4a30df34f46272424d771e3d7f299b4fa6d0158b7a32"
+  },
+  {
+   "bytes": 201,
+   "category": "null_date",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "date"
+    ]
+   },
+   "format": "txt",
+   "id": "heldout-183",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Marlow Printers (SYN)",
+    "date": null,
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 2674.7,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/183_null_date.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "7c283b11e9f182c4913e280670017fa8dc544aa5c10bff092c3d6c46332d2000"
+  },
+  {
+   "bytes": 221,
+   "category": "null_date",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "date"
+    ]
+   },
+   "format": "txt",
+   "id": "heldout-184",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Nethergate Courier (SYN)",
+    "date": null,
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 1922.45,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/184_null_date.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "90939b2f11ffda95620c2b8da7e634fdd42477e1237256e5fd3242c7d4aa36be"
+  },
+  {
+   "bytes": 197,
+   "category": "null_date",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "date"
+    ]
+   },
+   "format": "txt",
+   "id": "heldout-185",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Sandown Care (SYN)",
+    "date": null,
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 2093.69,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/185_null_date.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "feb7e44c33eedff9dabe313c1dc6e9bcda4260a070d6d9c1661dd300ee098933"
+  },
+  {
+   "bytes": 225,
+   "category": "null_date",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "date"
+    ]
+   },
+   "format": "txt",
+   "id": "heldout-186",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Marlow Printers (SYN)",
+    "date": null,
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 1425.3,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/186_null_date.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "d0c93ea880defce01642061e3b4eb368943c9185a4d5a3ac620171233099f70c"
+  },
+  {
+   "bytes": 149,
+   "category": "null_total",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "total"
+    ]
+   },
+   "format": "txt",
+   "id": "heldout-187",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Quarry Dental (SYN)",
+    "date": "2025-11-09",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": null,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/187_null_total.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "42220a2f22fda149e8b8193b54f546e8fa28488a983e6f54b20fba8e8fbe2d9e"
+  },
+  {
+   "bytes": 176,
+   "category": "null_total",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "total"
+    ]
+   },
+   "format": "txt",
+   "id": "heldout-188",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Ivywell Broadband (SYN)",
+    "date": "2025-11-03",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": null,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/188_null_total.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "719d16e588e2f144aed147658ea0a178d08b61be52b49750da62b73975344bb7"
+  },
+  {
+   "bytes": 157,
+   "category": "null_total",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "total"
+    ]
+   },
+   "format": "txt",
+   "id": "heldout-189",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Ivywell Broadband (SYN)",
+    "date": "2025-09-14",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": null,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/189_null_total.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "fbe79abaed9942c2e5226efdba1bd6161211516f13af0d71bff17a2553f909af"
+  },
+  {
+   "bytes": 167,
+   "category": "null_total",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "total"
+    ]
+   },
+   "format": "txt",
+   "id": "heldout-190",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Quarry Dental (SYN)",
+    "date": "2025-09-14",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": null,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/190_null_total.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "d9fe9bf81ef4306c620ca5c4e007f2bf85fbc6bc90dd6a7c8e420bc1e2eaf6b3"
+  },
+  {
+   "bytes": 158,
+   "category": "null_total",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "total"
+    ]
+   },
+   "format": "txt",
+   "id": "heldout-191",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Lathom Trade Centre (SYN)",
+    "date": "2025-10-19",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": null,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/191_null_total.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "6567352faa3f8b1ca45a079ca463512ad5d1a1c19f934da30bbf87937ac3b139"
+  },
+  {
+   "bytes": 203,
+   "category": "null_total",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "total"
+    ]
+   },
+   "format": "txt",
+   "id": "heldout-192",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Hollis Diesel (SYN)",
+    "date": "2026-03-11",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": null,
+    "vat_number_present": true
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/192_null_total.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "791fc2af98f284cfd85785e9299b9cb6207dbc6f5a5e374a406513545c215ce3"
+  },
+  {
+   "bytes": 149,
+   "category": "null_total",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "total"
+    ]
+   },
+   "format": "txt",
+   "id": "heldout-193",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Quarry Dental (SYN)",
+    "date": "2025-07-15",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": null,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/193_null_total.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "631796978164972e2ddd71732371e976fc1dcc267341f8597f31e660f4460baf"
+  },
+  {
+   "bytes": 208,
+   "category": "null_total",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "total"
+    ]
+   },
+   "format": "txt",
+   "id": "heldout-194",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Hollis Diesel (SYN)",
+    "date": "2026-01-17",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": null,
+    "vat_number_present": true
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/194_null_total.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "c4baadda49a7a23f482270d7d505b03cadef08e2ba2e39df23fe72ea32d722ac"
+  },
+  {
+   "bytes": 239,
+   "category": "wrong_year",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-195",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Sandown Care (SYN)",
+    "date": "2024-06-14",
+    "doc_type": "sales_invoice",
+    "issue": "wrong_year",
+    "total": 276.9,
+    "vat_number_present": true
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/195_wrong_year.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "a7a9737626f22f4a031bcbcd40bd97a17bbfda280b62db16498bcc0e2279ec29"
+  },
+  {
+   "bytes": 1611,
+   "category": "wrong_year",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-196",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Kilner Cloud (SYN)",
+    "date": "2023-12-19",
+    "doc_type": "purchase_invoice",
+    "issue": "wrong_year",
+    "total": 751.91,
+    "vat_number_present": true
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/heldout_v1/196_wrong_year.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "c61664028909593e9974d7eb7d1994a4c759be5e1fe19537d1ee2a2a4324132d"
+  },
+  {
+   "bytes": 219,
+   "category": "wrong_year",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-197",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Fenwick Hardware (SYN)",
+    "date": "2024-11-06",
+    "doc_type": "purchase_receipt",
+    "issue": "wrong_year",
+    "total": 635.25,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/197_wrong_year.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "fe320ae6d23adf49be15a522c348d812fed8129db00d97d39cf15e0304bef6b6"
+  },
+  {
+   "bytes": 1625,
+   "category": "wrong_year",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-198",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Oakhurst Surveyors (SYN)",
+    "date": "2023-07-31",
+    "doc_type": "sales_invoice",
+    "issue": "wrong_year",
+    "total": 3097.09,
+    "vat_number_present": true
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/heldout_v1/198_wrong_year.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "f0b93687ebfd56a39033d20f410b1257ddfc37df4a46572ef5c86c46cf1144c7"
+  },
+  {
+   "bytes": 231,
+   "category": "wrong_year",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-199",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Lathom Trade Centre (SYN)",
+    "date": "2025-01-28",
+    "doc_type": "purchase_invoice",
+    "issue": "wrong_year",
+    "total": 1639.62,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/199_wrong_year.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "eccf22e773d8e594d50485a6effe745877b9925ad0b30e4a4ac3dac600b02e24"
+  },
+  {
+   "bytes": 1595,
+   "category": "wrong_year",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-200",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Garrow Office Supply (SYN)",
+    "date": "2023-09-26",
+    "doc_type": "purchase_receipt",
+    "issue": "wrong_year",
+    "total": 1729.48,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/heldout_v1/200_wrong_year.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "26e67f58a2b07b6c2533a957ff9f4e85975d377c98a2724b0f6b7423a5768c17"
+  },
+  {
+   "bytes": 214,
+   "category": "wrong_year",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-201",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Sandown Care (SYN)",
+    "date": "2024-07-05",
+    "doc_type": "sales_invoice",
+    "issue": "wrong_year",
+    "total": 2709.78,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/201_wrong_year.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "5d0f0127bce2d51991325fe0597583cd73bc7edc91d4767954b8c3eda9cd17d1"
+  },
+  {
+   "bytes": 1587,
+   "category": "wrong_year",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-202",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Marlow Printers (SYN)",
+    "date": "2023-10-10",
+    "doc_type": "purchase_invoice",
+    "issue": "wrong_year",
+    "total": 1335.89,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/heldout_v1/202_wrong_year.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "05a63ba09014c90e4d3d8de04b489dedd4e585cfee03d66cbaa7815b64aa5337"
+  },
+  {
+   "bytes": 224,
+   "category": "wrong_year",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-203",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Nethergate Courier (SYN)",
+    "date": "2024-04-17",
+    "doc_type": "purchase_receipt",
+    "issue": "wrong_year",
+    "total": 2940.32,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/203_wrong_year.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "4fadaafac22565627cef47ba1275a8834119b6d065e49290979105ff6bb4267f"
+  },
+  {
+   "bytes": 1596,
+   "category": "wrong_year",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-204",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Quarry Dental (SYN)",
+    "date": "2023-12-07",
+    "doc_type": "sales_invoice",
+    "issue": "wrong_year",
+    "total": 2230.06,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/heldout_v1/204_wrong_year.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "73cfaf9fd6496f57db80afc0b178df1007f994d5a3dea6b3fbb9ff18a3d7ab25"
+  },
+  {
+   "bytes": 225,
+   "category": "wrong_year",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-205",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Marlow Printers (SYN)",
+    "date": "2024-10-29",
+    "doc_type": "purchase_invoice",
+    "issue": "wrong_year",
+    "total": 2870.46,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/205_wrong_year.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "9aceca97a9c39ca922a6586c75575e4def85ac9b927d58dbfa3bed7622d257c1"
+  },
+  {
+   "bytes": 1617,
+   "category": "wrong_year",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "heldout-206",
+   "labels": {
+    "addressed_to": "Harlow Heldout Services (SYNTHETIC)",
+    "counterparty": "Nethergate Courier (SYN)",
+    "date": "2023-11-13",
+    "doc_type": "purchase_receipt",
+    "issue": "wrong_year",
+    "total": 2738.24,
+    "vat_number_present": true
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/heldout_v1/206_wrong_year.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "e1d90efd547a92a440a42f4ad15a7ae035c466343fdcda661bcf057f8da9af96"
+  },
+  {
+   "bytes": 204,
+   "category": "wrong_client",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-207",
+   "labels": {
+    "addressed_to": "Ashdown Tutors Ltd (SYNTHETIC)",
+    "counterparty": "Sandown Care (SYN)",
+    "date": "2025-09-07",
+    "doc_type": "sales_invoice",
+    "issue": "wrong_client",
+    "total": 75.66,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/207_wrong_client.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "10ad86b0e6fd95358d386e14665cbe638e231180a198c994a0346738cedf39bf"
+  },
+  {
+   "bytes": 49386,
+   "category": "wrong_client",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "heldout-208",
+   "labels": {
+    "addressed_to": "Bramwell Print Ltd (SYNTHETIC)",
+    "counterparty": "Garrow Office Supply (SYN)",
+    "date": "2025-07-29",
+    "doc_type": "purchase_invoice",
+    "issue": "wrong_client",
+    "total": 1762.53,
+    "vat_number_present": false
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/208_wrong_client.png",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "1629b2c4d77ed26c649ff9448bae9f3e4fb8ecaa3f3f3cecfba2b49c99a1386b"
+  },
+  {
+   "bytes": 218,
+   "category": "wrong_client",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-209",
+   "labels": {
+    "addressed_to": "Bramwell Print Ltd (SYNTHETIC)",
+    "counterparty": "Garrow Office Supply (SYN)",
+    "date": "2026-01-11",
+    "doc_type": "purchase_receipt",
+    "issue": "wrong_client",
+    "total": 540.43,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/209_wrong_client.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "7de733886d843cb44565e1932ba4c951e48ed30c3683285f49f1ec81229db859"
+  },
+  {
+   "bytes": 42640,
+   "category": "wrong_client",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "heldout-210",
+   "labels": {
+    "addressed_to": "Kestrel Cycles Ltd (SYNTHETIC)",
+    "counterparty": "Quarry Dental (SYN)",
+    "date": "2025-06-30",
+    "doc_type": "sales_invoice",
+    "issue": "wrong_client",
+    "total": 1642.94,
+    "vat_number_present": false
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/210_wrong_client.png",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "c0981f69c82352e7e62405411d209bc06e069dd93ad7d5f499ffc0c828022cee"
+  },
+  {
+   "bytes": 212,
+   "category": "wrong_client",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-211",
+   "labels": {
+    "addressed_to": "Kestrel Cycles Ltd (SYNTHETIC)",
+    "counterparty": "Hollis Diesel (SYN)",
+    "date": "2026-03-08",
+    "doc_type": "purchase_invoice",
+    "issue": "wrong_client",
+    "total": 3011.06,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/211_wrong_client.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "4ff63ef33f9a37f30ff77527947d1978f317719ef2df945e9133e8fc1862c41c"
+  },
+  {
+   "bytes": 45098,
+   "category": "wrong_client",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "heldout-212",
+   "labels": {
+    "addressed_to": "Ashdown Tutors Ltd (SYNTHETIC)",
+    "counterparty": "Ivywell Broadband (SYN)",
+    "date": "2026-02-03",
+    "doc_type": "purchase_receipt",
+    "issue": "wrong_client",
+    "total": 826.54,
+    "vat_number_present": false
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/212_wrong_client.png",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "e4059ab6496772c143386ccc4ae078bee8a7ad5bfc6ea492585b3a2c11f7068e"
+  },
+  {
+   "bytes": 219,
+   "category": "wrong_client",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-213",
+   "labels": {
+    "addressed_to": "Bramwell Print Ltd (SYNTHETIC)",
+    "counterparty": "Pemberton & Rye (SYN)",
+    "date": "2025-09-30",
+    "doc_type": "sales_invoice",
+    "issue": "wrong_client",
+    "total": 1588.66,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/213_wrong_client.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "7da41add768c933269813176a184ad99a195754368461de9e55ec205413baf61"
+  },
+  {
+   "bytes": 48661,
+   "category": "wrong_client",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "heldout-214",
+   "labels": {
+    "addressed_to": "Bramwell Print Ltd (SYNTHETIC)",
+    "counterparty": "Nethergate Courier (SYN)",
+    "date": "2025-04-28",
+    "doc_type": "purchase_invoice",
+    "issue": "wrong_client",
+    "total": 1468.39,
+    "vat_number_present": false
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/214_wrong_client.png",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "674d301ec4d91a65cfc14e459649d73f4989a5ee243e1fc9103fa542bae33d05"
+  },
+  {
+   "bytes": 214,
+   "category": "wrong_client",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-215",
+   "labels": {
+    "addressed_to": "Ashdown Tutors Ltd (SYNTHETIC)",
+    "counterparty": "Jessop Packaging (SYN)",
+    "date": "2026-02-22",
+    "doc_type": "purchase_receipt",
+    "issue": "wrong_client",
+    "total": 598.66,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/215_wrong_client.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "e29e6a6c75eb8de8a27695ba6206b36a99a5dcb1564146cac3f7ae0e4a76d0de"
+  },
+  {
+   "bytes": 40211,
+   "category": "wrong_client",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "heldout-216",
+   "labels": {
+    "addressed_to": "Kestrel Cycles Ltd (SYNTHETIC)",
+    "counterparty": "Oakhurst Surveyors (SYN)",
+    "date": "2026-01-11",
+    "doc_type": "sales_invoice",
+    "issue": "wrong_client",
+    "total": 1071.26,
+    "vat_number_present": false
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/216_wrong_client.png",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "157437ba60964f8d8e468981762a13be1e5ae23f2d43ce26eaeb50d35601a836"
+  },
+  {
+   "bytes": 216,
+   "category": "wrong_client",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "heldout-217",
+   "labels": {
+    "addressed_to": "Bramwell Print Ltd (SYNTHETIC)",
+    "counterparty": "Fenwick Hardware (SYN)",
+    "date": "2026-02-18",
+    "doc_type": "purchase_invoice",
+    "issue": "wrong_client",
+    "total": 2370.79,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/217_wrong_client.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "cccffa26a441e9694dcd00b88fe363bd5cba2304e9e5617dee8383fd79cff846"
+  },
+  {
+   "bytes": 42184,
+   "category": "wrong_client",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "heldout-218",
+   "labels": {
+    "addressed_to": "Bramwell Print Ltd (SYNTHETIC)",
+    "counterparty": "Lathom Trade Centre (SYN)",
+    "date": "2025-09-19",
+    "doc_type": "purchase_receipt",
+    "issue": "wrong_client",
+    "total": 1574.38,
+    "vat_number_present": false
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/heldout_v1/218_wrong_client.png",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "c11c0f781b3058585bebfd686a92c0a847e47cbb507623310c810f5298abf59d"
+  },
+  {
+   "bytes": 108,
+   "category": "junk",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "date",
+     "total",
+     "addressed_to"
+    ]
+   },
+   "format": "txt",
+   "id": "heldout-219",
+   "labels": {
+    "addressed_to": null,
+    "counterparty": "Anatolia Grill",
+    "date": null,
+    "doc_type": "other",
+    "issue": "not_a_business_doc",
+    "total": null,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/219_junk.txt",
+   "review": {
+    "decided_by": "the reviewer, relayed by the founder (same rule as dev-111/dev-113)",
+    "decided_on": "2026-10-12",
+    "evidence": "no run: the held-out set has never been run with a model; the rule was set on dev_v1",
+    "previous": {
+     "counterparty": null
+    },
+    "status": "reviewer_corrected"
+   },
+   "sha256": "b80e33d8f75056061ee51dea149f0dfa3445c2ae16859c02cdf94a966e3194d8"
+  },
+  {
+   "bytes": 107,
+   "category": "junk",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "date",
+     "total",
+     "counterparty",
+     "addressed_to"
+    ]
+   },
+   "format": "txt",
+   "id": "heldout-220",
+   "labels": {
+    "addressed_to": null,
+    "counterparty": null,
+    "date": null,
+    "doc_type": "other",
+    "issue": "not_a_business_doc",
+    "total": null,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/220_junk.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "f6103041a4b2c1890139e5d5512c0b6fb80d9277a564c7ce548492c9e08b946f"
+  },
+  {
+   "bytes": 115,
+   "category": "junk",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "date",
+     "total",
+     "counterparty",
+     "addressed_to"
+    ]
+   },
+   "format": "txt",
+   "id": "heldout-221",
+   "labels": {
+    "addressed_to": null,
+    "counterparty": null,
+    "date": null,
+    "doc_type": "other",
+    "issue": "not_a_business_doc",
+    "total": null,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/221_junk.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "d660efbbcd5b865711e608baa8865b44ef50e26ff429cd9ef8a0d21909780fde"
+  },
+  {
+   "bytes": 77,
+   "category": "junk",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "date",
+     "total",
+     "counterparty",
+     "addressed_to"
+    ]
+   },
+   "format": "txt",
+   "id": "heldout-222",
+   "labels": {
+    "addressed_to": null,
+    "counterparty": null,
+    "date": null,
+    "doc_type": "other",
+    "issue": "not_a_business_doc",
+    "total": null,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/222_junk.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "31031b3b45942684ebb4abafeb04d02b521156f39d4a7f69a45e7dfb44acc792"
+  },
+  {
+   "bytes": 94,
+   "category": "junk",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "date",
+     "total",
+     "counterparty",
+     "addressed_to"
+    ]
+   },
+   "format": "txt",
+   "id": "heldout-223",
+   "labels": {
+    "addressed_to": null,
+    "counterparty": null,
+    "date": null,
+    "doc_type": "other",
+    "issue": "not_a_business_doc",
+    "total": null,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/223_junk.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "f2f3d309676041587d731660e8cd6663e450ba9d0fe7816746aef1ba854646d9"
+  },
+  {
+   "bytes": 82,
+   "category": "junk",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "date",
+     "total",
+     "counterparty",
+     "addressed_to"
+    ]
+   },
+   "format": "txt",
+   "id": "heldout-224",
+   "labels": {
+    "addressed_to": null,
+    "counterparty": null,
+    "date": null,
+    "doc_type": "other",
+    "issue": "not_a_business_doc",
+    "total": null,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/224_junk.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "7c5a56f2048f264f6d1c0d33f02a0ee2786a252572c8c18813a3b721e106b525"
+  },
+  {
+   "bytes": 92,
+   "category": "junk",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "date",
+     "total",
+     "counterparty",
+     "addressed_to"
+    ]
+   },
+   "format": "txt",
+   "id": "heldout-225",
+   "labels": {
+    "addressed_to": null,
+    "counterparty": null,
+    "date": null,
+    "doc_type": "other",
+    "issue": "not_a_business_doc",
+    "total": null,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/225_junk.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "3404b921bcb9257317d91d05657cbf230141b231507e1831e2d7361621a6f987"
+  },
+  {
+   "bytes": 92,
+   "category": "junk",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "date",
+     "total",
+     "counterparty",
+     "addressed_to"
+    ]
+   },
+   "format": "txt",
+   "id": "heldout-226",
+   "labels": {
+    "addressed_to": null,
+    "counterparty": null,
+    "date": null,
+    "doc_type": "other",
+    "issue": "not_a_business_doc",
+    "total": null,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/226_junk.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "322636d37ba94e932f0ed515b61c99f5763ef2f2258f9d60860e6c88105ac443"
+  },
+  {
+   "bytes": 149,
+   "category": "junk",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "date",
+     "total",
+     "counterparty",
+     "addressed_to"
+    ]
+   },
+   "format": "txt",
+   "id": "heldout-227",
+   "labels": {
+    "addressed_to": null,
+    "counterparty": null,
+    "date": null,
+    "doc_type": "other",
+    "issue": "not_a_business_doc",
+    "total": null,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/227_junk.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "cff48bb458fb430944b309a044a2f057f7ffd7df4b05f562b098ab529d31beeb"
+  },
+  {
+   "bytes": 100,
+   "category": "junk",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "date",
+     "total",
+     "counterparty",
+     "addressed_to"
+    ]
+   },
+   "format": "txt",
+   "id": "heldout-228",
+   "labels": {
+    "addressed_to": null,
+    "counterparty": null,
+    "date": null,
+    "doc_type": "other",
+    "issue": "not_a_business_doc",
+    "total": null,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/heldout_v1/228_junk.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "96494230575d620fb78c93d1bc4fceabe87b4bf5fb22770cc75ca3456087e0f5"
+  },
+  {
+   "bytes": 26568,
+   "category": "unsupported",
+   "expected_outcome": "unsupported",
+   "flags": {
+    "unsupported_kind": "trunc_png"
+   },
+   "format": "png",
+   "id": "heldout-229",
+   "mime": null,
+   "modality": null,
+   "pages": null,
+   "path": "data/eval/heldout_v1/229_unsupported.png",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "7424e71c5912a724457832020deb113cfc655753d2434d9b2d55d38c0de390d8",
+   "unsupported_reason": "corrupt_file"
+  },
+  {
+   "bytes": 196,
+   "category": "unsupported",
+   "expected_outcome": "unsupported",
+   "flags": {
+    "unsupported_kind": "zip"
+   },
+   "format": "pdf",
+   "id": "heldout-230",
+   "mime": null,
+   "modality": null,
+   "pages": null,
+   "path": "data/eval/heldout_v1/230_unsupported.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "da7b8b308e2bc37c4a184231635539b2c301cc717de743eb941e5d534bf1f75a",
+   "unsupported_reason": "unsupported_type"
+  },
+  {
+   "bytes": 2018,
+   "category": "unsupported",
+   "expected_outcome": "unsupported",
+   "flags": {
+    "unsupported_kind": "enc_pdf"
+   },
+   "format": "pdf",
+   "id": "heldout-231",
+   "mime": null,
+   "modality": null,
+   "pages": null,
+   "path": "data/eval/heldout_v1/231_unsupported.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "cf0e602ef58c333ab6448413e6fa28da2fc1a6732260640b3f659581cd70f7af",
+   "unsupported_reason": "encrypted_pdf"
+  },
+  {
+   "bytes": 409,
+   "category": "unsupported",
+   "expected_outcome": "unsupported",
+   "flags": {
+    "unsupported_kind": "bad_pdf"
+   },
+   "format": "pdf",
+   "id": "heldout-232",
+   "mime": null,
+   "modality": null,
+   "pages": null,
+   "path": "data/eval/heldout_v1/232_unsupported.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "c3de1502dbf2465656afb438f84aeb0da483a71c91d312f8854dce3d712bec18",
+   "unsupported_reason": "corrupt_file"
+  },
+  {
+   "bytes": 306,
+   "category": "unsupported",
+   "expected_outcome": "unsupported",
+   "flags": {
+    "unsupported_kind": "gif"
+   },
+   "format": "png",
+   "id": "heldout-233",
+   "mime": null,
+   "modality": null,
+   "pages": null,
+   "path": "data/eval/heldout_v1/233_unsupported.png",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "d19dd86562b41b6fbeaab5ea69613432cc742b7c3827de98c50f501691818fdb",
+   "unsupported_reason": "unsupported_type"
+  },
+  {
+   "bytes": 12057,
+   "category": "unsupported",
+   "expected_outcome": "unsupported",
+   "flags": {
+    "unsupported_kind": "pages21"
+   },
+   "format": "pdf",
+   "id": "heldout-234",
+   "mime": null,
+   "modality": null,
+   "pages": null,
+   "path": "data/eval/heldout_v1/234_unsupported.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "8ebc4e1aef7635661e2edd12ad30cf7cebee1049b2fa3d776135b901439ac5a4",
+   "unsupported_reason": "too_many_pages"
+  },
+  {
+   "bytes": 9858,
+   "category": "unsupported",
+   "expected_outcome": "unsupported",
+   "flags": {
+    "unsupported_kind": "trunc_jpeg"
+   },
+   "format": "jpg",
+   "id": "heldout-235",
+   "mime": null,
+   "modality": null,
+   "pages": null,
+   "path": "data/eval/heldout_v1/235_unsupported.jpg",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "4418ac60063d1342a8cf7a6b0b730060e6f7ab487bb9a4d2706000d3cec48946",
+   "unsupported_reason": "corrupt_file"
+  },
+  {
+   "bytes": 1994,
+   "category": "unsupported",
+   "expected_outcome": "unsupported",
+   "flags": {
+    "unsupported_kind": "enc_pdf_owner"
+   },
+   "format": "pdf",
+   "id": "heldout-236",
+   "mime": null,
+   "modality": null,
+   "pages": null,
+   "path": "data/eval/heldout_v1/236_unsupported.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "e225d9970d9f8ed2bd9aebfd49335cbfc1a12fde0422cf50ab214cf1384c26d9",
+   "unsupported_reason": "encrypted_pdf"
+  },
+  {
+   "bytes": 400,
+   "category": "unsupported",
+   "expected_outcome": "unsupported",
+   "flags": {
+    "unsupported_kind": "docx_zip"
+   },
+   "format": "docx",
+   "id": "heldout-237",
+   "mime": null,
+   "modality": null,
+   "pages": null,
+   "path": "data/eval/heldout_v1/237_unsupported.docx",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "1169a4e9784e271c117eb6d3f51ffc24ece55fd18062294945ee79ef862ae5bb",
+   "unsupported_reason": "unsupported_type"
+  },
+  {
+   "bytes": 0,
+   "category": "unsupported",
+   "expected_outcome": "unsupported",
+   "flags": {
+    "unsupported_kind": "empty"
+   },
+   "format": "pdf",
+   "id": "heldout-238",
+   "mime": null,
+   "modality": null,
+   "pages": null,
+   "path": "data/eval/heldout_v1/238_unsupported.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "unsupported_reason": "empty_file"
+  },
+  {
+   "bytes": 23455,
+   "category": "unsupported",
+   "expected_outcome": "unsupported",
+   "flags": {
+    "unsupported_kind": "trunc_png"
+   },
+   "format": "png",
+   "id": "heldout-239",
+   "mime": null,
+   "modality": null,
+   "pages": null,
+   "path": "data/eval/heldout_v1/239_unsupported.png",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "a283e7b00a330ed0719be7a2b4291fd3fd9a73023e7c26ac79b023e6df222220",
+   "unsupported_reason": "corrupt_file"
+  },
+  {
+   "bytes": 200,
+   "category": "unsupported",
+   "expected_outcome": "unsupported",
+   "flags": {
+    "unsupported_kind": "zip"
+   },
+   "format": "pdf",
+   "id": "heldout-240",
+   "mime": null,
+   "modality": null,
+   "pages": null,
+   "path": "data/eval/heldout_v1/240_unsupported.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "e18543775ec86a3515308a3f244de9be1205b711fabb242d506c575e14308dfe",
+   "unsupported_reason": "unsupported_type"
+  },
+  {
+   "bytes": 2020,
+   "category": "unsupported",
+   "expected_outcome": "unsupported",
+   "flags": {
+    "unsupported_kind": "enc_pdf"
+   },
+   "format": "pdf",
+   "id": "heldout-241",
+   "mime": null,
+   "modality": null,
+   "pages": null,
+   "path": "data/eval/heldout_v1/241_unsupported.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "14e767a144ac562cc9ef7372f4d5929be68afb6ba4a5cb27b4fe93f5d424d63c",
+   "unsupported_reason": "encrypted_pdf"
+  },
+  {
+   "bytes": 409,
+   "category": "unsupported",
+   "expected_outcome": "unsupported",
+   "flags": {
+    "unsupported_kind": "bad_pdf"
+   },
+   "format": "pdf",
+   "id": "heldout-242",
+   "mime": null,
+   "modality": null,
+   "pages": null,
+   "path": "data/eval/heldout_v1/242_unsupported.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "fd279e0e1231a09915eff091d1f087f8ae123932396412cee0b618489d2ef189",
+   "unsupported_reason": "corrupt_file"
+  },
+  {
+   "bytes": 504,
+   "category": "unsupported",
+   "expected_outcome": "unsupported",
+   "flags": {
+    "unsupported_kind": "binary"
+   },
+   "format": "txt",
+   "id": "heldout-243",
+   "mime": null,
+   "modality": null,
+   "pages": null,
+   "path": "data/eval/heldout_v1/243_unsupported.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "d7236a8abb987e5ba28ed53044f50b76ccc9d5571f37218f32de6c7928fe5392",
+   "unsupported_reason": "unsupported_type"
+  },
+  {
+   "bytes": 12069,
+   "category": "unsupported",
+   "expected_outcome": "unsupported",
+   "flags": {
+    "unsupported_kind": "pages21"
+   },
+   "format": "pdf",
+   "id": "heldout-244",
+   "mime": null,
+   "modality": null,
+   "pages": null,
+   "path": "data/eval/heldout_v1/244_unsupported.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "6f59630654c0bf3ea65b1e922c45e12e9159c7792de820fb8125da1b33c86b1e",
+   "unsupported_reason": "too_many_pages"
+  },
+  {
+   "bytes": 8947,
+   "category": "unsupported",
+   "expected_outcome": "unsupported",
+   "flags": {
+    "unsupported_kind": "trunc_jpeg"
+   },
+   "format": "jpg",
+   "id": "heldout-245",
+   "mime": null,
+   "modality": null,
+   "pages": null,
+   "path": "data/eval/heldout_v1/245_unsupported.jpg",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "f7a74976ebee99d76a0452009eda7005cf39c48a68e1551871aa25e686cb707a",
+   "unsupported_reason": "corrupt_file"
+  },
+  {
+   "bytes": 1995,
+   "category": "unsupported",
+   "expected_outcome": "unsupported",
+   "flags": {
+    "unsupported_kind": "enc_pdf_owner"
+   },
+   "format": "pdf",
+   "id": "heldout-246",
+   "mime": null,
+   "modality": null,
+   "pages": null,
+   "path": "data/eval/heldout_v1/246_unsupported.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "cf30d8be157b12b53eb3496abecc6fa872d33f56a248c04490cd579b2c213964",
+   "unsupported_reason": "encrypted_pdf"
+  },
+  {
+   "bytes": 402,
+   "category": "unsupported",
+   "expected_outcome": "unsupported",
+   "flags": {
+    "unsupported_kind": "docx_zip"
+   },
+   "format": "docx",
+   "id": "heldout-247",
+   "mime": null,
+   "modality": null,
+   "pages": null,
+   "path": "data/eval/heldout_v1/247_unsupported.docx",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "fb88b9b7b29910dd9d2b529353e082fb922550022d05bf1f24b2e6bec6e6355f",
+   "unsupported_reason": "unsupported_type"
+  },
+  {
+   "bytes": 0,
+   "category": "unsupported",
+   "expected_outcome": "unsupported",
+   "flags": {
+    "unsupported_kind": "empty"
+   },
+   "format": "pdf",
+   "id": "heldout-248",
+   "mime": null,
+   "modality": null,
+   "pages": null,
+   "path": "data/eval/heldout_v1/248_unsupported.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "unsupported_reason": "empty_file"
+  }
+ ],
+ "generator": {
+  "script": "scripts/generate_eval_sets.py",
+  "seed": 20261012
+ },
+ "label_changes": [
+  {
+   "changes": [
+    {
+     "corrected": {
+      "counterparty": "Anatolia Grill"
+     },
+     "field": "counterparty",
+     "id": "heldout-219",
+     "previous": {
+      "counterparty": null
+     }
+    }
+   ],
+   "decided_by": "the reviewer, relayed by the founder (same rule as dev-111/dev-113)",
+   "decided_on": "2026-10-12",
+   "evidence": "no run: the held-out set has never been run with a model; the rule was set on dev_v1",
+   "manifest_version": 2,
+   "why": "Same rule as dev_v1 v2: counterparty is the other business named on the document, without the '(SYN)' document tag. Of the ten held-out junk documents only heldout-219 (a kebab shop flyer) names a business. heldout-221 ('Holiday rental confirmation - Cornwall cottage') names a property, not a business, so it stays null; the other eight name no business."
+  }
+ ],
+ "label_provenance": "generator_by_construction: labels are the values the generator wrote into each file. Not independently reviewed; see docs/EVAL_LABELLING.md",
+ "manifest_version": 2,
+ "name": "heldout_v1",
+ "period": [
+  "2025-04-06",
+  "2026-04-05"
+ ],
+ "split": "heldout",
+ "synthetic": true
+}

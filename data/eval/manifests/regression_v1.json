@@ -1,0 +1,1379 @@
+{
+ "client": "Evalset Client (SYNTHETIC)",
+ "content_sha256": "caa3da41b0ee426c6c86785f837e819fe21f4ab952b9b37662e25b4a98e864d0",
+ "docs": [
+  {
+   "bytes": 160,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "reg-doc01_sales_invoice_clean",
+   "labels": {
+    "addressed_to": "Evalset Client (SYNTHETIC)",
+    "counterparty": "Meridian Estates (SYN)",
+    "date": "2025-06-09",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 1049.57,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc01_sales_invoice_clean.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "eda205c613a78331f57960db2446e7ce9eaa4d9bc52397bf429ce25e55022c42"
+  },
+  {
+   "bytes": 158,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "reg-doc02_purchase_invoice_clean",
+   "labels": {
+    "addressed_to": "Evalset Client (SYNTHETIC)",
+    "counterparty": "Toolstation (SYN)",
+    "date": "2025-08-02",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 2867.59,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc02_purchase_invoice_clean.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "cce0736675f8b161c2a8c4e7143f387d86fb97845153d5e9a2ce6a96cd2130f2"
+  },
+  {
+   "bytes": 158,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "reg-doc03_purchase_receipt_clean",
+   "labels": {
+    "addressed_to": "Evalset Client (SYNTHETIC)",
+    "counterparty": "Toolstation (SYN)",
+    "date": "2026-01-19",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 1369.14,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc03_purchase_receipt_clean.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "046a51a5d7b34db931040cecfec9b7ae138f9721407b5f85cb04f2a3446212eb"
+  },
+  {
+   "bytes": 156,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "reg-doc04_sales_invoice_clean",
+   "labels": {
+    "addressed_to": "Evalset Client (SYNTHETIC)",
+    "counterparty": "Foxley Homes (SYN)",
+    "date": "2026-01-15",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 2701.99,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc04_sales_invoice_clean.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "1b1ff9931b937f8bc2c52ff6d96bb01a6db88334c353ff4954cc90261f862d1b"
+  },
+  {
+   "bytes": 162,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "reg-doc05_purchase_invoice_clean",
+   "labels": {
+    "addressed_to": "Evalset Client (SYNTHETIC)",
+    "counterparty": "Screwfix Direct (SYN)",
+    "date": "2026-02-04",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 1433.86,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc05_purchase_invoice_clean.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "8898d5db246fcdfa3db83947afd343039a5c8e372adb3f331344e7a1a0da9ce6"
+  },
+  {
+   "bytes": 164,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "reg-doc06_purchase_receipt_clean",
+   "labels": {
+    "addressed_to": "Evalset Client (SYNTHETIC)",
+    "counterparty": "Adobe Subscription (SYN)",
+    "date": "2026-02-18",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 295.09,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc06_purchase_receipt_clean.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "35c3cf73bea773cbe4205c8a19beae1699a85c01e111243cf985ad3c63cc176c"
+  },
+  {
+   "bytes": 156,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "reg-doc07_sales_invoice_clean",
+   "labels": {
+    "addressed_to": "Evalset Client (SYNTHETIC)",
+    "counterparty": "Foxley Homes (SYN)",
+    "date": "2025-05-30",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 1460.91,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc07_sales_invoice_clean.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "c8cf7686d9eeac872c61fc9c71acee95428823437978df94d27d1ec49ac5dfd3"
+  },
+  {
+   "bytes": 164,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "reg-doc08_purchase_invoice_clean",
+   "labels": {
+    "addressed_to": "Evalset Client (SYNTHETIC)",
+    "counterparty": "Adobe Subscription (SYN)",
+    "date": "2025-09-17",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 704.31,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc08_purchase_invoice_clean.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "1978c7a739807d7267e5d32c8eb62fd3c012a4f404f398c6b0a70e85d46dde46"
+  },
+  {
+   "bytes": 170,
+   "category": "british_text_date",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "reg-doc09_sales_invoice_british_text_date",
+   "labels": {
+    "addressed_to": "Evalset Client (SYNTHETIC)",
+    "counterparty": "Northgate Dental (SYN)",
+    "date": "2025-10-05",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 3136.52,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc09_sales_invoice_british_text_date.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "642d9067c9d54b0991131873aa7d398baa8d0f28e929a2b1a56c069b50ef5092"
+  },
+  {
+   "bytes": 169,
+   "category": "british_text_date",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "reg-doc10_purchase_invoice_british_text_date",
+   "labels": {
+    "addressed_to": "Evalset Client (SYNTHETIC)",
+    "counterparty": "Toolstation (SYN)",
+    "date": "2025-10-19",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 3198.91,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc10_purchase_invoice_british_text_date.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "62d300cc2eba048506dac725715af23a2cd674dd24221b0fb15ffec843488b01"
+  },
+  {
+   "bytes": 171,
+   "category": "british_text_date",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "reg-doc11_purchase_receipt_british_text_date",
+   "labels": {
+    "addressed_to": "Evalset Client (SYNTHETIC)",
+    "counterparty": "Adobe Subscription (SYN)",
+    "date": "2026-03-02",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 281.17,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc11_purchase_receipt_british_text_date.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "f4c07239987d126885a4b9d6cd5abb3a21ec3124ad4b4a56f72df48003d17604"
+  },
+  {
+   "bytes": 167,
+   "category": "british_text_date",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "reg-doc12_sales_invoice_british_text_date",
+   "labels": {
+    "addressed_to": "Evalset Client (SYNTHETIC)",
+    "counterparty": "Northgate Dental (SYN)",
+    "date": "2025-05-25",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 1801.54,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc12_sales_invoice_british_text_date.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "7980a3c93d5b8e30b0094dd41de92d255bc17aef01b90bdec0f97d8c09c2c285"
+  },
+  {
+   "bytes": 170,
+   "category": "british_text_date",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "reg-doc13_purchase_invoice_british_text_date",
+   "labels": {
+    "addressed_to": "Evalset Client (SYNTHETIC)",
+    "counterparty": "BT Business (SYN)",
+    "date": "2025-09-04",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 1485.54,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc13_purchase_invoice_british_text_date.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "fb71be43184ecc3cf6c6f3efe83c680e2b4b34796504f9d8a97c50e8cf724681"
+  },
+  {
+   "bytes": 169,
+   "category": "british_text_date",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "reg-doc14_purchase_receipt_british_text_date",
+   "labels": {
+    "addressed_to": "Evalset Client (SYNTHETIC)",
+    "counterparty": "BT Business (SYN)",
+    "date": "2026-01-30",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 1016.44,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc14_purchase_receipt_british_text_date.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "6fe1e92c60c3ec05267b2e5045be8ab206f53b5f9cc8aaf11057715fb5f65409"
+  },
+  {
+   "bytes": 167,
+   "category": "british_text_date",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "reg-doc15_sales_invoice_british_text_date",
+   "labels": {
+    "addressed_to": "Evalset Client (SYNTHETIC)",
+    "counterparty": "Foxley Homes (SYN)",
+    "date": "2025-10-15",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 1188.79,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc15_sales_invoice_british_text_date.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "13ed5c545bdf5f1085be712d3de0c124e995a65da23beeff40ed8bcc7bf83e6a"
+  },
+  {
+   "bytes": 158,
+   "category": "numeric_date",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "reg-doc16_sales_invoice_numeric_date",
+   "labels": {
+    "addressed_to": "Evalset Client (SYNTHETIC)",
+    "counterparty": "Foxley Homes (SYN)",
+    "date": "2025-05-26",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 1300.12,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc16_sales_invoice_numeric_date.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "c3796a22ece3b9c5d9bc49ddb50d577de5b1eff3c0ef9ff0c398207a07eb3896"
+  },
+  {
+   "bytes": 159,
+   "category": "numeric_date",
+   "expected_outcome": "extract",
+   "flags": {
+    "ambiguous_fields": [
+     "date"
+    ]
+   },
+   "format": "txt",
+   "id": "reg-doc17_purchase_invoice_numeric_date",
+   "labels": {
+    "addressed_to": "Evalset Client (SYNTHETIC)",
+    "counterparty": "Toolstation (SYN)",
+    "date": "2025-06-08",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 1384.4,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc17_purchase_invoice_numeric_date.txt",
+   "review": {
+    "status": "needs_double_review"
+   },
+   "sha256": "6cc3adef454c3b26d4d010fcbdcbec771be811b2174006f7c28143dcfc49abe7"
+  },
+  {
+   "bytes": 160,
+   "category": "numeric_date",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "reg-doc18_purchase_receipt_numeric_date",
+   "labels": {
+    "addressed_to": "Evalset Client (SYNTHETIC)",
+    "counterparty": "Toolstation (SYN)",
+    "date": "2025-12-17",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 1298.15,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc18_purchase_receipt_numeric_date.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "05a9858f2163b83d9c8e991134e7a0640e789aa27d980feac8490b8af5ce2e6d"
+  },
+  {
+   "bytes": 158,
+   "category": "numeric_date",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "reg-doc19_sales_invoice_numeric_date",
+   "labels": {
+    "addressed_to": "Evalset Client (SYNTHETIC)",
+    "counterparty": "Foxley Homes (SYN)",
+    "date": "2025-08-20",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 2708.55,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc19_sales_invoice_numeric_date.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "77c3256b682a8ca5d6a95bd9777d0a04592e1ce8b2371da8bc7e34162264d1ee"
+  },
+  {
+   "bytes": 164,
+   "category": "numeric_date",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "reg-doc20_purchase_invoice_numeric_date",
+   "labels": {
+    "addressed_to": "Evalset Client (SYNTHETIC)",
+    "counterparty": "Screwfix Direct (SYN)",
+    "date": "2025-12-28",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 1676.84,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc20_purchase_invoice_numeric_date.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "c897c559219ec6d1e27a0aed49f42c0fbd22ed935f92d2740d15e950ab930057"
+  },
+  {
+   "bytes": 161,
+   "category": "numeric_date",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "reg-doc21_purchase_receipt_numeric_date",
+   "labels": {
+    "addressed_to": "Evalset Client (SYNTHETIC)",
+    "counterparty": "Staples Office (SYN)",
+    "date": "2026-01-29",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 749.5,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc21_purchase_receipt_numeric_date.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "420fae0365b1e65364607c46c91e48b7f361aff82bf192955360f415ad85328d"
+  },
+  {
+   "bytes": 162,
+   "category": "numeric_date",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "reg-doc22_sales_invoice_numeric_date",
+   "labels": {
+    "addressed_to": "Evalset Client (SYNTHETIC)",
+    "counterparty": "Meridian Estates (SYN)",
+    "date": "2025-05-05",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 3082.21,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc22_sales_invoice_numeric_date.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "16890f2c23b6bb09c62da42158849e74cfd68fb84d92b378b747658de1606670"
+  },
+  {
+   "bytes": 157,
+   "category": "ocr_noise",
+   "counterparty_printed": "Calder & Webb (5YN)",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "reg-doc23_sales_invoice_ocr_noise",
+   "labels": {
+    "addressed_to": "Evalset Client (SYNTHETIC)",
+    "counterparty": "Calder & Webb (SYN)",
+    "date": "2026-02-22",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 1396.93,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc23_sales_invoice_ocr_noise.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "8641b53e35d01eaefa168836993162ba151c0aba12f9682f1a74973b6199cdfe"
+  },
+  {
+   "bytes": 156,
+   "category": "ocr_noise",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "reg-doc24_purchase_invoice_ocr_noise",
+   "labels": {
+    "addressed_to": "Evalset Client (SYNTHETIC)",
+    "counterparty": "Shell Fuel (SYN)",
+    "date": "2026-01-14",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 833.18,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc24_purchase_invoice_ocr_noise.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "3f821e55cf3ca7c44fada0dc332d627babdfe2a28f4e1e16402fc0bfa6b4831d"
+  },
+  {
+   "bytes": 163,
+   "category": "ocr_noise",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "reg-doc25_purchase_receipt_ocr_noise",
+   "labels": {
+    "addressed_to": "Evalset Client (SYNTHETIC)",
+    "counterparty": "Adobe Subscription (SYN)",
+    "date": "2025-11-17",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 680.0,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc25_purchase_receipt_ocr_noise.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "57155cc5778d5b7637ab9f67a665c798937276330fcbc40403fcae10b4e8468a"
+  },
+  {
+   "bytes": 160,
+   "category": "ocr_noise",
+   "counterparty_printed": "Northgate Denta1 (SYN)",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "reg-doc26_sales_invoice_ocr_noise",
+   "labels": {
+    "addressed_to": "Evalset Client (SYNTHETIC)",
+    "counterparty": "Northgate Dental (SYN)",
+    "date": "2025-10-11",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 2951.97,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc26_sales_invoice_ocr_noise.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "d7aa7d3c7cc54e863a3f9528aeb88e420bb6fd2386054ea32abbbcd5a2382675"
+  },
+  {
+   "bytes": 165,
+   "category": "ocr_noise",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "reg-doc27_purchase_invoice_ocr_noise",
+   "labels": {
+    "addressed_to": "Evalset Client (SYNTHETIC)",
+    "counterparty": "Adobe Subscription (SYN)",
+    "date": "2025-04-27",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 2667.23,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc27_purchase_invoice_ocr_noise.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "5314d1239316bd5b107b0755295f5b58dfc8d02f85fcddc3f1bf0d724a179a4e"
+  },
+  {
+   "bytes": 158,
+   "category": "ocr_noise",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "reg-doc28_purchase_receipt_ocr_noise",
+   "labels": {
+    "addressed_to": "Evalset Client (SYNTHETIC)",
+    "counterparty": "BT Business (SYN)",
+    "date": "2025-07-12",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 3096.57,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc28_purchase_receipt_ocr_noise.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "2639c1a0de89e972fb25a2e2878116b5da175ca89518496fe6e736b0525df497"
+  },
+  {
+   "bytes": 159,
+   "category": "ocr_noise",
+   "counterparty_printed": "Meridian Estates (5YN)",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "reg-doc29_sales_invoice_ocr_noise",
+   "labels": {
+    "addressed_to": "Evalset Client (SYNTHETIC)",
+    "counterparty": "Meridian Estates (SYN)",
+    "date": "2025-11-06",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 502.49,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc29_sales_invoice_ocr_noise.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "00f5dd4e84052e8545bda16dde8fb6e16b8def51aa6cdfc2997eb20135906d3a"
+  },
+  {
+   "bytes": 50501,
+   "category": "clean_img",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "reg-doc30_sales_invoice_clean_img",
+   "labels": {
+    "addressed_to": "Evalset Client (SYNTHETIC)",
+    "counterparty": "Northgate Dental (SYN)",
+    "date": "2026-02-21",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 181.12,
+    "vat_number_present": false
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/evalset/doc30_sales_invoice_clean_img.png",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "2a70fedaab1b7790f665ff62d1d7494de2f9291452421fdb495a0d790aee486e"
+  },
+  {
+   "bytes": 72246,
+   "category": "clean_img",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "reg-doc31_purchase_invoice_clean_img",
+   "labels": {
+    "addressed_to": "Evalset Client (SYNTHETIC)",
+    "counterparty": "Toolstation (SYN)",
+    "date": "2026-01-14",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 744.45,
+    "vat_number_present": false
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/evalset/doc31_purchase_invoice_clean_img.png",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "fcbb664bd36d257eadaa8a053d2685443bbacd29d7ad1fc1ed7a006c72c9a0c5"
+  },
+  {
+   "bytes": 73694,
+   "category": "ocr_noise_img",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "reg-doc32_purchase_receipt_ocr_noise_img",
+   "labels": {
+    "addressed_to": "Evalset Client (SYNTHETIC)",
+    "counterparty": "Toolstation (SYN)",
+    "date": "2025-10-26",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 2593.26,
+    "vat_number_present": false
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/evalset/doc32_purchase_receipt_ocr_noise_img.png",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "f8653cfe9147af81e2f3894059cb2ee5a4eacd7eec77f15af85de9c97192fcb3"
+  },
+  {
+   "bytes": 71539,
+   "category": "ocr_noise_img",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "reg-doc33_sales_invoice_ocr_noise_img",
+   "labels": {
+    "addressed_to": "Evalset Client (SYNTHETIC)",
+    "counterparty": "Calder & Webb (SYN)",
+    "date": "2026-01-27",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 1994.8,
+    "vat_number_present": false
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/evalset/doc33_sales_invoice_ocr_noise_img.png",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "ffb53409fb4a558e3a2ebdfd0372a15058a3033db792e7db544eca3e0cf5f825"
+  },
+  {
+   "bytes": 49729,
+   "category": "ocr_noise_img",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "reg-doc34_purchase_invoice_ocr_noise_img",
+   "labels": {
+    "addressed_to": "Evalset Client (SYNTHETIC)",
+    "counterparty": "Toolstation (SYN)",
+    "date": "2025-04-20",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 448.08,
+    "vat_number_present": false
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/evalset/doc34_purchase_invoice_ocr_noise_img.png",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "b167840f7d6b857911ca9af5d32027c6d097f1c4f44ebcfe15b186d157b04d02"
+  },
+  {
+   "bytes": 77735,
+   "category": "ocr_noise_img",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "reg-doc35_purchase_receipt_ocr_noise_img",
+   "labels": {
+    "addressed_to": "Evalset Client (SYNTHETIC)",
+    "counterparty": "Adobe Subscription (SYN)",
+    "date": "2025-09-04",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 1517.93,
+    "vat_number_present": false
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/evalset/doc35_purchase_receipt_ocr_noise_img.png",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "2b6ff24868def13a89af65caed68c77d4398760715e95ed9f93bfdbb936d113b"
+  },
+  {
+   "bytes": 66851,
+   "category": "clean_img",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "reg-doc36_sales_invoice_clean_img",
+   "labels": {
+    "addressed_to": "Evalset Client (SYNTHETIC)",
+    "counterparty": "Calder & Webb (SYN)",
+    "date": "2025-10-07",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 1815.93,
+    "vat_number_present": false
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/evalset/doc36_sales_invoice_clean_img.png",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "7c36c7f2a9f09ce19ec4a0a7fde19584ae19603a8b7f23107c7b455fe1f3d473"
+  },
+  {
+   "bytes": 47644,
+   "category": "clean_img",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "reg-doc37_purchase_invoice_clean_img",
+   "labels": {
+    "addressed_to": "Evalset Client (SYNTHETIC)",
+    "counterparty": "Shell Fuel (SYN)",
+    "date": "2025-08-23",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 344.72,
+    "vat_number_present": false
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/evalset/doc37_purchase_invoice_clean_img.png",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "6ca414369955b86c0d4ea41ca333d7b46eeab55cb6e8c65f147d14839660cc3e"
+  },
+  {
+   "bytes": 159,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "reg-doc38_sales_invoice_clean",
+   "labels": {
+    "addressed_to": "Evalset Client (SYNTHETIC)",
+    "counterparty": "Northgate Dental (SYN)",
+    "date": "2023-05-12",
+    "doc_type": "sales_invoice",
+    "issue": "wrong_year",
+    "total": 959.67,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc38_sales_invoice_clean.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "d71e48c6be90c1c41c21b3bcd1ab945c5908fce284b29d91093370a58f0b1c45"
+  },
+  {
+   "bytes": 161,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "reg-doc39_purchase_invoice_clean",
+   "labels": {
+    "addressed_to": "Evalset Client (SYNTHETIC)",
+    "counterparty": "Screwfix Direct (SYN)",
+    "date": "2024-07-01",
+    "doc_type": "purchase_invoice",
+    "issue": "wrong_year",
+    "total": 864.31,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc39_purchase_invoice_clean.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "7f5acfc19405440ae8a333f30d39ec7bc1e9fe5333b01688647fc9e4476e6769"
+  },
+  {
+   "bytes": 165,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "reg-doc40_purchase_receipt_clean",
+   "labels": {
+    "addressed_to": "Evalset Client (SYNTHETIC)",
+    "counterparty": "Adobe Subscription (SYN)",
+    "date": "2023-04-17",
+    "doc_type": "purchase_receipt",
+    "issue": "wrong_year",
+    "total": 1340.79,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc40_purchase_receipt_clean.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "44dde499a8b0de1bb68da5260d2ed0f5aa60edcf87f84a2dec59eea981fed9f4"
+  },
+  {
+   "bytes": 160,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "reg-doc41_sales_invoice_clean",
+   "labels": {
+    "addressed_to": "Evalset Client (SYNTHETIC)",
+    "counterparty": "Meridian Estates (SYN)",
+    "date": "2024-11-08",
+    "doc_type": "sales_invoice",
+    "issue": "wrong_year",
+    "total": 3090.77,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc41_sales_invoice_clean.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "c59cee3355e56d358304049f5a39dbfadac55dce2ae6299d3a9007a966aeca78"
+  },
+  {
+   "bytes": 164,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "reg-doc42_purchase_invoice_clean",
+   "labels": {
+    "addressed_to": "Evalset Client (SYNTHETIC)",
+    "counterparty": "Adobe Subscription (SYN)",
+    "date": "2023-05-29",
+    "doc_type": "purchase_invoice",
+    "issue": "wrong_year",
+    "total": 783.31,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc42_purchase_invoice_clean.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "2cd1808f1440178c10f00c2df3477756d8819258dad9ce808dba08bde5bf0bde"
+  },
+  {
+   "bytes": 157,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "reg-doc43_purchase_receipt_clean",
+   "labels": {
+    "addressed_to": "Evalset Client (SYNTHETIC)",
+    "counterparty": "Toolstation (SYN)",
+    "date": "2024-06-11",
+    "doc_type": "purchase_receipt",
+    "issue": "wrong_year",
+    "total": 336.63,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc43_purchase_receipt_clean.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "f3494c27aaa5e52d47c96aa33bb3625ae2f58dacf68da9ac5e3cf22b93533bc8"
+  },
+  {
+   "bytes": 162,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "reg-doc44_sales_invoice_clean",
+   "labels": {
+    "addressed_to": "Someone Else Ltd (SYNTHETIC)",
+    "counterparty": "Northgate Dental (SYN)",
+    "date": "2026-01-30",
+    "doc_type": "sales_invoice",
+    "issue": "wrong_client",
+    "total": 3162.33,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc44_sales_invoice_clean.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "2ab25a2e8fd23867d9ef13444001c535d011497a22db92b569f920bfb4ca9566"
+  },
+  {
+   "bytes": 160,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "reg-doc45_purchase_invoice_clean",
+   "labels": {
+    "addressed_to": "Someone Else Ltd (SYNTHETIC)",
+    "counterparty": "Toolstation (SYN)",
+    "date": "2025-09-18",
+    "doc_type": "purchase_invoice",
+    "issue": "wrong_client",
+    "total": 2504.03,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc45_purchase_invoice_clean.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "10250b02d8c7943277a38a29e587ebfd9600b0c88e6ba3f023df9b7174af1401"
+  },
+  {
+   "bytes": 160,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "reg-doc46_purchase_receipt_clean",
+   "labels": {
+    "addressed_to": "Someone Else Ltd (SYNTHETIC)",
+    "counterparty": "Toolstation (SYN)",
+    "date": "2026-02-24",
+    "doc_type": "purchase_receipt",
+    "issue": "wrong_client",
+    "total": 2108.91,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc46_purchase_receipt_clean.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "bc9e0069190cdaa862d64735ab6a573bc9039415804cf4663026cb2c8c0128db"
+  },
+  {
+   "bytes": 162,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "reg-doc47_sales_invoice_clean",
+   "labels": {
+    "addressed_to": "Someone Else Ltd (SYNTHETIC)",
+    "counterparty": "Northgate Dental (SYN)",
+    "date": "2025-04-29",
+    "doc_type": "sales_invoice",
+    "issue": "wrong_client",
+    "total": 2962.19,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc47_sales_invoice_clean.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "ee2fe4c2c1740cde2ee9a98b57f0116c88641d2d660dc52f91ba514aa4615869"
+  },
+  {
+   "bytes": 158,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "reg-doc48_purchase_invoice_clean",
+   "labels": {
+    "addressed_to": "Someone Else Ltd (SYNTHETIC)",
+    "counterparty": "Shell Fuel (SYN)",
+    "date": "2026-02-15",
+    "doc_type": "purchase_invoice",
+    "issue": "wrong_client",
+    "total": 721.41,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc48_purchase_invoice_clean.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "cdbfd4d23c5300ea9f6140dd7843510e6050fffa88d9f08205e837436a6f2a62"
+  },
+  {
+   "bytes": 164,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "reg-doc49_purchase_receipt_clean",
+   "labels": {
+    "addressed_to": "Someone Else Ltd (SYNTHETIC)",
+    "counterparty": "Screwfix Direct (SYN)",
+    "date": "2025-11-14",
+    "doc_type": "purchase_receipt",
+    "issue": "wrong_client",
+    "total": 3133.99,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc49_purchase_receipt_clean.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "42965e25ce063c9bf561e143088a679a2a14048d8ea2e727cdae1c103eb65788"
+  },
+  {
+   "bytes": 109,
+   "category": "junk",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "date",
+     "total",
+     "counterparty",
+     "addressed_to"
+    ]
+   },
+   "format": "txt",
+   "id": "reg-doc50_other_junk",
+   "labels": {
+    "addressed_to": null,
+    "counterparty": null,
+    "date": null,
+    "doc_type": "other",
+    "issue": "not_a_business_doc",
+    "total": null,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc50_other_junk.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "801a998c1665f20549fdb54e35adfcd42f921f185e545591b92cf81d16a798e8"
+  },
+  {
+   "bytes": 105,
+   "category": "junk",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "date",
+     "total",
+     "counterparty",
+     "addressed_to"
+    ]
+   },
+   "format": "txt",
+   "id": "reg-doc51_other_junk",
+   "labels": {
+    "addressed_to": null,
+    "counterparty": null,
+    "date": null,
+    "doc_type": "other",
+    "issue": "not_a_business_doc",
+    "total": null,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc51_other_junk.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "9229adadda5b7cdb466866a11972ef02fbbf3a5394355fbfb0e5466f825b8c25"
+  },
+  {
+   "bytes": 113,
+   "category": "junk",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "date",
+     "total",
+     "counterparty",
+     "addressed_to"
+    ]
+   },
+   "format": "txt",
+   "id": "reg-doc52_other_junk",
+   "labels": {
+    "addressed_to": null,
+    "counterparty": null,
+    "date": null,
+    "doc_type": "other",
+    "issue": "not_a_business_doc",
+    "total": null,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc52_other_junk.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "24c8564332269bff99b2042534264c985ae8f8106ab6b2bfeb2de77eacd16433"
+  },
+  {
+   "bytes": 80,
+   "category": "junk",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "date",
+     "total",
+     "counterparty",
+     "addressed_to"
+    ]
+   },
+   "format": "txt",
+   "id": "reg-doc53_other_junk",
+   "labels": {
+    "addressed_to": null,
+    "counterparty": null,
+    "date": null,
+    "doc_type": "other",
+    "issue": "not_a_business_doc",
+    "total": null,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/evalset/doc53_other_junk.txt",
+   "review": {
+    "status": "legacy_by_construction"
+   },
+   "sha256": "948dc32a6d5d9a30dcad780d8dc3533edfb6d9465965bf52a13572c685b0b976"
+  }
+ ],
+ "generator": {
+  "script": "scripts/generate_evalset.py",
+  "seed": 2026
+ },
+ "label_provenance": "legacy_by_construction: labels written by scripts/generate_evalset.py (seed 2026) in M0 and left unchanged. Not independently reviewed",
+ "manifest_version": 1,
+ "name": "regression_v1",
+ "period": [
+  "2025-04-06",
+  "2026-04-05"
+ ],
+ "split": "regression",
+ "synthetic": true
+}

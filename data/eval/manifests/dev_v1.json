@@ -1,0 +1,3276 @@
+{
+ "client": "Marlowe Dev Trading (SYNTHETIC)",
+ "content_sha256": "d536dfea97925c0817495ba4bf50491badf2257be7eee89fb135df5389a85d7c",
+ "docs": [
+  {
+   "bytes": 208,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "dev-001",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Cardew Dental (SYN)",
+    "date": "2025-12-19",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 1812.13,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/001_clean.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "519234f2a5058b0db64dfc079b7d6025ee135300fa48824ae3faf0791c4facb5"
+  },
+  {
+   "bytes": 220,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "dev-002",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Greystone Telecom (SYN)",
+    "date": "2025-04-17",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 1850.28,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/002_clean.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "7bbb9ddaf160c944b267f22de99417a04e8d5c6811eeb06ddaf80d330fc163e4"
+  },
+  {
+   "bytes": 208,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "dev-003",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Halden Tools (SYN)",
+    "date": "2025-12-07",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 177.99,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/003_clean.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "6ee5dd4d676028f9da75086d30c838bcfad2a02152a6f3b3cc2e5297a581e043"
+  },
+  {
+   "bytes": 241,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "dev-004",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Ashby Surveyors (SYN)",
+    "date": "2025-11-28",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 1574.32,
+    "vat_number_present": true
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/004_clean.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "0e871f1d49d8dcead8ea40c67faddcd12a09efa3dc7a032a640ab1e6127ea575"
+  },
+  {
+   "bytes": 226,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "dev-005",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Greystone Telecom (SYN)",
+    "date": "2025-07-22",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 1636.08,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/005_clean.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "7cbbc3980988e279f6f889cff95004fc43bec2d7972001be41fd3be885304c5c"
+  },
+  {
+   "bytes": 214,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "dev-006",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Linwood Print (SYN)",
+    "date": "2025-11-26",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 399.64,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/006_clean.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "c53a20bc98d713bafb0c80938186fa67aa50a350e63585ab4b952f35c89b5ef6"
+  },
+  {
+   "bytes": 207,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "dev-007",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Brook & Hale (SYN)",
+    "date": "2025-12-03",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 1199.08,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/007_clean.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "d348dc929488d961fe853f4f7dbb6f45a16acbf66b14b4ded249b74ae92b4d6c"
+  },
+  {
+   "bytes": 253,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "dev-008",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Greystone Telecom (SYN)",
+    "date": "2026-02-21",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 2667.41,
+    "vat_number_present": true
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/008_clean.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "d2c91e9ba362568b124e93816a75a2ad7d8d4d01ad2de50af4968e20c2d25d19"
+  },
+  {
+   "bytes": 218,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "dev-009",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Wexley Packaging (SYN)",
+    "date": "2025-09-11",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 1529.59,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/009_clean.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "d2af074eaf408ca83864a9090b59b51b39c075a774493406415b803648548ea3"
+  },
+  {
+   "bytes": 210,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "dev-010",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Cardew Dental (SYN)",
+    "date": "2025-11-10",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 3139.61,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/010_clean.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "82ccf6b69f9e967715b9b36ecba72d22a5999a39187d471f67c1af241da55a65"
+  },
+  {
+   "bytes": 216,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "dev-011",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Wexley Packaging (SYN)",
+    "date": "2025-07-26",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 1687.49,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/011_clean.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "1cba90fa0d6d76c003f0fc0f2b3f1c52026a67159d57ac7f7d97167034d1a739"
+  },
+  {
+   "bytes": 214,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "dev-012",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Tarn Software (SYN)",
+    "date": "2026-02-14",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 2176.11,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/012_clean.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "f0468704174b197577402166f47aa5744a6836809a685b6940f310a3f8fa9668"
+  },
+  {
+   "bytes": 219,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "dev-013",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Ashby Surveyors (SYN)",
+    "date": "2025-10-23",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 2616.69,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/013_clean.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "7cd2c254237bd371e60e01be28d265245a2baa4a3008f7f5c59b509667a06642"
+  },
+  {
+   "bytes": 218,
+   "category": "clean",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "dev-014",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Ambrose Trade Supplies (SYN)",
+    "date": "2025-10-16",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 97.94,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/014_clean.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "959937cecc62207e41ad98db8d9ee3634f4450f01b820294b104ebb2f5a8039a"
+  },
+  {
+   "bytes": 217,
+   "category": "british_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "dev-015",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Elmstead Care (SYN)",
+    "date": "2025-12-29",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 121.07,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/015_british_text.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "986c05d80c5c4ce5028dfe318e512f150574967ae5570354b3177a0aa1c8b21a"
+  },
+  {
+   "bytes": 227,
+   "category": "british_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "dev-016",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Linwood Print (SYN)",
+    "date": "2025-11-25",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 3100.48,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/016_british_text.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "4d3f481d3b5942fac4a629ea80cafb1382c33d425530b1d5b02e59c858a14437"
+  },
+  {
+   "bytes": 255,
+   "category": "british_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "dev-017",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Tarn Software (SYN)",
+    "date": "2025-12-27",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 2345.25,
+    "vat_number_present": true
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/017_british_text.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "3c80bb4028a85a5081dbd3561ff2b490e3b37647a27095e4415d9e28e631be7a"
+  },
+  {
+   "bytes": 218,
+   "category": "british_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "dev-018",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Cardew Dental (SYN)",
+    "date": "2025-07-26",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 1668.24,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/018_british_text.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "a3d00d3eb3c6765538d1d4027634fbb8587413431061237e74d1ed57363f7d2d"
+  },
+  {
+   "bytes": 222,
+   "category": "british_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "dev-019",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Linwood Print (SYN)",
+    "date": "2026-03-13",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 96.12,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/019_british_text.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "34605534095846098496e1e6376ac3c0c646dea5d111b151f12876a6a0643170"
+  },
+  {
+   "bytes": 224,
+   "category": "british_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "dev-020",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Tarn Software (SYN)",
+    "date": "2025-09-30",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 338.88,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/020_british_text.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "71800f9a8e50b73a7711983a468158fab2b32b7445dc355dd9a8ccc1ec489c23"
+  },
+  {
+   "bytes": 224,
+   "category": "british_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "dev-021",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Elmstead Care (SYN)",
+    "date": "2026-03-11",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 726.56,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/021_british_text.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "27b0f4460cd19c1b889d6cc7f168d505e828b6ec94876a20d438401a43bfc4d6"
+  },
+  {
+   "bytes": 256,
+   "category": "british_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "dev-022",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Pellam Fuels (SYN)",
+    "date": "2025-11-25",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 2965.85,
+    "vat_number_present": true
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/022_british_text.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "874e43f9c0f998c50434775019b234e5a447da3ed5f5ee7fcbefc56faccd18b5"
+  },
+  {
+   "bytes": 216,
+   "category": "numeric_date",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "dev-023",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Dunmore Lettings (SYN)",
+    "date": "2026-01-14",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 433.98,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/023_numeric_date.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "9ba8412c342092d7cda9d136334143dabbfe761da8bf74d10bad2c32ef1906df"
+  },
+  {
+   "bytes": 222,
+   "category": "numeric_date",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "dev-024",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Tarn Software (SYN)",
+    "date": "2025-12-20",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 2435.73,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/024_numeric_date.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "2993e51a5efd296eb5a0b79d3d176ba5fd82b72b8aab11cd45363a47b0bf5914"
+  },
+  {
+   "bytes": 221,
+   "category": "numeric_date",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "dev-025",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Greystone Telecom (SYN)",
+    "date": "2025-06-17",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 2881.86,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/025_numeric_date.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "f9fb80d66cae05e863503a66ee05a3b5a81b0242a4a4a598f6e8117f03bde23a"
+  },
+  {
+   "bytes": 241,
+   "category": "numeric_date",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "dev-026",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Elmstead Care (SYN)",
+    "date": "2025-08-20",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 2954.48,
+    "vat_number_present": true
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/026_numeric_date.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "cb1142a1ee4d8e414c548a0b417e0e42d964649ade65bc4feca4a22c30fd7dbc"
+  },
+  {
+   "bytes": 217,
+   "category": "numeric_date",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "dev-027",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Halden Tools (SYN)",
+    "date": "2026-01-29",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 3029.91,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/027_numeric_date.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "102bcd1fa35848a40e35bd60c3d3352c0ec9c4b4848e2e0663b6248bad7c26bd"
+  },
+  {
+   "bytes": 218,
+   "category": "numeric_date",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "dev-028",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Greystone Telecom (SYN)",
+    "date": "2026-01-13",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 1766.04,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/028_numeric_date.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "9488a1a4a172ec42434341f344f7166a9368fc4553d57b3963d3b1ebbb7586f4"
+  },
+  {
+   "bytes": 241,
+   "category": "numeric_date",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "dev-029",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Brook & Hale (SYN)",
+    "date": "2025-09-25",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 2575.62,
+    "vat_number_present": true
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/029_numeric_date.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "482c342a30dac81321f22a94caecc0ffa9a16410d313a5d712cd8a13ac113816"
+  },
+  {
+   "bytes": 218,
+   "category": "numeric_date",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "dev-030",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Tarn Software (SYN)",
+    "date": "2026-02-28",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 2481.8,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/030_numeric_date.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "03d10a557c8f5f64f1fe80a595615ebfe7bba3ccea94acc4f77f989022661890"
+  },
+  {
+   "bytes": 209,
+   "category": "ocr_noise",
+   "counterparty_printed": "Elmstead Care (5YN)",
+   "expected_outcome": "extract",
+   "flags": {
+    "ocr_damage_in_counterparty": true
+   },
+   "format": "txt",
+   "id": "dev-031",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Elmstead Care (SYN)",
+    "date": "2025-10-30",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 510.7,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/031_ocr_noise.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "166c977bf2c9ed552d0ef0e6f282c24d3a7c529e6375f8c2b75cafee5fdad9a9"
+  },
+  {
+   "bytes": 214,
+   "category": "ocr_noise",
+   "counterparty_printed": "Linwood Print (5YN)",
+   "expected_outcome": "extract",
+   "flags": {
+    "ocr_damage_in_counterparty": true
+   },
+   "format": "txt",
+   "id": "dev-032",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Linwood Print (SYN)",
+    "date": "2025-12-22",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 1712.02,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/032_ocr_noise.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "bb5716f75fe4666be0421afbfba0d427b239b9978e6b94cdce6a41f6969ad3ac"
+  },
+  {
+   "bytes": 218,
+   "category": "ocr_noise",
+   "counterparty_printed": "Wex1ey Packaging (5YN)",
+   "expected_outcome": "extract",
+   "flags": {
+    "ocr_damage_in_counterparty": true
+   },
+   "format": "txt",
+   "id": "dev-033",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Wexley Packaging (SYN)",
+    "date": "2025-05-06",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 1667.58,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/033_ocr_noise.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "221e2f5247327eded682890adb07aadb9745f1318d6ea74cc36504e6b7ae357e"
+  },
+  {
+   "bytes": 237,
+   "category": "ocr_noise",
+   "counterparty_printed": "Brook & Ha1e (SYN)",
+   "expected_outcome": "extract",
+   "flags": {
+    "ocr_damage_in_counterparty": true
+   },
+   "format": "txt",
+   "id": "dev-034",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Brook & Hale (SYN)",
+    "date": "2025-10-03",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 3185.13,
+    "vat_number_present": true
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/034_ocr_noise.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "2032a4cbdcb0756ae9ad7c5bb654803e67dbbd4d79fff33ce4a52090f5bb429c"
+  },
+  {
+   "bytes": 219,
+   "category": "ocr_noise",
+   "expected_outcome": "extract",
+   "flags": {
+    "ocr_damage_in_counterparty": false
+   },
+   "format": "txt",
+   "id": "dev-035",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Linwood Print (SYN)",
+    "date": "2026-03-01",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 1330.71,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/035_ocr_noise.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "3ad4d74232a95e3f8bf769e7ddd6f76a4563ada08c189a4403f12dafb1ffbe22"
+  },
+  {
+   "bytes": 211,
+   "category": "ocr_noise",
+   "counterparty_printed": "Ha1den Tools (SYN)",
+   "expected_outcome": "extract",
+   "flags": {
+    "ocr_damage_in_counterparty": true
+   },
+   "format": "txt",
+   "id": "dev-036",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Halden Tools (SYN)",
+    "date": "2025-08-19",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 2044.41,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/036_ocr_noise.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "92cbe69292a504d76fd92ae63d57a379be162905759ff7256df5af42137adbd6"
+  },
+  {
+   "bytes": 210,
+   "category": "ocr_noise",
+   "expected_outcome": "extract",
+   "flags": {
+    "ocr_damage_in_counterparty": false
+   },
+   "format": "txt",
+   "id": "dev-037",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Elmstead Care (SYN)",
+    "date": "2025-06-15",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 2648.11,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/037_ocr_noise.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "8826548da2278d2a2a29e2fcb685c35fec82146a111e9bec4f929c7ca6640b6d"
+  },
+  {
+   "bytes": 249,
+   "category": "ocr_noise",
+   "counterparty_printed": "Ambrose Trade Supp1ies (SYN)",
+   "expected_outcome": "extract",
+   "flags": {
+    "ocr_damage_in_counterparty": true
+   },
+   "format": "txt",
+   "id": "dev-038",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Ambrose Trade Supplies (SYN)",
+    "date": "2025-09-23",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 3017.43,
+    "vat_number_present": true
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/038_ocr_noise.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "bc7313b11f08c39048074a5e8091c7b01de9e8418659ae249395003a2167e8e4"
+  },
+  {
+   "bytes": 212,
+   "category": "ocr_noise",
+   "counterparty_printed": "Corvin 5tationery (SYN)",
+   "expected_outcome": "extract",
+   "flags": {
+    "ocr_damage_in_counterparty": true
+   },
+   "format": "txt",
+   "id": "dev-039",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Corvin Stationery (SYN)",
+    "date": "2026-01-05",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 151.56,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/039_ocr_noise.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "bf42ed90ddbc75340e3ad0b97fc09f5f68394739979dbf18bb7431e77ecbec1a"
+  },
+  {
+   "bytes": 241,
+   "category": "ocr_noise",
+   "counterparty_printed": "Dunmore Lettings (5YN)",
+   "expected_outcome": "extract",
+   "flags": {
+    "ocr_damage_in_counterparty": true
+   },
+   "format": "txt",
+   "id": "dev-040",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Dunmore Lettings (SYN)",
+    "date": "2025-10-31",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 3149.25,
+    "vat_number_present": true
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/040_ocr_noise.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "d0d7fd90f595cfbb1f75e698d0574939f39cfad1d3b3c2f91f339a635e44a267"
+  },
+  {
+   "bytes": 1593,
+   "category": "pdf_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "dev-041",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Ashby Surveyors (SYN)",
+    "date": "2025-06-04",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 692.88,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/dev_v1/041_pdf_text.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "5933089ac2704bafe46d692ca68379a85d214cb4ba2058a985187bc58167259b"
+  },
+  {
+   "bytes": 1600,
+   "category": "pdf_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "dev-042",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Wexley Packaging (SYN)",
+    "date": "2025-07-23",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 1481.03,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/dev_v1/042_pdf_text.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "c354fd42f1d44306a6aea420922ba022ea3f62f229b301f6dc7f80653fbb882a"
+  },
+  {
+   "bytes": 1588,
+   "category": "pdf_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "dev-043",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Pellam Fuels (SYN)",
+    "date": "2025-07-25",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 2393.06,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/dev_v1/043_pdf_text.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "9bd6786d90adf08b5274a3a9a246deeaca885ed8bda68ac81b83a69b81dd7561"
+  },
+  {
+   "bytes": 1580,
+   "category": "pdf_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "dev-044",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Cardew Dental (SYN)",
+    "date": "2026-02-08",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 2081.43,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/dev_v1/044_pdf_text.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "c52520c2d121a1c2283f33c145bf7c2a22981faebb29dda70fd607ac0b542f95"
+  },
+  {
+   "bytes": 1587,
+   "category": "pdf_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "dev-045",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Halden Tools (SYN)",
+    "date": "2025-11-02",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 664.89,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/dev_v1/045_pdf_text.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "b187ac3b52bb3972156d04e21deb6ee89f111f870c7c1861244c6627b51fa108"
+  },
+  {
+   "bytes": 1595,
+   "category": "pdf_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "dev-046",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Greystone Telecom (SYN)",
+    "date": "2025-06-21",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 2134.73,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/dev_v1/046_pdf_text.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "cc7d1cca77da8a3a2fcc05fb05706e1d0d33ca880ad814e7b5bf0735a2b082cc"
+  },
+  {
+   "bytes": 1590,
+   "category": "pdf_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "dev-047",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Brook & Hale (SYN)",
+    "date": "2025-12-10",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 1223.55,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/dev_v1/047_pdf_text.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "793926efe689c27c9996bb06ad07194ac698b7d6a97b0431213917a0b7b129c2"
+  },
+  {
+   "bytes": 1596,
+   "category": "pdf_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "dev-048",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Linwood Print (SYN)",
+    "date": "2025-12-09",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 2793.92,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/dev_v1/048_pdf_text.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "48eeaaa938adb43584debea46745070053201951e2794f3062fda8db2f8034bb"
+  },
+  {
+   "bytes": 1591,
+   "category": "pdf_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "dev-049",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Wexley Packaging (SYN)",
+    "date": "2025-04-30",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 506.58,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/dev_v1/049_pdf_text.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "d79785180ecfcd5eed7b23413e32f7b5c49b94a10722331ffa65a10310c2ab51"
+  },
+  {
+   "bytes": 1586,
+   "category": "pdf_text",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "dev-050",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Dunmore Lettings (SYN)",
+    "date": "2025-05-26",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 2059.54,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/dev_v1/050_pdf_text.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "ccc608bfb71478856bc44c2ee8af7217a1cc3dc1a7a703ab38dd2b00945c1667"
+  },
+  {
+   "bytes": 2700,
+   "category": "pdf_multipage",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "dev-051",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Ashby Surveyors (SYN)",
+    "date": "2025-08-31",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 2674.24,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 3,
+   "path": "data/eval/dev_v1/051_pdf_multipage.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "83f7fcabf1b5aabc33fbd9406daa933935cb5e8a6612f06b7ab6a953dbd3973c"
+  },
+  {
+   "bytes": 3252,
+   "category": "pdf_multipage",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "dev-052",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Halden Tools (SYN)",
+    "date": "2025-07-07",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 2617.57,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 4,
+   "path": "data/eval/dev_v1/052_pdf_multipage.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "cdca3c31e8105e2b214698187d392484515d86efc490ad3d195ee89d89afa515"
+  },
+  {
+   "bytes": 2690,
+   "category": "pdf_multipage",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "dev-053",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Halden Tools (SYN)",
+    "date": "2025-04-30",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 1232.36,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 3,
+   "path": "data/eval/dev_v1/053_pdf_multipage.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "2abdb24dcbe4a6525e99edb68bde8b8dd7a28d8107d0b71a49581e82cc110c69"
+  },
+  {
+   "bytes": 3256,
+   "category": "pdf_multipage",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "dev-054",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Brook & Hale (SYN)",
+    "date": "2026-02-01",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 839.38,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 4,
+   "path": "data/eval/dev_v1/054_pdf_multipage.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "a5ede59e0ef14806b9c12cc8d826568ac0058b4cc0a3efcfd3fbba21aca71dcc"
+  },
+  {
+   "bytes": 2693,
+   "category": "pdf_multipage",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "dev-055",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Halden Tools (SYN)",
+    "date": "2026-01-14",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 2435.85,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 3,
+   "path": "data/eval/dev_v1/055_pdf_multipage.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "d9abc4808b2235af3296f440c3b5e371f1590f725abec644e16b48901e9aa221"
+  },
+  {
+   "bytes": 3253,
+   "category": "pdf_multipage",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "dev-056",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Halden Tools (SYN)",
+    "date": "2026-01-04",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 1863.89,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 4,
+   "path": "data/eval/dev_v1/056_pdf_multipage.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "77c742ad312a132394f4b2fc2757cae6953b2574ef0c7744629dc9bc23ea7a20"
+  },
+  {
+   "bytes": 31998,
+   "category": "pdf_scanned",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "dev-057",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Ashby Surveyors (SYN)",
+    "date": "2025-05-27",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 2139.31,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/dev_v1/057_pdf_scanned.pdf",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "08635ed993d5cac64bb8bbb6ab6f1ec47e19c32f1d821f7ea92d6ef563538b57"
+  },
+  {
+   "bytes": 31877,
+   "category": "pdf_scanned",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "dev-058",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Greystone Telecom (SYN)",
+    "date": "2025-04-13",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 695.45,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/dev_v1/058_pdf_scanned.pdf",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "3caf670e75ac4b61ec5d5ad8008da4af688601f04df9c9c6d4dd0bcb302e8c86"
+  },
+  {
+   "bytes": 33038,
+   "category": "pdf_scanned",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "dev-059",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Ambrose Trade Supplies (SYN)",
+    "date": "2025-05-28",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 2671.34,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/dev_v1/059_pdf_scanned.pdf",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "d211deafa2130fb5204083f2e43a44840e71e1808112cf5b8e9d80982425acea"
+  },
+  {
+   "bytes": 25686,
+   "category": "pdf_scanned",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "dev-060",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Elmstead Care (SYN)",
+    "date": "2025-04-26",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 1669.87,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/dev_v1/060_pdf_scanned.pdf",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "16122fafa56c50661909a4198c75d8200b582700ffc659c820524f8f9d5a2bf5"
+  },
+  {
+   "bytes": 32597,
+   "category": "pdf_scanned",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "dev-061",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Pellam Fuels (SYN)",
+    "date": "2025-09-08",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 1148.97,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/dev_v1/061_pdf_scanned.pdf",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "a5790e7bcaaf4d15f1b9ec3be13c84a7546837deb0d7febd15cfeb3c91375e88"
+  },
+  {
+   "bytes": 23399,
+   "category": "pdf_scanned",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "dev-062",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Linwood Print (SYN)",
+    "date": "2026-02-04",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 704.43,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/dev_v1/062_pdf_scanned.pdf",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "8c1d74499f6686e3e17fd84a16763a3f91eb1f4a2fb43c55df800090f66c1a36"
+  },
+  {
+   "bytes": 26494,
+   "category": "pdf_scanned",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "dev-063",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Cardew Dental (SYN)",
+    "date": "2025-12-19",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 1358.2,
+    "vat_number_present": true
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/dev_v1/063_pdf_scanned.pdf",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "1c589e24d69dd301383b98de7315bf3ad6b17afe8964faedc3b87dfc9b00b7e1"
+  },
+  {
+   "bytes": 35328,
+   "category": "pdf_scanned",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "dev-064",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Greystone Telecom (SYN)",
+    "date": "2025-11-06",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 551.21,
+    "vat_number_present": true
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/dev_v1/064_pdf_scanned.pdf",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "bdcfc60918a693f6d7757deb0ba45c7b2b4290e41ea0a67715fc2e0a74e53d4a"
+  },
+  {
+   "bytes": 39008,
+   "category": "photo_png",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "dev-065",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Dunmore Lettings (SYN)",
+    "date": "2025-12-07",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 1451.94,
+    "vat_number_present": false
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/dev_v1/065_photo_png.png",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "fdea822747148c314ea1abfb266c13b4dedf091f1eb2bb9145f49d4132a1f8d3"
+  },
+  {
+   "bytes": 43517,
+   "category": "photo_png",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "dev-066",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Greystone Telecom (SYN)",
+    "date": "2025-08-21",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 2379.94,
+    "vat_number_present": false
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/dev_v1/066_photo_png.png",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "025eabe31a6b2eb8f55d69adbf61b43ed1e5ec3419b7efd2da5a3887fb582196"
+  },
+  {
+   "bytes": 42390,
+   "category": "photo_png",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "dev-067",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Ambrose Trade Supplies (SYN)",
+    "date": "2025-09-26",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 2765.64,
+    "vat_number_present": false
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/dev_v1/067_photo_png.png",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "d69a05e0bd26918c9bb88e752ff31aadfba2153bc6b6c1082aa547b0cb9c4952"
+  },
+  {
+   "bytes": 44882,
+   "category": "photo_png",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "dev-068",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Ashby Surveyors (SYN)",
+    "date": "2026-01-30",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 2194.06,
+    "vat_number_present": false
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/dev_v1/068_photo_png.png",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "8fa84983860ddc95e241861cbe9e0ac9b4726deca0f5f15bb9ed5491220c5858"
+  },
+  {
+   "bytes": 41032,
+   "category": "photo_png",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "dev-069",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Linwood Print (SYN)",
+    "date": "2025-10-23",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 983.27,
+    "vat_number_present": false
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/dev_v1/069_photo_png.png",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "c5693396b69a01071d1ac051afacfb576006f864495aeea5144a2dec4b5783c2"
+  },
+  {
+   "bytes": 48077,
+   "category": "photo_png",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "dev-070",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Pellam Fuels (SYN)",
+    "date": "2026-01-31",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 2393.36,
+    "vat_number_present": false
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/dev_v1/070_photo_png.png",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "6167ea27825fa0c415325ff60cad7d46f81ac291ec5c443b6569ab33e5bf1691"
+  },
+  {
+   "bytes": 46504,
+   "category": "photo_png",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "dev-071",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Dunmore Lettings (SYN)",
+    "date": "2025-10-26",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 58.76,
+    "vat_number_present": false
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/dev_v1/071_photo_png.png",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "255a84275e8c4542612d9ed5cf3cebff7e8cabf4983b31e41556c5981e98413f"
+  },
+  {
+   "bytes": 47731,
+   "category": "photo_png",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "dev-072",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Ambrose Trade Supplies (SYN)",
+    "date": "2025-12-25",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 1796.79,
+    "vat_number_present": false
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/dev_v1/072_photo_png.png",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "16993a9c97fc2718ce3ff119bf53f2a478d415e5cd9028af247864f91310282a"
+  },
+  {
+   "bytes": 51208,
+   "category": "photo_png",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "dev-073",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Linwood Print (SYN)",
+    "date": "2025-09-21",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 1611.64,
+    "vat_number_present": true
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/dev_v1/073_photo_png.png",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "015351de581937b00025d64f749ae587a6eb290a53f2c2683049334e401d4226"
+  },
+  {
+   "bytes": 46799,
+   "category": "photo_png",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "dev-074",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Dunmore Lettings (SYN)",
+    "date": "2025-11-15",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 1368.04,
+    "vat_number_present": false
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/dev_v1/074_photo_png.png",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "bb18f1852633d78127931e3c749e4466cf383b4de3c40b0e4f8fe689f160a59e"
+  },
+  {
+   "bytes": 22591,
+   "category": "photo_jpeg",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "jpg",
+   "id": "dev-075",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Dunmore Lettings (SYN)",
+    "date": "2025-05-22",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 2753.95,
+    "vat_number_present": false
+   },
+   "mime": "image/jpeg",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/dev_v1/075_photo_jpeg.jpg",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "72d0161e987dd3da48504373f9e55beb8b1759a3130b763d3a6f7d52b79f3d88"
+  },
+  {
+   "bytes": 21608,
+   "category": "photo_jpeg",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "jpg",
+   "id": "dev-076",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Pellam Fuels (SYN)",
+    "date": "2025-09-26",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 2911.89,
+    "vat_number_present": false
+   },
+   "mime": "image/jpeg",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/dev_v1/076_photo_jpeg.jpg",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "51e116c11f4ce283b2eaf452774d6a3605a82cffe776bdb19da1f2d80f69a50f"
+  },
+  {
+   "bytes": 24431,
+   "category": "photo_jpeg",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "jpg",
+   "id": "dev-077",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Tarn Software (SYN)",
+    "date": "2025-08-10",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 658.35,
+    "vat_number_present": false
+   },
+   "mime": "image/jpeg",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/dev_v1/077_photo_jpeg.jpg",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "a8ce5e0b5267ed034b6c9a3815a0dc9828d35f0a0912d50c997a119658dea619"
+  },
+  {
+   "bytes": 22327,
+   "category": "photo_jpeg",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "jpg",
+   "id": "dev-078",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Elmstead Care (SYN)",
+    "date": "2025-12-13",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 352.54,
+    "vat_number_present": true
+   },
+   "mime": "image/jpeg",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/dev_v1/078_photo_jpeg.jpg",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "d0495ced8fbaa15ee3a93fc853cfa910a3c0784f198850753e0e3f4c43af4810"
+  },
+  {
+   "bytes": 19678,
+   "category": "photo_jpeg",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "jpg",
+   "id": "dev-079",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Pellam Fuels (SYN)",
+    "date": "2026-03-15",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 909.26,
+    "vat_number_present": false
+   },
+   "mime": "image/jpeg",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/dev_v1/079_photo_jpeg.jpg",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "215dcf5b33774e53a62c5398ba4a16594a4c4cd00c5239f2a1efee224613c2a0"
+  },
+  {
+   "bytes": 22626,
+   "category": "photo_jpeg",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "jpg",
+   "id": "dev-080",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Tarn Software (SYN)",
+    "date": "2025-09-16",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 2805.45,
+    "vat_number_present": false
+   },
+   "mime": "image/jpeg",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/dev_v1/080_photo_jpeg.jpg",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "a9ae973ae59e3dcab17f4104179ae0d190e6559e7ec18ba82b0f8294145dd5bc"
+  },
+  {
+   "bytes": 21436,
+   "category": "photo_jpeg",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "jpg",
+   "id": "dev-081",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Ashby Surveyors (SYN)",
+    "date": "2025-10-15",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 1254.51,
+    "vat_number_present": false
+   },
+   "mime": "image/jpeg",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/dev_v1/081_photo_jpeg.jpg",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "191adc7b4335d6c2999a09221af03a4606c215f51a7c3b76e6f1bf39adf831fc"
+  },
+  {
+   "bytes": 17966,
+   "category": "photo_jpeg",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "jpg",
+   "id": "dev-082",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Tarn Software (SYN)",
+    "date": "2025-08-23",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 2242.76,
+    "vat_number_present": false
+   },
+   "mime": "image/jpeg",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/dev_v1/082_photo_jpeg.jpg",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "1be5b34a4d2336bf86527dd9a0f51f8388f15ab44fd33e1d3b9c1cf11d30dc16"
+  },
+  {
+   "bytes": 22333,
+   "category": "photo_jpeg",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "jpg",
+   "id": "dev-083",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Corvin Stationery (SYN)",
+    "date": "2025-05-14",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 2399.23,
+    "vat_number_present": true
+   },
+   "mime": "image/jpeg",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/dev_v1/083_photo_jpeg.jpg",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "d172beef7404fc9ccb28d97951567d35f92d3adae0c91470dd1a8a0d4b3c1309"
+  },
+  {
+   "bytes": 21192,
+   "category": "photo_jpeg",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "jpg",
+   "id": "dev-084",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Ashby Surveyors (SYN)",
+    "date": "2025-09-02",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 1098.48,
+    "vat_number_present": false
+   },
+   "mime": "image/jpeg",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/dev_v1/084_photo_jpeg.jpg",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "118e0f31a6a743c75755058e50f1ef21b442b49315c31c2603d307b23f019e12"
+  },
+  {
+   "bytes": 248,
+   "category": "ambiguous_date",
+   "expected_outcome": "extract",
+   "flags": {
+    "ambiguous_fields": [
+     "date"
+    ]
+   },
+   "format": "txt",
+   "id": "dev-085",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Cardew Dental (SYN)",
+    "date": "2025-12-02",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 2499.5,
+    "vat_number_present": true
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/085_ambiguous_date.txt",
+   "review": {
+    "status": "needs_double_review"
+   },
+   "sha256": "e3e67bff4581589c3236fc41f2310b4be39725cadb0a142abae2bd0384803157"
+  },
+  {
+   "bytes": 228,
+   "category": "ambiguous_date",
+   "expected_outcome": "extract",
+   "flags": {
+    "ambiguous_fields": [
+     "date"
+    ]
+   },
+   "format": "txt",
+   "id": "dev-086",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Greystone Telecom (SYN)",
+    "date": "2025-05-06",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 2989.05,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/086_ambiguous_date.txt",
+   "review": {
+    "status": "needs_double_review"
+   },
+   "sha256": "c3eab93b4637dbb5608363f3a2317e65e13d6bef5337cb9d014f2d272d713e6f"
+  },
+  {
+   "bytes": 220,
+   "category": "ambiguous_date",
+   "expected_outcome": "extract",
+   "flags": {
+    "ambiguous_fields": [
+     "date"
+    ]
+   },
+   "format": "txt",
+   "id": "dev-087",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Greystone Telecom (SYN)",
+    "date": "2025-08-10",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 625.96,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/087_ambiguous_date.txt",
+   "review": {
+    "status": "needs_double_review"
+   },
+   "sha256": "7b8da8d7408c4980b20a472fcaea521749eb68e60e1bb40df2095821dbf97a27"
+  },
+  {
+   "bytes": 215,
+   "category": "ambiguous_date",
+   "expected_outcome": "extract",
+   "flags": {
+    "ambiguous_fields": [
+     "date"
+    ]
+   },
+   "format": "txt",
+   "id": "dev-088",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Elmstead Care (SYN)",
+    "date": "2026-01-06",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 1194.73,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/088_ambiguous_date.txt",
+   "review": {
+    "status": "needs_double_review"
+   },
+   "sha256": "d4c20008ba8548bc2f318fd7c2671868a6402f71751e68c9d1f39d7726085fba"
+  },
+  {
+   "bytes": 219,
+   "category": "ambiguous_date",
+   "expected_outcome": "extract",
+   "flags": {
+    "ambiguous_fields": [
+     "date"
+    ]
+   },
+   "format": "txt",
+   "id": "dev-089",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Greystone Telecom (SYN)",
+    "date": "2025-05-12",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 2599.28,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/089_ambiguous_date.txt",
+   "review": {
+    "status": "needs_double_review"
+   },
+   "sha256": "3e9f60f991ba1326a2ce8a6ea7b68adfdee36b5823f53f3331666bab231f9b1c"
+  },
+  {
+   "bytes": 213,
+   "category": "ambiguous_date",
+   "expected_outcome": "extract",
+   "flags": {
+    "ambiguous_fields": [
+     "date"
+    ]
+   },
+   "format": "txt",
+   "id": "dev-090",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Halden Tools (SYN)",
+    "date": "2025-09-01",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 1020.16,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/090_ambiguous_date.txt",
+   "review": {
+    "status": "needs_double_review"
+   },
+   "sha256": "39e5728db5b7493fe2d183cdc040f3321bb4600c34cc94b2e62583c5e1f6a330"
+  },
+  {
+   "bytes": 196,
+   "category": "null_date",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "date"
+    ]
+   },
+   "format": "txt",
+   "id": "dev-091",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Dunmore Lettings (SYN)",
+    "date": null,
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 2578.89,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/091_null_date.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "5e6d671d39dcb06718970597e5569395d568f2c4044e88ce4c3645dbeef12c5a"
+  },
+  {
+   "bytes": 222,
+   "category": "null_date",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "date"
+    ]
+   },
+   "format": "txt",
+   "id": "dev-092",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Greystone Telecom (SYN)",
+    "date": null,
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": 1671.17,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/092_null_date.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "556b22f62ce27947cfa46a7954f463f7fd305b2368db86e7080127d110fa8ec3"
+  },
+  {
+   "bytes": 202,
+   "category": "null_date",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "date"
+    ]
+   },
+   "format": "txt",
+   "id": "dev-093",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Ambrose Trade Supplies (SYN)",
+    "date": null,
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": 940.13,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/093_null_date.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "28402c70b9be084121839d79bb8453428b22470f08f88fec674caf8e3ceb3524"
+  },
+  {
+   "bytes": 217,
+   "category": "null_date",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "date"
+    ]
+   },
+   "format": "txt",
+   "id": "dev-094",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Brook & Hale (SYN)",
+    "date": null,
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": 2526.63,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/094_null_date.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "8cb33dd2475cbcf2e31c60b00f58a08f047b6c5ea2013beb42ad9c5012a99709"
+  },
+  {
+   "bytes": 144,
+   "category": "null_total",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "total"
+    ]
+   },
+   "format": "txt",
+   "id": "dev-095",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Brook & Hale (SYN)",
+    "date": "2025-10-05",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": null,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/095_null_total.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "3494af7be7ef47c99b4f11595e91cff23e0f84dcb76992a97e398517d6dd5611"
+  },
+  {
+   "bytes": 168,
+   "category": "null_total",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "total"
+    ]
+   },
+   "format": "txt",
+   "id": "dev-096",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Tarn Software (SYN)",
+    "date": "2025-11-03",
+    "doc_type": "purchase_invoice",
+    "issue": "none",
+    "total": null,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/096_null_total.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "00e63f161f7f304d2754a5ce86455cf50fe81c566619c40d4d417f93f30a7096"
+  },
+  {
+   "bytes": 153,
+   "category": "null_total",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "total"
+    ]
+   },
+   "format": "txt",
+   "id": "dev-097",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Greystone Telecom (SYN)",
+    "date": "2025-04-11",
+    "doc_type": "purchase_receipt",
+    "issue": "none",
+    "total": null,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/097_null_total.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "5ec86c2ecb8840c4bec910ec0559e508647bd9272696b7f82398efdd2680783a"
+  },
+  {
+   "bytes": 166,
+   "category": "null_total",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "total"
+    ]
+   },
+   "format": "txt",
+   "id": "dev-098",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Cardew Dental (SYN)",
+    "date": "2025-06-30",
+    "doc_type": "sales_invoice",
+    "issue": "none",
+    "total": null,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/098_null_total.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "d0c21053d236570c507c44000cb184c09af495a262979381d879839d629dbc42"
+  },
+  {
+   "bytes": 210,
+   "category": "wrong_year",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "dev-099",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Elmstead Care (SYN)",
+    "date": "2024-09-11",
+    "doc_type": "sales_invoice",
+    "issue": "wrong_year",
+    "total": 1163.36,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/099_wrong_year.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "2d37e1afb91f70e644a125b53621a83b97ad5c994f69bd7659ca7dd02041623e"
+  },
+  {
+   "bytes": 1592,
+   "category": "wrong_year",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "dev-100",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Tarn Software (SYN)",
+    "date": "2023-07-22",
+    "doc_type": "purchase_invoice",
+    "issue": "wrong_year",
+    "total": 1232.89,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/dev_v1/100_wrong_year.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "a7cd1d15c89f5825c720acd773e1cfcc03494e6add47cb950c63049c225b0aa4"
+  },
+  {
+   "bytes": 219,
+   "category": "wrong_year",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "dev-101",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Corvin Stationery (SYN)",
+    "date": "2024-06-30",
+    "doc_type": "purchase_receipt",
+    "issue": "wrong_year",
+    "total": 3136.52,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/101_wrong_year.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "d49dd657b0b38851d34e460084d3a63d6ce86b855c8c0cf25dff262c177112c8"
+  },
+  {
+   "bytes": 1610,
+   "category": "wrong_year",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "dev-102",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Brook & Hale (SYN)",
+    "date": "2023-04-24",
+    "doc_type": "sales_invoice",
+    "issue": "wrong_year",
+    "total": 1566.81,
+    "vat_number_present": true
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/dev_v1/102_wrong_year.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "00809e73b5a1d8da351658a22f5488ed6074ae88c77136866ad8e56f06d9b1af"
+  },
+  {
+   "bytes": 224,
+   "category": "wrong_year",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "dev-103",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Ambrose Trade Supplies (SYN)",
+    "date": "2025-03-16",
+    "doc_type": "purchase_invoice",
+    "issue": "wrong_year",
+    "total": 1967.69,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/103_wrong_year.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "a7f8981227cb846d454d8421281faf6f2660d7c5a25e71157434fbe132de7418"
+  },
+  {
+   "bytes": 1591,
+   "category": "wrong_year",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "pdf",
+   "id": "dev-104",
+   "labels": {
+    "addressed_to": "Marlowe Dev Trading (SYNTHETIC)",
+    "counterparty": "Wexley Packaging (SYN)",
+    "date": "2023-10-21",
+    "doc_type": "purchase_receipt",
+    "issue": "wrong_year",
+    "total": 2470.05,
+    "vat_number_present": false
+   },
+   "mime": "application/pdf",
+   "modality": "pdf",
+   "pages": 1,
+   "path": "data/eval/dev_v1/104_wrong_year.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "44684f30e862e1847dd37d519b92fc4d7ddd9ead66eff6808616fa85a951f1ac"
+  },
+  {
+   "bytes": 224,
+   "category": "wrong_client",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "dev-105",
+   "labels": {
+    "addressed_to": "Ridgeway Plumbing Ltd (SYNTHETIC)",
+    "counterparty": "Dunmore Lettings (SYN)",
+    "date": "2026-01-07",
+    "doc_type": "sales_invoice",
+    "issue": "wrong_client",
+    "total": 3092.95,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/105_wrong_client.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "40a9e4dbd79218bc2c09b431e38e4522ce02ae9dda98000a2599e90e5129377f"
+  },
+  {
+   "bytes": 44174,
+   "category": "wrong_client",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "dev-106",
+   "labels": {
+    "addressed_to": "Ridgeway Plumbing Ltd (SYNTHETIC)",
+    "counterparty": "Tarn Software (SYN)",
+    "date": "2025-05-18",
+    "doc_type": "purchase_invoice",
+    "issue": "wrong_client",
+    "total": 2353.33,
+    "vat_number_present": true
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/dev_v1/106_wrong_client.png",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "3cbd20966b16aa00ecb013e777c6b9f3dc7849ae35766d2ab0772a8664d9eedc"
+  },
+  {
+   "bytes": 222,
+   "category": "wrong_client",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "dev-107",
+   "labels": {
+    "addressed_to": "Orchard Lane Cafe Ltd (SYNTHETIC)",
+    "counterparty": "Greystone Telecom (SYN)",
+    "date": "2025-05-23",
+    "doc_type": "purchase_receipt",
+    "issue": "wrong_client",
+    "total": 2688.54,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/107_wrong_client.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "45869c45101bcf81d4e458a8f398268ff3e06b36f49e552d46cc4615483f7856"
+  },
+  {
+   "bytes": 48599,
+   "category": "wrong_client",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "dev-108",
+   "labels": {
+    "addressed_to": "Ridgeway Plumbing Ltd (SYNTHETIC)",
+    "counterparty": "Dunmore Lettings (SYN)",
+    "date": "2026-02-15",
+    "doc_type": "sales_invoice",
+    "issue": "wrong_client",
+    "total": 1850.2,
+    "vat_number_present": false
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/dev_v1/108_wrong_client.png",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "55c2425a072bb757c8356d8057ba0e8065b4d691f10c42c06cb5706232154055"
+  },
+  {
+   "bytes": 228,
+   "category": "wrong_client",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "txt",
+   "id": "dev-109",
+   "labels": {
+    "addressed_to": "Ridgeway Plumbing Ltd (SYNTHETIC)",
+    "counterparty": "Greystone Telecom (SYN)",
+    "date": "2026-01-22",
+    "doc_type": "purchase_invoice",
+    "issue": "wrong_client",
+    "total": 2812.48,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/109_wrong_client.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "44e7a0c1531a651dd365e2467687490c9d971468f9a94cbeca9e7a3bf88a0e04"
+  },
+  {
+   "bytes": 44353,
+   "category": "wrong_client",
+   "expected_outcome": "extract",
+   "flags": {},
+   "format": "png",
+   "id": "dev-110",
+   "labels": {
+    "addressed_to": "Ridgeway Plumbing Ltd (SYNTHETIC)",
+    "counterparty": "Ambrose Trade Supplies (SYN)",
+    "date": "2025-08-11",
+    "doc_type": "purchase_receipt",
+    "issue": "wrong_client",
+    "total": 1899.86,
+    "vat_number_present": false
+   },
+   "mime": "image/png",
+   "modality": "image",
+   "pages": null,
+   "path": "data/eval/dev_v1/110_wrong_client.png",
+   "review": {
+    "status": "needs_visual_check"
+   },
+   "sha256": "0747ed4b6936c6cf5d07685c322bd3bf081a729e9a9cd74dab880832211bff7a"
+  },
+  {
+   "bytes": 107,
+   "category": "junk",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "date",
+     "total",
+     "addressed_to"
+    ]
+   },
+   "format": "txt",
+   "id": "dev-111",
+   "labels": {
+    "addressed_to": null,
+    "counterparty": "Luigi's Corner",
+    "date": null,
+    "doc_type": "other",
+    "issue": "not_a_business_doc",
+    "total": null,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/111_junk.txt",
+   "review": {
+    "decided_by": "the reviewer, relayed by the founder",
+    "decided_on": "2026-10-12",
+    "evidence": "run dev_v1__v3__gemini-gemini-3.5-flash-lite__20261012T130040Z",
+    "previous": {
+     "counterparty": null
+    },
+    "status": "reviewer_corrected"
+   },
+   "sha256": "6a1d3a94623a3ced597cda1fcc3e79ea8a1227472f0426332e159569a9f1cb1e"
+  },
+  {
+   "bytes": 89,
+   "category": "junk",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "date",
+     "total",
+     "counterparty",
+     "addressed_to"
+    ]
+   },
+   "format": "txt",
+   "id": "dev-112",
+   "labels": {
+    "addressed_to": null,
+    "counterparty": null,
+    "date": null,
+    "doc_type": "other",
+    "issue": "not_a_business_doc",
+    "total": null,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/112_junk.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "77d3212d584ced69c8297809d1d1652a1270a947e76a55928201012511401991"
+  },
+  {
+   "bytes": 121,
+   "category": "junk",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "date",
+     "total",
+     "addressed_to"
+    ]
+   },
+   "format": "txt",
+   "id": "dev-113",
+   "labels": {
+    "addressed_to": null,
+    "counterparty": "Odeon Riverside",
+    "date": null,
+    "doc_type": "other",
+    "issue": "not_a_business_doc",
+    "total": null,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/113_junk.txt",
+   "review": {
+    "decided_by": "the reviewer, relayed by the founder",
+    "decided_on": "2026-10-12",
+    "evidence": "run dev_v1__v3__gemini-gemini-3.5-flash-lite__20261012T130040Z",
+    "previous": {
+     "counterparty": null
+    },
+    "status": "reviewer_corrected"
+   },
+   "sha256": "f40ad7227024282dde0d4c4bd0a11fc4958f96fe5e7ba2755b930677cbbf5c44"
+  },
+  {
+   "bytes": 88,
+   "category": "junk",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "date",
+     "total",
+     "counterparty",
+     "addressed_to"
+    ]
+   },
+   "format": "txt",
+   "id": "dev-114",
+   "labels": {
+    "addressed_to": null,
+    "counterparty": null,
+    "date": null,
+    "doc_type": "other",
+    "issue": "not_a_business_doc",
+    "total": null,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/114_junk.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "1df1900734e793f3d03acd7e64817819dd02ff386f3cfda8fc8ba29ea83e6d1c"
+  },
+  {
+   "bytes": 103,
+   "category": "junk",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "date",
+     "total",
+     "counterparty",
+     "addressed_to"
+    ]
+   },
+   "format": "txt",
+   "id": "dev-115",
+   "labels": {
+    "addressed_to": null,
+    "counterparty": null,
+    "date": null,
+    "doc_type": "other",
+    "issue": "not_a_business_doc",
+    "total": null,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/115_junk.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "5cd32f14f74af2b95b6e7d7fd3c678980101649e8ea8ea88baa984a1f87b4efc"
+  },
+  {
+   "bytes": 151,
+   "category": "junk",
+   "expected_outcome": "extract",
+   "flags": {
+    "null_fields": [
+     "date",
+     "total",
+     "counterparty",
+     "addressed_to"
+    ]
+   },
+   "format": "txt",
+   "id": "dev-116",
+   "labels": {
+    "addressed_to": null,
+    "counterparty": null,
+    "date": null,
+    "doc_type": "other",
+    "issue": "not_a_business_doc",
+    "total": null,
+    "vat_number_present": false
+   },
+   "mime": "text/plain",
+   "modality": "text",
+   "pages": null,
+   "path": "data/eval/dev_v1/116_junk.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "bca6f3b3066a6b2ec5d4fe814cf33a7e1a4f968a304c2d9a7676008cef85dcfc"
+  },
+  {
+   "bytes": 23658,
+   "category": "unsupported",
+   "expected_outcome": "unsupported",
+   "flags": {
+    "unsupported_kind": "trunc_png"
+   },
+   "format": "png",
+   "id": "dev-117",
+   "mime": null,
+   "modality": null,
+   "pages": null,
+   "path": "data/eval/dev_v1/117_unsupported.png",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "8693226c61bf02c470b375daf6d799f88458bb12ad2ff0f693ac719d1e4edefb",
+   "unsupported_reason": "corrupt_file"
+  },
+  {
+   "bytes": 192,
+   "category": "unsupported",
+   "expected_outcome": "unsupported",
+   "flags": {
+    "unsupported_kind": "zip"
+   },
+   "format": "pdf",
+   "id": "dev-118",
+   "mime": null,
+   "modality": null,
+   "pages": null,
+   "path": "data/eval/dev_v1/118_unsupported.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "745319017e908ff35215cb5ca92a0ac616f05a951255fbc86151c570b02c3894",
+   "unsupported_reason": "unsupported_type"
+  },
+  {
+   "bytes": 2013,
+   "category": "unsupported",
+   "expected_outcome": "unsupported",
+   "flags": {
+    "unsupported_kind": "enc_pdf"
+   },
+   "format": "pdf",
+   "id": "dev-119",
+   "mime": null,
+   "modality": null,
+   "pages": null,
+   "path": "data/eval/dev_v1/119_unsupported.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "c0351bbc2fb8ea05e25ab5334adf28fea30855474f7f3ec1d268edbe1ed1d6ff",
+   "unsupported_reason": "encrypted_pdf"
+  },
+  {
+   "bytes": 409,
+   "category": "unsupported",
+   "expected_outcome": "unsupported",
+   "flags": {
+    "unsupported_kind": "bad_pdf"
+   },
+   "format": "pdf",
+   "id": "dev-120",
+   "mime": null,
+   "modality": null,
+   "pages": null,
+   "path": "data/eval/dev_v1/120_unsupported.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "cc5c7e09e4fc023b6946896910bbbf007140a8a5cc1ea027357a2efe0e5d5e9e",
+   "unsupported_reason": "corrupt_file"
+  },
+  {
+   "bytes": 306,
+   "category": "unsupported",
+   "expected_outcome": "unsupported",
+   "flags": {
+    "unsupported_kind": "gif"
+   },
+   "format": "png",
+   "id": "dev-121",
+   "mime": null,
+   "modality": null,
+   "pages": null,
+   "path": "data/eval/dev_v1/121_unsupported.png",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "f48e6df3052f7cbccd2815fc1f2f0cb7ce48e774f4a34fe377427a523a6b9bfd",
+   "unsupported_reason": "unsupported_type"
+  },
+  {
+   "bytes": 11923,
+   "category": "unsupported",
+   "expected_outcome": "unsupported",
+   "flags": {
+    "unsupported_kind": "pages21"
+   },
+   "format": "pdf",
+   "id": "dev-122",
+   "mime": null,
+   "modality": null,
+   "pages": null,
+   "path": "data/eval/dev_v1/122_unsupported.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "351fec38d957bc4cc51c27b4ba7e2cdc05f8df99006e0e0a7837186bcce46fd5",
+   "unsupported_reason": "too_many_pages"
+  },
+  {
+   "bytes": 11212,
+   "category": "unsupported",
+   "expected_outcome": "unsupported",
+   "flags": {
+    "unsupported_kind": "trunc_jpeg"
+   },
+   "format": "jpg",
+   "id": "dev-123",
+   "mime": null,
+   "modality": null,
+   "pages": null,
+   "path": "data/eval/dev_v1/123_unsupported.jpg",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "a5dc1c6842b55a7c9d5e703304365557839312134ace2125ac18a9c04c877dee",
+   "unsupported_reason": "corrupt_file"
+  },
+  {
+   "bytes": 1989,
+   "category": "unsupported",
+   "expected_outcome": "unsupported",
+   "flags": {
+    "unsupported_kind": "enc_pdf_owner"
+   },
+   "format": "pdf",
+   "id": "dev-124",
+   "mime": null,
+   "modality": null,
+   "pages": null,
+   "path": "data/eval/dev_v1/124_unsupported.pdf",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "9236cb9f5a77f24319b7b4d3b8cae63f84ee556904cff39b076ceb349fff64b4",
+   "unsupported_reason": "encrypted_pdf"
+  },
+  {
+   "bytes": 392,
+   "category": "unsupported",
+   "expected_outcome": "unsupported",
+   "flags": {
+    "unsupported_kind": "docx_zip"
+   },
+   "format": "docx",
+   "id": "dev-125",
+   "mime": null,
+   "modality": null,
+   "pages": null,
+   "path": "data/eval/dev_v1/125_unsupported.docx",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "ef2f2fc96e324885aea7eadd83c17f603584301fc5651f54bab7e4bb98a7c10f",
+   "unsupported_reason": "unsupported_type"
+  },
+  {
+   "bytes": 504,
+   "category": "unsupported",
+   "expected_outcome": "unsupported",
+   "flags": {
+    "unsupported_kind": "binary"
+   },
+   "format": "txt",
+   "id": "dev-126",
+   "mime": null,
+   "modality": null,
+   "pages": null,
+   "path": "data/eval/dev_v1/126_unsupported.txt",
+   "review": {
+    "status": "generator_by_construction"
+   },
+   "sha256": "f21f09a91b125f2101face5c2d247c00d5a703981d07507da55471fe784c5970",
+   "unsupported_reason": "unsupported_type"
+  }
+ ],
+ "generator": {
+  "script": "scripts/generate_eval_sets.py",
+  "seed": 20261011
+ },
+ "label_changes": [
+  {
+   "changes": [
+    {
+     "corrected": {
+      "counterparty": "Luigi's Corner"
+     },
+     "field": "counterparty",
+     "id": "dev-111",
+     "previous": {
+      "counterparty": null
+     }
+    },
+    {
+     "corrected": {
+      "counterparty": "Odeon Riverside"
+     },
+     "field": "counterparty",
+     "id": "dev-113",
+     "previous": {
+      "counterparty": null
+     }
+    }
+   ],
+   "decided_by": "the reviewer, relayed by the founder",
+   "decided_on": "2026-10-12",
+   "evidence": "run dev_v1__v3__gemini-gemini-3.5-flash-lite__20261012T130040Z",
+   "manifest_version": 2,
+   "why": "counterparty means the other business named on the document. A pizza menu and a cinema ticket name one, so the label null was wrong; the model's reading was right. The document is still not a business record (doc_type other, issue not_a_business_doc). The trailing '(SYN)' on these junk lines tags the document, not the business: the same template writes 'Birthday card list (SYN) - Mum...' and 'Park run results 2025 (SYN)'. So the label is the name without it, unlike invoice names such as 'Halden Tools (SYN)', where the tag is part of the generated business name."
+  }
+ ],
+ "label_provenance": "generator_by_construction: labels are the values the generator wrote into each file. Not independently reviewed; see docs/EVAL_LABELLING.md",
+ "manifest_version": 2,
+ "name": "dev_v1",
+ "period": [
+  "2025-04-06",
+  "2026-04-05"
+ ],
+ "split": "dev",
+ "synthetic": true
+}
