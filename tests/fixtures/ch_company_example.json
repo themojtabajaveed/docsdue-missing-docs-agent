@@ -1,0 +1,7 @@
+{"_note": "FIXTURE shaped like the Companies House company profile resource. Fictional company, not a real record.",
+ "company_name": "EXAMPLE FICTIONAL LTD", "company_number": "00000000", "company_status": "active", "type": "ltd",
+ "accounts": {"accounting_reference_date": {"day": "31", "month": "03"},
+   "last_accounts": {"period_start_on": "2024-04-01", "period_end_on": "2025-03-31", "type": "micro-entity"},
+   "next_accounts": {"period_start_on": "2025-04-01", "period_end_on": "2026-03-31", "due_on": "2026-12-31", "overdue": false},
+   "next_due": "2026-12-31", "next_made_up_to": "2026-03-31", "overdue": false},
+ "confirmation_statement": {"next_due": "2026-09-01", "next_made_up_to": "2026-08-18"}}
