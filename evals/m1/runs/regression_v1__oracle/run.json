@@ -1,0 +1,39 @@
+{
+ "code": {
+  "commit": "5f739c3f8a9164717ad5b5d2d3bea309ca5559e8",
+  "dirty": false
+ },
+ "created_utc": "2026-10-11T18:45:24+00:00",
+ "dataset": {
+  "client": "Evalset Client (SYNTHETIC)",
+  "content_sha256": "caa3da41b0ee426c6c86785f837e819fe21f4ab952b9b37662e25b4a98e864d0",
+  "label_provenance": "legacy_by_construction: labels written by scripts/generate_evalset.py (seed 2026) in M0 and left unchanged. Not independently reviewed",
+  "manifest_path": "data/eval/manifests/regression_v1.json",
+  "manifest_version": 1,
+  "name": "regression_v1",
+  "period": [
+   "2025-04-06",
+   "2026-04-05"
+  ],
+  "samples": 53,
+  "split": "regression",
+  "synthetic": true
+ },
+ "evidence_kind": "harness_selftest_oracle",
+ "final": false,
+ "model_ids": "oracle-v1",
+ "prices": null,
+ "prompt": {
+  "system_sha256": "9dbd44ffa056d09378ef7172694e7009638dc1a4f5a046db527ddba1ba861e99",
+  "version": "v2"
+ },
+ "provider_name": "oracle",
+ "provider_spec": "oracle",
+ "python": "3.12.3",
+ "repeat_reason": null,
+ "run_id": "regression_v1__oracle",
+ "threshold": {
+  "auto_accept_min_confidence": 0.6,
+  "source": "provisional_default_unset"
+ }
+}
