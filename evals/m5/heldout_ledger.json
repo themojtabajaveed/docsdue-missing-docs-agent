@@ -1,0 +1,13 @@
+{
+ "entries": [
+  {
+   "created_utc": "2026-10-12T19:12:49+00:00",
+   "dataset": "heldout_v1",
+   "dataset_sha256": "b6a87d359ad2ea0705e4d9d66fef69dc3382bc4c8a9c3b7fc1716509d16e115c",
+   "engine_sha256": "417987b762b6240d1a4d2179baba1687ab71ffcf73ac6ef00ebe1998243a5189",
+   "gate_passed": true,
+   "repeat_reason": null,
+   "run_id": "heldout_v1__417987b762b6"
+  }
+ ]
+}
