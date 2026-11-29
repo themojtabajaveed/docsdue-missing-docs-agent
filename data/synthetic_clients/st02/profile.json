@@ -1,0 +1,13 @@
+{
+  "synthetic": true,
+  "id": "st02",
+  "name": "Tom Hargreaves (SYNTHETIC) t/a Hargreaves Joinery",
+  "client_type": "sole_trader_sa",
+  "flags": {
+    "accounting_method": "cash",
+    "has_employment_income": false,
+    "is_cis_subcontractor": true
+  },
+  "first_period": "2025-04",
+  "months": 12
+}
