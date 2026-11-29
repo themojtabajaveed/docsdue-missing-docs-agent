@@ -1,0 +1,10 @@
+DROP POLICY job_checklists_service_lock ON mda.job_checklists;
+REVOKE UPDATE (version) ON mda.job_checklists FROM mda_service;
+DROP FUNCTION mda.record_send_event(text, text, text, timestamptz, text);
+DROP FUNCTION mda.claim_send_intent(text, integer);
+DROP TABLE mda.send_events;
+DROP TABLE mda.send_intents;
+DROP FUNCTION mda.send_intent_guard();
+DROP TABLE mda.send_allowlist;
+DROP FUNCTION mda.send_allowlist_guard();
+DROP POLICY users_owner_bootstrap_dispatch ON mda.users;

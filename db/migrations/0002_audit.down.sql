@@ -1,0 +1,10 @@
+DROP TRIGGER tenants_audit ON mda.tenants;
+DROP TRIGGER memberships_audit ON mda.memberships;
+DROP TRIGGER users_audit ON mda.users;
+DROP FUNCTION mda.verify_audit_chain(text);
+DROP FUNCTION mda.record_event(text, text, uuid, jsonb);
+DROP FUNCTION mda.audit_export(integer);
+DROP FUNCTION mda.audit_hash(mda.audit_events);
+DROP FUNCTION mda.audit_row();
+DROP TABLE mda.audit_events;
+DROP FUNCTION mda.audit_chain();

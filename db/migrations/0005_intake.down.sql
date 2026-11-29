@@ -1,0 +1,11 @@
+GRANT INSERT ON mda.storage_objects TO mda_authenticated;
+CREATE POLICY storage_objects_staff_insert ON mda.storage_objects FOR INSERT TO mda_authenticated WITH CHECK (tenant_id = mda.current_tenant_id() AND mda.actor_role(tenant_id) IN ('admin','reviewer'));
+DROP TABLE mda.intake_jobs;
+DROP TABLE mda.uploads;
+DROP FUNCTION mda.claim_intake_job(text, integer);
+DROP FUNCTION mda.intake_queue_health();
+DROP FUNCTION mda.enqueue_upload();
+DROP FUNCTION mda.upload_job_limit();
+DROP FUNCTION mda.upload_transition();
+DROP POLICY users_owner_bootstrap_worker ON mda.users;
+REVOKE USAGE ON SCHEMA mda FROM mda_queue;

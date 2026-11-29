@@ -1,0 +1,13 @@
+DROP TABLE mda.checklist_snapshots;
+DROP TABLE mda.tenant_checklist_policy;
+DROP FUNCTION mda.checklist_policy_guard();
+DROP TABLE mda.client_aliases;
+DROP FUNCTION mda.client_alias_guard();
+DROP TABLE mda.job_manual_items;
+DROP TABLE mda.requirement_decisions;
+DROP TABLE mda.evidence_links;
+DROP FUNCTION mda.evidence_link_guard();
+DROP TABLE mda.job_facts;
+DROP TABLE mda.job_checklists;
+DROP FUNCTION mda.job_checklist_guard();
+DROP TABLE mda.requirement_templates;

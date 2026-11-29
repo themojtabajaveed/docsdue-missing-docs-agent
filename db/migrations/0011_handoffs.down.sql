@@ -1,0 +1,12 @@
+DROP FUNCTION mda.member_name(uuid, uuid);
+DROP FUNCTION mda.member_role(uuid, uuid);
+DROP TABLE mda.staff_send_reports;
+DROP FUNCTION mda.staff_send_report_guard();
+DROP TRIGGER send_intents_1_handoff_exclusion ON mda.send_intents;
+DROP FUNCTION mda.send_intent_handoff_exclusion();
+DROP TABLE mda.draft_handoffs;
+DROP FUNCTION mda.draft_handoff_guard();
+DROP TRIGGER draft_decisions_t_four_eyes ON mda.draft_decisions;
+DROP FUNCTION mda.draft_decision_four_eyes();
+DROP TABLE mda.tenant_approval_policy;
+DROP FUNCTION mda.approval_policy_guard();
