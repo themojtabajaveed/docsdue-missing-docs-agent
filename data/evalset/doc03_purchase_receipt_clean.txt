@@ -1,0 +1,6 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE RECEIPT
+Date: 2026-01-19
+Supplier: Toolstation (SYN)
+Billed to: Evalset Client (SYNTHETIC)
+Total GBP: 1369.14

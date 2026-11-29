@@ -1,0 +1,6 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE INV0ICE
+Date: 2026-01-14
+Supplier: Shell Fuel (SYN)
+Billed to: Evalset Client (SYNTHETIC)
+Tota1 GBP: 833.18

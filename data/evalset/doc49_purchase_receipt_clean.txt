@@ -1,0 +1,6 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE RECEIPT
+Date: 2025-11-14
+Supplier: Screwfix Direct (SYN)
+Billed to: Someone Else Ltd (SYNTHETIC)
+Total GBP: 3133.99

@@ -1,0 +1,6 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE INVOICE
+Date: 2025-09-18
+Supplier: Toolstation (SYN)
+Billed to: Someone Else Ltd (SYNTHETIC)
+Total GBP: 2504.03

@@ -1,0 +1,6 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+SALES INVOICE
+Date: 2023-05-12
+Customer: Northgate Dental (SYN)
+Billed to: Evalset Client (SYNTHETIC)
+Total GBP: 959.67

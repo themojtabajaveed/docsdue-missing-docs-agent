@@ -1,0 +1,6 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+SALES INVOICE
+Date: 26/05/25
+Customer: Foxley Homes (SYN)
+Billed to: Evalset Client (SYNTHETIC)
+Total GBP: 1300.12 GBP

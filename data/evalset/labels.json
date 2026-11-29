@@ -1,0 +1,540 @@
+{
+  "synthetic": true,
+  "client": "Evalset Client (SYNTHETIC)",
+  "period": [
+    "2025-04-06",
+    "2026-04-05"
+  ],
+  "docs": [
+    {
+      "file": "doc01_sales_invoice_clean.txt",
+      "doc_type": "sales_invoice",
+      "date": "2025-06-09",
+      "total": 1049.57,
+      "counterparty": "Meridian Estates (SYN)",
+      "addressed_to": "Evalset Client (SYNTHETIC)",
+      "issue": "none",
+      "category": "clean"
+    },
+    {
+      "file": "doc02_purchase_invoice_clean.txt",
+      "doc_type": "purchase_invoice",
+      "date": "2025-08-02",
+      "total": 2867.59,
+      "counterparty": "Toolstation (SYN)",
+      "addressed_to": "Evalset Client (SYNTHETIC)",
+      "issue": "none",
+      "category": "clean"
+    },
+    {
+      "file": "doc03_purchase_receipt_clean.txt",
+      "doc_type": "purchase_receipt",
+      "date": "2026-01-19",
+      "total": 1369.14,
+      "counterparty": "Toolstation (SYN)",
+      "addressed_to": "Evalset Client (SYNTHETIC)",
+      "issue": "none",
+      "category": "clean"
+    },
+    {
+      "file": "doc04_sales_invoice_clean.txt",
+      "doc_type": "sales_invoice",
+      "date": "2026-01-15",
+      "total": 2701.99,
+      "counterparty": "Foxley Homes (SYN)",
+      "addressed_to": "Evalset Client (SYNTHETIC)",
+      "issue": "none",
+      "category": "clean"
+    },
+    {
+      "file": "doc05_purchase_invoice_clean.txt",
+      "doc_type": "purchase_invoice",
+      "date": "2026-02-04",
+      "total": 1433.86,
+      "counterparty": "Screwfix Direct (SYN)",
+      "addressed_to": "Evalset Client (SYNTHETIC)",
+      "issue": "none",
+      "category": "clean"
+    },
+    {
+      "file": "doc06_purchase_receipt_clean.txt",
+      "doc_type": "purchase_receipt",
+      "date": "2026-02-18",
+      "total": 295.09,
+      "counterparty": "Adobe Subscription (SYN)",
+      "addressed_to": "Evalset Client (SYNTHETIC)",
+      "issue": "none",
+      "category": "clean"
+    },
+    {
+      "file": "doc07_sales_invoice_clean.txt",
+      "doc_type": "sales_invoice",
+      "date": "2025-05-30",
+      "total": 1460.91,
+      "counterparty": "Foxley Homes (SYN)",
+      "addressed_to": "Evalset Client (SYNTHETIC)",
+      "issue": "none",
+      "category": "clean"
+    },
+    {
+      "file": "doc08_purchase_invoice_clean.txt",
+      "doc_type": "purchase_invoice",
+      "date": "2025-09-17",
+      "total": 704.31,
+      "counterparty": "Adobe Subscription (SYN)",
+      "addressed_to": "Evalset Client (SYNTHETIC)",
+      "issue": "none",
+      "category": "clean"
+    },
+    {
+      "file": "doc09_sales_invoice_british_text_date.txt",
+      "doc_type": "sales_invoice",
+      "date": "2025-10-05",
+      "total": 3136.52,
+      "counterparty": "Northgate Dental (SYN)",
+      "addressed_to": "Evalset Client (SYNTHETIC)",
+      "issue": "none",
+      "category": "british_text_date"
+    },
+    {
+      "file": "doc10_purchase_invoice_british_text_date.txt",
+      "doc_type": "purchase_invoice",
+      "date": "2025-10-19",
+      "total": 3198.91,
+      "counterparty": "Toolstation (SYN)",
+      "addressed_to": "Evalset Client (SYNTHETIC)",
+      "issue": "none",
+      "category": "british_text_date"
+    },
+    {
+      "file": "doc11_purchase_receipt_british_text_date.txt",
+      "doc_type": "purchase_receipt",
+      "date": "2026-03-02",
+      "total": 281.17,
+      "counterparty": "Adobe Subscription (SYN)",
+      "addressed_to": "Evalset Client (SYNTHETIC)",
+      "issue": "none",
+      "category": "british_text_date"
+    },
+    {
+      "file": "doc12_sales_invoice_british_text_date.txt",
+      "doc_type": "sales_invoice",
+      "date": "2025-05-25",
+      "total": 1801.54,
+      "counterparty": "Northgate Dental (SYN)",
+      "addressed_to": "Evalset Client (SYNTHETIC)",
+      "issue": "none",
+      "category": "british_text_date"
+    },
+    {
+      "file": "doc13_purchase_invoice_british_text_date.txt",
+      "doc_type": "purchase_invoice",
+      "date": "2025-09-04",
+      "total": 1485.54,
+      "counterparty": "BT Business (SYN)",
+      "addressed_to": "Evalset Client (SYNTHETIC)",
+      "issue": "none",
+      "category": "british_text_date"
+    },
+    {
+      "file": "doc14_purchase_receipt_british_text_date.txt",
+      "doc_type": "purchase_receipt",
+      "date": "2026-01-30",
+      "total": 1016.44,
+      "counterparty": "BT Business (SYN)",
+      "addressed_to": "Evalset Client (SYNTHETIC)",
+      "issue": "none",
+      "category": "british_text_date"
+    },
+    {
+      "file": "doc15_sales_invoice_british_text_date.txt",
+      "doc_type": "sales_invoice",
+      "date": "2025-10-15",
+      "total": 1188.79,
+      "counterparty": "Foxley Homes (SYN)",
+      "addressed_to": "Evalset Client (SYNTHETIC)",
+      "issue": "none",
+      "category": "british_text_date"
+    },
+    {
+      "file": "doc16_sales_invoice_numeric_date.txt",
+      "doc_type": "sales_invoice",
+      "date": "2025-05-26",
+      "total": 1300.12,
+      "counterparty": "Foxley Homes (SYN)",
+      "addressed_to": "Evalset Client (SYNTHETIC)",
+      "issue": "none",
+      "category": "numeric_date"
+    },
+    {
+      "file": "doc17_purchase_invoice_numeric_date.txt",
+      "doc_type": "purchase_invoice",
+      "date": "2025-06-08",
+      "total": 1384.4,
+      "counterparty": "Toolstation (SYN)",
+      "addressed_to": "Evalset Client (SYNTHETIC)",
+      "issue": "none",
+      "category": "numeric_date"
+    },
+    {
+      "file": "doc18_purchase_receipt_numeric_date.txt",
+      "doc_type": "purchase_receipt",
+      "date": "2025-12-17",
+      "total": 1298.15,
+      "counterparty": "Toolstation (SYN)",
+      "addressed_to": "Evalset Client (SYNTHETIC)",
+      "issue": "none",
+      "category": "numeric_date"
+    },
+    {
+      "file": "doc19_sales_invoice_numeric_date.txt",
+      "doc_type": "sales_invoice",
+      "date": "2025-08-20",
+      "total": 2708.55,
+      "counterparty": "Foxley Homes (SYN)",
+      "addressed_to": "Evalset Client (SYNTHETIC)",
+      "issue": "none",
+      "category": "numeric_date"
+    },
+    {
+      "file": "doc20_purchase_invoice_numeric_date.txt",
+      "doc_type": "purchase_invoice",
+      "date": "2025-12-28",
+      "total": 1676.84,
+      "counterparty": "Screwfix Direct (SYN)",
+      "addressed_to": "Evalset Client (SYNTHETIC)",
+      "issue": "none",
+      "category": "numeric_date"
+    },
+    {
+      "file": "doc21_purchase_receipt_numeric_date.txt",
+      "doc_type": "purchase_receipt",
+      "date": "2026-01-29",
+      "total": 749.5,
+      "counterparty": "Staples Office (SYN)",
+      "addressed_to": "Evalset Client (SYNTHETIC)",
+      "issue": "none",
+      "category": "numeric_date"
+    },
+    {
+      "file": "doc22_sales_invoice_numeric_date.txt",
+      "doc_type": "sales_invoice",
+      "date": "2025-05-05",
+      "total": 3082.21,
+      "counterparty": "Meridian Estates (SYN)",
+      "addressed_to": "Evalset Client (SYNTHETIC)",
+      "issue": "none",
+      "category": "numeric_date"
+    },
+    {
+      "file": "doc23_sales_invoice_ocr_noise.txt",
+      "doc_type": "sales_invoice",
+      "date": "2026-02-22",
+      "total": 1396.93,
+      "counterparty": "Calder & Webb (SYN)",
+      "addressed_to": "Evalset Client (SYNTHETIC)",
+      "issue": "none",
+      "category": "ocr_noise"
+    },
+    {
+      "file": "doc24_purchase_invoice_ocr_noise.txt",
+      "doc_type": "purchase_invoice",
+      "date": "2026-01-14",
+      "total": 833.18,
+      "counterparty": "Shell Fuel (SYN)",
+      "addressed_to": "Evalset Client (SYNTHETIC)",
+      "issue": "none",
+      "category": "ocr_noise"
+    },
+    {
+      "file": "doc25_purchase_receipt_ocr_noise.txt",
+      "doc_type": "purchase_receipt",
+      "date": "2025-11-17",
+      "total": 680.0,
+      "counterparty": "Adobe Subscription (SYN)",
+      "addressed_to": "Evalset Client (SYNTHETIC)",
+      "issue": "none",
+      "category": "ocr_noise"
+    },
+    {
+      "file": "doc26_sales_invoice_ocr_noise.txt",
+      "doc_type": "sales_invoice",
+      "date": "2025-10-11",
+      "total": 2951.97,
+      "counterparty": "Northgate Dental (SYN)",
+      "addressed_to": "Evalset Client (SYNTHETIC)",
+      "issue": "none",
+      "category": "ocr_noise"
+    },
+    {
+      "file": "doc27_purchase_invoice_ocr_noise.txt",
+      "doc_type": "purchase_invoice",
+      "date": "2025-04-27",
+      "total": 2667.23,
+      "counterparty": "Adobe Subscription (SYN)",
+      "addressed_to": "Evalset Client (SYNTHETIC)",
+      "issue": "none",
+      "category": "ocr_noise"
+    },
+    {
+      "file": "doc28_purchase_receipt_ocr_noise.txt",
+      "doc_type": "purchase_receipt",
+      "date": "2025-07-12",
+      "total": 3096.57,
+      "counterparty": "BT Business (SYN)",
+      "addressed_to": "Evalset Client (SYNTHETIC)",
+      "issue": "none",
+      "category": "ocr_noise"
+    },
+    {
+      "file": "doc29_sales_invoice_ocr_noise.txt",
+      "doc_type": "sales_invoice",
+      "date": "2025-11-06",
+      "total": 502.49,
+      "counterparty": "Meridian Estates (SYN)",
+      "addressed_to": "Evalset Client (SYNTHETIC)",
+      "issue": "none",
+      "category": "ocr_noise"
+    },
+    {
+      "file": "doc30_sales_invoice_clean_img.png",
+      "doc_type": "sales_invoice",
+      "date": "2026-02-21",
+      "total": 181.12,
+      "counterparty": "Northgate Dental (SYN)",
+      "addressed_to": "Evalset Client (SYNTHETIC)",
+      "issue": "none",
+      "category": "clean_img"
+    },
+    {
+      "file": "doc31_purchase_invoice_clean_img.png",
+      "doc_type": "purchase_invoice",
+      "date": "2026-01-14",
+      "total": 744.45,
+      "counterparty": "Toolstation (SYN)",
+      "addressed_to": "Evalset Client (SYNTHETIC)",
+      "issue": "none",
+      "category": "clean_img"
+    },
+    {
+      "file": "doc32_purchase_receipt_ocr_noise_img.png",
+      "doc_type": "purchase_receipt",
+      "date": "2025-10-26",
+      "total": 2593.26,
+      "counterparty": "Toolstation (SYN)",
+      "addressed_to": "Evalset Client (SYNTHETIC)",
+      "issue": "none",
+      "category": "ocr_noise_img"
+    },
+    {
+      "file": "doc33_sales_invoice_ocr_noise_img.png",
+      "doc_type": "sales_invoice",
+      "date": "2026-01-27",
+      "total": 1994.8,
+      "counterparty": "Calder & Webb (SYN)",
+      "addressed_to": "Evalset Client (SYNTHETIC)",
+      "issue": "none",
+      "category": "ocr_noise_img"
+    },
+    {
+      "file": "doc34_purchase_invoice_ocr_noise_img.png",
+      "doc_type": "purchase_invoice",
+      "date": "2025-04-20",
+      "total": 448.08,
+      "counterparty": "Toolstation (SYN)",
+      "addressed_to": "Evalset Client (SYNTHETIC)",
+      "issue": "none",
+      "category": "ocr_noise_img"
+    },
+    {
+      "file": "doc35_purchase_receipt_ocr_noise_img.png",
+      "doc_type": "purchase_receipt",
+      "date": "2025-09-04",
+      "total": 1517.93,
+      "counterparty": "Adobe Subscription (SYN)",
+      "addressed_to": "Evalset Client (SYNTHETIC)",
+      "issue": "none",
+      "category": "ocr_noise_img"
+    },
+    {
+      "file": "doc36_sales_invoice_clean_img.png",
+      "doc_type": "sales_invoice",
+      "date": "2025-10-07",
+      "total": 1815.93,
+      "counterparty": "Calder & Webb (SYN)",
+      "addressed_to": "Evalset Client (SYNTHETIC)",
+      "issue": "none",
+      "category": "clean_img"
+    },
+    {
+      "file": "doc37_purchase_invoice_clean_img.png",
+      "doc_type": "purchase_invoice",
+      "date": "2025-08-23",
+      "total": 344.72,
+      "counterparty": "Shell Fuel (SYN)",
+      "addressed_to": "Evalset Client (SYNTHETIC)",
+      "issue": "none",
+      "category": "clean_img"
+    },
+    {
+      "file": "doc38_sales_invoice_clean.txt",
+      "doc_type": "sales_invoice",
+      "date": "2023-05-12",
+      "total": 959.67,
+      "counterparty": "Northgate Dental (SYN)",
+      "addressed_to": "Evalset Client (SYNTHETIC)",
+      "issue": "wrong_year",
+      "category": "clean"
+    },
+    {
+      "file": "doc39_purchase_invoice_clean.txt",
+      "doc_type": "purchase_invoice",
+      "date": "2024-07-01",
+      "total": 864.31,
+      "counterparty": "Screwfix Direct (SYN)",
+      "addressed_to": "Evalset Client (SYNTHETIC)",
+      "issue": "wrong_year",
+      "category": "clean"
+    },
+    {
+      "file": "doc40_purchase_receipt_clean.txt",
+      "doc_type": "purchase_receipt",
+      "date": "2023-04-17",
+      "total": 1340.79,
+      "counterparty": "Adobe Subscription (SYN)",
+      "addressed_to": "Evalset Client (SYNTHETIC)",
+      "issue": "wrong_year",
+      "category": "clean"
+    },
+    {
+      "file": "doc41_sales_invoice_clean.txt",
+      "doc_type": "sales_invoice",
+      "date": "2024-11-08",
+      "total": 3090.77,
+      "counterparty": "Meridian Estates (SYN)",
+      "addressed_to": "Evalset Client (SYNTHETIC)",
+      "issue": "wrong_year",
+      "category": "clean"
+    },
+    {
+      "file": "doc42_purchase_invoice_clean.txt",
+      "doc_type": "purchase_invoice",
+      "date": "2023-05-29",
+      "total": 783.31,
+      "counterparty": "Adobe Subscription (SYN)",
+      "addressed_to": "Evalset Client (SYNTHETIC)",
+      "issue": "wrong_year",
+      "category": "clean"
+    },
+    {
+      "file": "doc43_purchase_receipt_clean.txt",
+      "doc_type": "purchase_receipt",
+      "date": "2024-06-11",
+      "total": 336.63,
+      "counterparty": "Toolstation (SYN)",
+      "addressed_to": "Evalset Client (SYNTHETIC)",
+      "issue": "wrong_year",
+      "category": "clean"
+    },
+    {
+      "file": "doc44_sales_invoice_clean.txt",
+      "doc_type": "sales_invoice",
+      "date": "2026-01-30",
+      "total": 3162.33,
+      "counterparty": "Northgate Dental (SYN)",
+      "addressed_to": "Someone Else Ltd (SYNTHETIC)",
+      "issue": "wrong_client",
+      "category": "clean"
+    },
+    {
+      "file": "doc45_purchase_invoice_clean.txt",
+      "doc_type": "purchase_invoice",
+      "date": "2025-09-18",
+      "total": 2504.03,
+      "counterparty": "Toolstation (SYN)",
+      "addressed_to": "Someone Else Ltd (SYNTHETIC)",
+      "issue": "wrong_client",
+      "category": "clean"
+    },
+    {
+      "file": "doc46_purchase_receipt_clean.txt",
+      "doc_type": "purchase_receipt",
+      "date": "2026-02-24",
+      "total": 2108.91,
+      "counterparty": "Toolstation (SYN)",
+      "addressed_to": "Someone Else Ltd (SYNTHETIC)",
+      "issue": "wrong_client",
+      "category": "clean"
+    },
+    {
+      "file": "doc47_sales_invoice_clean.txt",
+      "doc_type": "sales_invoice",
+      "date": "2025-04-29",
+      "total": 2962.19,
+      "counterparty": "Northgate Dental (SYN)",
+      "addressed_to": "Someone Else Ltd (SYNTHETIC)",
+      "issue": "wrong_client",
+      "category": "clean"
+    },
+    {
+      "file": "doc48_purchase_invoice_clean.txt",
+      "doc_type": "purchase_invoice",
+      "date": "2026-02-15",
+      "total": 721.41,
+      "counterparty": "Shell Fuel (SYN)",
+      "addressed_to": "Someone Else Ltd (SYNTHETIC)",
+      "issue": "wrong_client",
+      "category": "clean"
+    },
+    {
+      "file": "doc49_purchase_receipt_clean.txt",
+      "doc_type": "purchase_receipt",
+      "date": "2025-11-14",
+      "total": 3133.99,
+      "counterparty": "Screwfix Direct (SYN)",
+      "addressed_to": "Someone Else Ltd (SYNTHETIC)",
+      "issue": "wrong_client",
+      "category": "clean"
+    },
+    {
+      "file": "doc50_other_junk.txt",
+      "doc_type": "other",
+      "date": null,
+      "total": null,
+      "counterparty": null,
+      "addressed_to": null,
+      "issue": "not_a_business_doc",
+      "category": "junk"
+    },
+    {
+      "file": "doc51_other_junk.txt",
+      "doc_type": "other",
+      "date": null,
+      "total": null,
+      "counterparty": null,
+      "addressed_to": null,
+      "issue": "not_a_business_doc",
+      "category": "junk"
+    },
+    {
+      "file": "doc52_other_junk.txt",
+      "doc_type": "other",
+      "date": null,
+      "total": null,
+      "counterparty": null,
+      "addressed_to": null,
+      "issue": "not_a_business_doc",
+      "category": "junk"
+    },
+    {
+      "file": "doc53_other_junk.txt",
+      "doc_type": "other",
+      "date": null,
+      "total": null,
+      "counterparty": null,
+      "addressed_to": null,
+      "issue": "not_a_business_doc",
+      "category": "junk"
+    }
+  ]
+}
