@@ -1,0 +1,73 @@
+{
+  "synthetic": true,
+  "note": "No purchase invoices; flat-rate turnover record missing; one duplicated sales invoice",
+  "present": [
+    {
+      "file": "bank_2026-01.csv",
+      "doc_type": "bank_statement",
+      "period": "2026-01"
+    },
+    {
+      "file": "bank_2026-02.csv",
+      "doc_type": "bank_statement",
+      "period": "2026-02"
+    },
+    {
+      "file": "bank_2026-03.csv",
+      "doc_type": "bank_statement",
+      "period": "2026-03"
+    },
+    {
+      "file": "sales_invoice_01.txt",
+      "doc_type": "sales_invoice",
+      "date": "2026-02-12",
+      "total": 301.71,
+      "supplier_or_customer": "Meridian Estates (SYN)",
+      "flags": []
+    },
+    {
+      "file": "sales_invoice_01_copy.txt",
+      "doc_type": "sales_invoice",
+      "flags": [
+        "duplicate_of:sales_invoice_01.txt"
+      ]
+    },
+    {
+      "file": "sales_invoice_02.txt",
+      "doc_type": "sales_invoice",
+      "date": "2026-03-26",
+      "total": 277.77,
+      "supplier_or_customer": "Penrose Cafe (SYN)",
+      "flags": []
+    },
+    {
+      "file": "sales_invoice_03.txt",
+      "doc_type": "sales_invoice",
+      "date": "2026-02-10",
+      "total": 2081.1,
+      "supplier_or_customer": "Meridian Estates (SYN)",
+      "flags": []
+    },
+    {
+      "file": "sales_invoice_04.txt",
+      "doc_type": "sales_invoice",
+      "date": "2026-02-24",
+      "total": 967.45,
+      "supplier_or_customer": "Meridian Estates (SYN)",
+      "flags": []
+    },
+    {
+      "file": "sales_invoice_05.txt",
+      "doc_type": "sales_invoice",
+      "date": "2026-03-19",
+      "total": 2178.19,
+      "supplier_or_customer": "Calder & Webb (SYN)",
+      "flags": []
+    }
+  ],
+  "expected_missing": [
+    "purchase_invoice",
+    "income_summary"
+  ],
+  "status": "incomplete"
+}
