@@ -113,7 +113,7 @@ verify-m2: migrate-test test-isolation test-api-persistence evidence-m2 negative
 M3A_EVIDENCE := artifacts/milestones/M3a
 
 setup-clamav:
-	MDA_CA_BUNDLE=$${MDA_CA_BUNDLE:-$$( [ -r /root/.ccr/ca-bundle.crt ] && echo /root/.ccr/ca-bundle.crt )} sh scripts/setup_clamav.sh
+	sh scripts/setup_clamav.sh
 
 # Format validation (every fixture), parser sandbox, scanner client (fail closed), the database state machine and queue, and the API flow end to end.
 test-intake:
