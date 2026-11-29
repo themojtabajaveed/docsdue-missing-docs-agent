@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE INVOICE
+Invoice date: 2024-10-29
+Supplier: Marlow Printers (SYN)
+Billed to: Harlow Heldout Services (SYNTHETIC)
+Line 1 ........ 53.21
+Line 2 ........ 2817.25
+Total GBP: 2870.46

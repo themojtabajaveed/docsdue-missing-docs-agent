@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+SALES INVOICE
+Date: 2025-09-07
+Customer: Sandown Care (SYN)
+Billed to: Ashdown Tutors Ltd (SYNTHETIC)
+Line 1 ........ 54.11
+Line 2 ........ 21.55
+Grand total: 75.66

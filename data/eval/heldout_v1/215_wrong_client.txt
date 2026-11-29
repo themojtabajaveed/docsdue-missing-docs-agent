@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE RECEIPT
+Date: 2026-02-22
+Supplier: Jessop Packaging (SYN)
+Billed to: Ashdown Tutors Ltd (SYNTHETIC)
+Line 1 ........ 428.07
+Line 2 ........ 170.59
+Grand total: 598.66

@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+SALES INVOICE
+Invoice date: 2025-09-30
+Customer: Pemberton & Rye (SYN)
+Billed to: Bramwell Print Ltd (SYNTHETIC)
+Line 1 ........ 246.54
+Line 2 ........ 1342.12
+Amount due: 1588.66

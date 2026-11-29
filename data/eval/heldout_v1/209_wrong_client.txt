@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE RECEIPT
+Date: 2026-01-11
+Supplier: Garrow Office Supply (SYN)
+Billed to: Bramwell Print Ltd (SYNTHETIC)
+Line 1 ........ 134.11
+Line 2 ........ 406.32
+Grand total: 540.43

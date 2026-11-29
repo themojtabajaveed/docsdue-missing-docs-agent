@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE INVOICE
+Issued: 2026-02-18
+Supplier: Fenwick Hardware (SYN)
+Billed to: Bramwell Print Ltd (SYNTHETIC)
+Line 1 ........ 54.41
+Line 2 ........ 2316.38
+Amount due: 2370.79
