@@ -1,0 +1,16 @@
+{
+  "purpose": "First live dev-set run, approved by the founder on 2026-10-12. SYNTHETIC data only. Dev set only; the held-out set is never used here.",
+  "status": "prepared_not_run",
+  "provider": "gemini",
+  "pinned_model_id": "gemini-3.5-flash-lite",
+  "pin_basis": [
+    "Listed as Stable on https://ai.google.dev/gemini-api/docs/models (read 2026-10-12).",
+    "The same ID produced the committed free-tier run evals/report_evalset_text_gemini_v2.json (53 attempted, 0 exceptions).",
+    "NOT verified from this workspace: free-tier quota for this ID today, and PDF/image handling. The Gemini API is unreachable from the build workspace and no key is set here, so the first call is the check; a quota or model-not-found error stops the run and is logged, it does not fall back to another model."
+  ],
+  "dataset": "data/eval/manifests/dev_v1.json",
+  "credential_env_var": "GEMINI_API_KEY",
+  "command": "make eval-live PROVIDER=gemini:gemini-3.5-flash-lite DATASET=data/eval/manifests/dev_v1.json CONFIRM_SYNTHETIC=1",
+  "cost": "not computed",
+  "run_log": "The run writes the exact model IDs seen on the wire into evals/m1/runs/dev_v1__gemini-3.5-flash-lite/ (model_ids field) and the ledger; compare against pinned_model_id after the run."
+}

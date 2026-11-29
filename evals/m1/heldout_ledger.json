@@ -1,0 +1,36 @@
+{
+ "entries": [
+  {
+   "content_sha256": "1f9bc4406d6788e53e3a603efe3d7d448fee858c1fa4f96236146c3aedfe28d1",
+   "created_utc": "2026-10-12T18:32:01+00:00",
+   "headline": {
+    "all_fields_end_to_end": 0.0482,
+    "coverage": 0.4518,
+    "samples": 248
+   },
+   "kind": "offline_baseline_not_ai",
+   "model_ids": null,
+   "prompt_sha256": "9dbd44ffa056d09378ef7172694e7009638dc1a4f5a046db527ddba1ba861e99",
+   "provider_spec": "regex_baseline",
+   "repeat_of": [],
+   "repeat_reason": null,
+   "run_id": "heldout_v1__regex_baseline"
+  },
+  {
+   "content_sha256": "1f9bc4406d6788e53e3a603efe3d7d448fee858c1fa4f96236146c3aedfe28d1",
+   "created_utc": "2026-10-12T18:32:02+00:00",
+   "headline": {
+    "all_fields_end_to_end": 1.0,
+    "coverage": 1.0,
+    "samples": 248
+   },
+   "kind": "harness_selftest_oracle",
+   "model_ids": "oracle-v1",
+   "prompt_sha256": "9dbd44ffa056d09378ef7172694e7009638dc1a4f5a046db527ddba1ba861e99",
+   "provider_spec": "oracle",
+   "repeat_of": [],
+   "repeat_reason": null,
+   "run_id": "heldout_v1__oracle"
+  }
+ ]
+}

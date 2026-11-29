@@ -1,0 +1,6 @@
+{
+  "status": "unset",
+  "auto_accept_min_confidence": 0.6,
+  "chosen_on": null,
+  "note": "Provisional default, NOT tuned. A threshold may be set only from development-set (dev_v1) results: change status to 'set_on_dev', chosen_on to 'dev_v1', and cite the dev run id in the commit. Held-out runs read this file and cannot override it."
+}

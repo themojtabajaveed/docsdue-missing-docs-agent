@@ -1,0 +1,6 @@
+{
+  "approved_for_synthetic_eval": [
+    "gemini"
+  ],
+  "note": "Providers the founder has allowed for SYNTHETIC evaluation only (free-tier Gemini). Adding a name here is a founder decision; no real client document may go through any provider on this list. gemini_backup (a second Google account used as extra free quota) was removed by founder decision on 12 Oct 2026, consistent with M4 decision 1."
+}
