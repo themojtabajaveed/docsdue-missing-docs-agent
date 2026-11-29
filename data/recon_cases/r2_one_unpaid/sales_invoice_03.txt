@@ -1,0 +1,5 @@
+*** SYNTHETIC ***
+SALES INVOICE
+Date: 2026-01-16
+Customer: Meridian Estates (SYN)
+Total GBP: 540.3

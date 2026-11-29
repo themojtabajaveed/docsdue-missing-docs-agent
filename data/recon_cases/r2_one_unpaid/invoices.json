@@ -1,0 +1,44 @@
+[
+  {
+    "file": "sales_invoice_01.txt",
+    "doc_type": "sales_invoice",
+    "date": "2026-02-11",
+    "total": 1868.18,
+    "counterparty": "Foxley Homes (SYN)"
+  },
+  {
+    "file": "purchase_invoice_02.txt",
+    "doc_type": "purchase_invoice",
+    "date": "2026-01-05",
+    "total": 2092.72,
+    "counterparty": "Screwfix Direct (SYN)"
+  },
+  {
+    "file": "sales_invoice_03.txt",
+    "doc_type": "sales_invoice",
+    "date": "2026-01-16",
+    "total": 540.3,
+    "counterparty": "Meridian Estates (SYN)"
+  },
+  {
+    "file": "purchase_invoice_04.txt",
+    "doc_type": "purchase_invoice",
+    "date": "2026-01-21",
+    "total": 1963.02,
+    "counterparty": "Screwfix Direct (SYN)"
+  },
+  {
+    "file": "sales_invoice_05.txt",
+    "doc_type": "sales_invoice",
+    "date": "2026-02-03",
+    "total": 2118.67,
+    "counterparty": "Foxley Homes (SYN)"
+  },
+  {
+    "file": "purchase_invoice_06.txt",
+    "doc_type": "purchase_invoice",
+    "date": "2026-02-12",
+    "total": 1289.45,
+    "counterparty": "Adobe Subscription (SYN)"
+  }
+]
