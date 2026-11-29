@@ -1,0 +1,37 @@
+[
+  {
+    "file": "sales_invoice_01.txt",
+    "doc_type": "sales_invoice",
+    "date": "2026-01-27",
+    "total": 1664.62,
+    "counterparty": "Calder & Webb (SYN)"
+  },
+  {
+    "file": "purchase_invoice_02.txt",
+    "doc_type": "purchase_invoice",
+    "date": "2026-01-21",
+    "total": 1792.9,
+    "counterparty": "Screwfix Direct (SYN)"
+  },
+  {
+    "file": "sales_invoice_03.txt",
+    "doc_type": "sales_invoice",
+    "date": "2026-01-05",
+    "total": 779.48,
+    "counterparty": "Foxley Homes (SYN)"
+  },
+  {
+    "file": "purchase_invoice_04.txt",
+    "doc_type": "purchase_invoice",
+    "date": "2026-02-24",
+    "total": 1048.97,
+    "counterparty": "Screwfix Direct (SYN)"
+  },
+  {
+    "file": "sales_invoice_05.txt",
+    "doc_type": "sales_invoice",
+    "date": "2026-01-02",
+    "total": 241.72,
+    "counterparty": "Calder & Webb (SYN)"
+  }
+]

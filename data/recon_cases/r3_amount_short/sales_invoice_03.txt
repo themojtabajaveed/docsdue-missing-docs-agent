@@ -1,0 +1,5 @@
+*** SYNTHETIC ***
+SALES INVOICE
+Date: 2026-01-05
+Customer: Foxley Homes (SYN)
+Total GBP: 779.48

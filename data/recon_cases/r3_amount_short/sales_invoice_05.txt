@@ -1,0 +1,5 @@
+*** SYNTHETIC ***
+SALES INVOICE
+Date: 2026-01-02
+Customer: Calder & Webb (SYN)
+Total GBP: 241.72
