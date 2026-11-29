@@ -1,0 +1,104 @@
+{
+  "synthetic": true,
+  "note": "Has part-time job: P60 missing; no expense receipts; interest certificate missing",
+  "present": [
+    {
+      "file": "bank_2025-04.csv",
+      "doc_type": "bank_statement",
+      "period": "2025-04"
+    },
+    {
+      "file": "bank_2025-05.csv",
+      "doc_type": "bank_statement",
+      "period": "2025-05"
+    },
+    {
+      "file": "bank_2025-06.csv",
+      "doc_type": "bank_statement",
+      "period": "2025-06"
+    },
+    {
+      "file": "bank_2025-07.csv",
+      "doc_type": "bank_statement",
+      "period": "2025-07"
+    },
+    {
+      "file": "bank_2025-08.csv",
+      "doc_type": "bank_statement",
+      "period": "2025-08"
+    },
+    {
+      "file": "bank_2025-09.csv",
+      "doc_type": "bank_statement",
+      "period": "2025-09"
+    },
+    {
+      "file": "bank_2025-10.csv",
+      "doc_type": "bank_statement",
+      "period": "2025-10"
+    },
+    {
+      "file": "bank_2025-11.csv",
+      "doc_type": "bank_statement",
+      "period": "2025-11"
+    },
+    {
+      "file": "bank_2025-12.csv",
+      "doc_type": "bank_statement",
+      "period": "2025-12"
+    },
+    {
+      "file": "bank_2026-01.csv",
+      "doc_type": "bank_statement",
+      "period": "2026-01"
+    },
+    {
+      "file": "bank_2026-02.csv",
+      "doc_type": "bank_statement",
+      "period": "2026-02"
+    },
+    {
+      "file": "bank_2026-03.csv",
+      "doc_type": "bank_statement",
+      "period": "2026-03"
+    },
+    {
+      "file": "sales_invoice_01.txt",
+      "doc_type": "sales_invoice",
+      "date": "2025-08-26",
+      "total": 1806.95,
+      "supplier_or_customer": "Northgate Dental (SYN)",
+      "flags": []
+    },
+    {
+      "file": "sales_invoice_02.txt",
+      "doc_type": "sales_invoice",
+      "date": "2025-05-05",
+      "total": 1155.9,
+      "supplier_or_customer": "Meridian Estates (SYN)",
+      "flags": []
+    },
+    {
+      "file": "sales_invoice_03.txt",
+      "doc_type": "sales_invoice",
+      "date": "2025-07-28",
+      "total": 2072.73,
+      "supplier_or_customer": "Foxley Homes (SYN)",
+      "flags": []
+    },
+    {
+      "file": "sales_invoice_04.txt",
+      "doc_type": "sales_invoice",
+      "date": "2025-12-01",
+      "total": 915.91,
+      "supplier_or_customer": "Foxley Homes (SYN)",
+      "flags": []
+    }
+  ],
+  "expected_missing": [
+    "p60",
+    "purchase_receipt",
+    "interest_certificate"
+  ],
+  "status": "incomplete"
+}

@@ -1,0 +1,13 @@
+{
+  "synthetic": true,
+  "id": "st03",
+  "name": "Aisha Rahman (SYNTHETIC) t/a Rahman Tutoring",
+  "client_type": "sole_trader_sa",
+  "flags": {
+    "accounting_method": "cash",
+    "has_employment_income": true,
+    "has_investment_income": true
+  },
+  "first_period": "2025-04",
+  "months": 12
+}
