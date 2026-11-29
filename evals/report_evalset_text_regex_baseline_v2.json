@@ -1,0 +1,96 @@
+{
+  "set": "evalset",
+  "inputs": "text",
+  "provider": "regex_baseline",
+  "model": null,
+  "prompt_version": "v2",
+  "docs": 53,
+  "is_ai": false,
+  "field_accuracy": {
+    "doc_type": 0.66,
+    "date": 0.551,
+    "total": 0.551,
+    "counterparty": 0.735
+  },
+  "by_category": {
+    "british_text_date": {
+      "correct": 0,
+      "total": 7,
+      "accuracy": 0.0
+    },
+    "clean": {
+      "correct": 20,
+      "total": 20,
+      "accuracy": 1.0
+    },
+    "clean_img": {
+      "correct": 0,
+      "total": 4,
+      "accuracy": 0.0
+    },
+    "junk": {
+      "correct": 0,
+      "total": 4,
+      "accuracy": 0.0
+    },
+    "numeric_date": {
+      "correct": 0,
+      "total": 7,
+      "accuracy": 0.0
+    },
+    "ocr_noise": {
+      "correct": 0,
+      "total": 7,
+      "accuracy": 0.0
+    },
+    "ocr_noise_img": {
+      "correct": 0,
+      "total": 4,
+      "accuracy": 0.0
+    }
+  },
+  "issue_confusion": {
+    "none->none": 29,
+    "none->not_a_business_doc": 8,
+    "not_a_business_doc->none": 4,
+    "wrong_client->wrong_client": 6,
+    "wrong_year->wrong_year": 6
+  },
+  "issue_detection_accuracy": 0.774,
+  "failovers": [],
+  "errors": [
+    "doc09_sales_invoice_british_text_date.txt: wrong ['date', 'total']",
+    "doc10_purchase_invoice_british_text_date.txt: wrong ['date', 'total']",
+    "doc11_purchase_receipt_british_text_date.txt: wrong ['date', 'total']",
+    "doc12_sales_invoice_british_text_date.txt: wrong ['date', 'total']",
+    "doc13_purchase_invoice_british_text_date.txt: wrong ['date', 'total']",
+    "doc14_purchase_receipt_british_text_date.txt: wrong ['date', 'total']",
+    "doc15_sales_invoice_british_text_date.txt: wrong ['date', 'total']",
+    "doc16_sales_invoice_numeric_date.txt: wrong ['date']",
+    "doc17_purchase_invoice_numeric_date.txt: wrong ['date']",
+    "doc18_purchase_receipt_numeric_date.txt: wrong ['date']",
+    "doc19_sales_invoice_numeric_date.txt: wrong ['date']",
+    "doc20_purchase_invoice_numeric_date.txt: wrong ['date']",
+    "doc21_purchase_receipt_numeric_date.txt: wrong ['date']",
+    "doc22_sales_invoice_numeric_date.txt: wrong ['date']",
+    "doc23_sales_invoice_ocr_noise.txt: wrong ['doc_type', 'total', 'counterparty']",
+    "doc24_purchase_invoice_ocr_noise.txt: wrong ['doc_type', 'total']",
+    "doc25_purchase_receipt_ocr_noise.txt: wrong ['total']",
+    "doc26_sales_invoice_ocr_noise.txt: wrong ['doc_type', 'total', 'counterparty']",
+    "doc27_purchase_invoice_ocr_noise.txt: wrong ['doc_type', 'total', 'counterparty']",
+    "doc28_purchase_receipt_ocr_noise.txt: wrong ['doc_type', 'total', 'counterparty']",
+    "doc29_sales_invoice_ocr_noise.txt: wrong ['doc_type', 'total', 'counterparty']",
+    "doc30_sales_invoice_clean_img.png: wrong ['doc_type', 'date', 'total', 'counterparty']",
+    "doc31_purchase_invoice_clean_img.png: wrong ['doc_type', 'date', 'total', 'counterparty']",
+    "doc32_purchase_receipt_ocr_noise_img.png: wrong ['doc_type', 'date', 'total', 'counterparty']",
+    "doc33_sales_invoice_ocr_noise_img.png: wrong ['doc_type', 'date', 'total', 'counterparty']",
+    "doc34_purchase_invoice_ocr_noise_img.png: wrong ['doc_type', 'date', 'total', 'counterparty']",
+    "doc35_purchase_receipt_ocr_noise_img.png: wrong ['doc_type', 'date', 'total', 'counterparty']",
+    "doc36_sales_invoice_clean_img.png: wrong ['doc_type', 'date', 'total', 'counterparty']",
+    "doc37_purchase_invoice_clean_img.png: wrong ['doc_type', 'date', 'total', 'counterparty']",
+    "doc50_other_junk.txt: wrong ['doc_type']",
+    "doc51_other_junk.txt: wrong ['doc_type']",
+    "doc52_other_junk.txt: wrong ['doc_type']",
+    "doc53_other_junk.txt: wrong ['doc_type']"
+  ]
+}

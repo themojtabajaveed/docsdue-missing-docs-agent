@@ -1,0 +1,75 @@
+{
+  "set": "evalset",
+  "inputs": "text",
+  "provider": "groq",
+  "model": "openai/gpt-oss-120b",
+  "prompt_version": "v2",
+  "docs": 53,
+  "is_ai": true,
+  "field_accuracy": {
+    "doc_type": 0.849,
+    "date": 0.837,
+    "total": 0.837,
+    "counterparty": 0.816
+  },
+  "by_category": {
+    "british_text_date": {
+      "correct": 7,
+      "total": 7,
+      "accuracy": 1.0
+    },
+    "clean": {
+      "correct": 20,
+      "total": 20,
+      "accuracy": 1.0
+    },
+    "clean_img": {
+      "correct": 0,
+      "total": 4,
+      "accuracy": 0.0
+    },
+    "junk": {
+      "correct": 4,
+      "total": 4,
+      "accuracy": 1.0
+    },
+    "numeric_date": {
+      "correct": 7,
+      "total": 7,
+      "accuracy": 1.0
+    },
+    "ocr_noise": {
+      "correct": 6,
+      "total": 7,
+      "accuracy": 0.857
+    },
+    "ocr_noise_img": {
+      "correct": 0,
+      "total": 4,
+      "accuracy": 0.0
+    }
+  },
+  "issue_confusion": {
+    "none->none": 29,
+    "none->not_a_business_doc": 8,
+    "not_a_business_doc->not_a_business_doc": 4,
+    "wrong_client->wrong_client": 6,
+    "wrong_year->wrong_year": 6
+  },
+  "issue_detection_accuracy": 0.849,
+  "failovers": [],
+  "answered_by": {
+    "groq": 53
+  },
+  "errors": [
+    "doc26_sales_invoice_ocr_noise.txt: wrong counterparty got='Northgate Denta1 (SYN)' want='Northgate Dental (SYN)'",
+    "doc30_sales_invoice_clean_img.png: wrong doc_type got='other' want='sales_invoice'; date got=None want='2026-02-21'; total got=None want=181.12; counterparty got=None want='Northgate Dental (SYN)'",
+    "doc31_purchase_invoice_clean_img.png: wrong doc_type got='other' want='purchase_invoice'; date got=None want='2026-01-14'; total got=None want=744.45; counterparty got=None want='Toolstation (SYN)'",
+    "doc32_purchase_receipt_ocr_noise_img.png: wrong doc_type got='other' want='purchase_receipt'; date got=None want='2025-10-26'; total got=None want=2593.26; counterparty got=None want='Toolstation (SYN)'",
+    "doc33_sales_invoice_ocr_noise_img.png: wrong doc_type got='other' want='sales_invoice'; date got=None want='2026-01-27'; total got=None want=1994.8; counterparty got=None want='Calder & Webb (SYN)'",
+    "doc34_purchase_invoice_ocr_noise_img.png: wrong doc_type got='other' want='purchase_invoice'; date got=None want='2025-04-20'; total got=None want=448.08; counterparty got=None want='Toolstation (SYN)'",
+    "doc35_purchase_receipt_ocr_noise_img.png: wrong doc_type got='other' want='purchase_receipt'; date got=None want='2025-09-04'; total got=None want=1517.93; counterparty got=None want='Adobe Subscription (SYN)'",
+    "doc36_sales_invoice_clean_img.png: wrong doc_type got='other' want='sales_invoice'; date got=None want='2025-10-07'; total got=None want=1815.93; counterparty got=None want='Calder & Webb (SYN)'",
+    "doc37_purchase_invoice_clean_img.png: wrong doc_type got='other' want='purchase_invoice'; date got=None want='2025-08-23'; total got=None want=344.72; counterparty got=None want='Shell Fuel (SYN)'"
+  ]
+}

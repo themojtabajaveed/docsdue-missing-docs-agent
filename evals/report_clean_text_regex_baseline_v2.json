@@ -1,0 +1,26 @@
+{
+  "set": "clean",
+  "inputs": "text",
+  "provider": "regex_baseline",
+  "model": null,
+  "prompt_version": "v2",
+  "docs": 69,
+  "is_ai": false,
+  "field_accuracy": {
+    "doc_type": 1.0,
+    "date": 1.0,
+    "total": 1.0,
+    "counterparty": 1.0
+  },
+  "by_category": {
+    "clean": {
+      "correct": 69,
+      "total": 69,
+      "accuracy": 1.0
+    }
+  },
+  "issue_confusion": {},
+  "issue_detection_accuracy": null,
+  "failovers": [],
+  "errors": []
+}

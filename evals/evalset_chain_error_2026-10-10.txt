@@ -1,0 +1,20 @@
+Command:
+zsh -lic '.venv/bin/python src/extract/run_eval.py --set evalset --provider gemini,gemini_backup,groq --sleep 7'
+
+Result: failed before processing any document.
+
+Traceback (most recent call last):
+  File "src/extract/run_eval.py", line 62, in <module>
+    main()
+  File "src/extract/run_eval.py", line 30, in main
+    prov = get_chain(a.provider); F = ("doc_type", "date", "total", "counterparty")
+  File "src/extract/providers.py", line 192, in get_chain
+    n, _, m = item.strip().partition(":"); ps.append(get_provider(n, m or None))
+  File "src/extract/providers.py", line 147, in get_provider
+    if name == "gemini": return Gemini(model)
+  File "src/extract/providers.py", line 26, in __init__
+    self.model, self.name, self.key = model, name, os.environ[key_env]
+  File "<frozen os>", line 679, in __getitem__
+KeyError: 'GEMINI_API_KEY'
+
+The primary Gemini key was not present in the task environment. No document was evaluated and no new evaluation JSON report was written.
