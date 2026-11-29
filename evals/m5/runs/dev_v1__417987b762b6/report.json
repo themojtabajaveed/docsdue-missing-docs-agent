@@ -1,0 +1,1576 @@
+{
+ "gate": {
+  "checks": [
+   {
+    "check": "reviewed_labelled: missing precision >= 0.95",
+    "ok": true
+   },
+   {
+    "check": "reviewed_labelled: missing recall >= 0.95",
+    "ok": true
+   },
+   {
+    "check": "reviewed_labelled: zero false completes",
+    "ok": true
+   },
+   {
+    "check": "reviewed_labelled: every unanswered question stays unclear",
+    "ok": true
+   },
+   {
+    "check": "reviewed_noisy: missing precision >= 0.95",
+    "ok": true
+   },
+   {
+    "check": "reviewed_noisy: missing recall >= 0.95",
+    "ok": true
+   },
+   {
+    "check": "reviewed_noisy: zero false completes",
+    "ok": true
+   },
+   {
+    "check": "reviewed_noisy: every unanswered question stays unclear",
+    "ok": true
+   }
+  ],
+  "gated_configs": [
+   "reviewed_labelled",
+   "reviewed_noisy"
+  ],
+  "passed": true,
+  "rule": {
+   "false_complete_max": 0,
+   "missing_precision_min": 0.95,
+   "missing_recall_min": 0.95
+  }
+ },
+ "meta": {
+  "created_utc": "2026-10-12T19:08:08+00:00",
+  "dataset": "dev_v1",
+  "dataset_sha256": "f496a2f8085aa308dc7e4de0f6ad38c70eb5df731c33d746b36b50cac0bbf0bf",
+  "engine_sha256": "417987b762b6240d1a4d2179baba1687ab71ffcf73ac6ef00ebe1998243a5189",
+  "engine_version": "m5.1",
+  "final": false,
+  "jobs": 40,
+  "label_provenance": "generator_by_construction: which documents are valid evidence for which item is known because the generator made them. Not reviewed by a person (R23).",
+  "noise_injected": {
+   "checked_but_wrong": 26,
+   "date_ambiguous": 9,
+   "date_unchecked": 33,
+   "failed_read": 6,
+   "name_damaged": 17,
+   "name_unchecked": 15,
+   "type_other": 7,
+   "type_swap_same_item": 8
+  },
+  "repeat_reason": null,
+  "run_id": "dev_v1__417987b762b6",
+  "template": "vat_quarterly",
+  "template_sha256": "3a45c22bf430a50944e913cb908741547b029a8d41775995a16ac58285371542"
+ },
+ "results": {
+  "auto_labelled": {
+   "complete_rate_of_present": 0.2817,
+   "config": "auto_labelled",
+   "confusion": {
+    "missing": {
+     "complete": 0,
+     "missing": 54,
+     "not_applicable": 0,
+     "unclear": 18,
+     "waived": 0
+    },
+    "not_applicable": {
+     "complete": 0,
+     "missing": 0,
+     "not_applicable": 78,
+     "unclear": 0,
+     "waived": 0
+    },
+    "present": {
+     "complete": 20,
+     "missing": 0,
+     "not_applicable": 0,
+     "unclear": 51,
+     "waived": 0
+    },
+    "unknown": {
+     "complete": 0,
+     "missing": 0,
+     "not_applicable": 0,
+     "unclear": 28,
+     "waived": 0
+    }
+   },
+   "false_complete": 0,
+   "false_complete_cases": [],
+   "items": 249,
+   "missing": {
+    "expected": 72,
+    "precision": 1.0,
+    "predicted": 54,
+    "recall": 0.75,
+    "true_positive": 54
+   },
+   "missing_decision_errors": [
+    {
+     "candidates": [
+      [
+       "possible_wrong_client"
+      ],
+      [
+       "possible_wrong_client"
+      ]
+     ],
+     "item": "purchase_invoices",
+     "job": "job004",
+     "predicted": "unclear",
+     "reasons": [
+      "documents_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "statement_needs_account"
+      ],
+      [
+       "statement_needs_account"
+      ],
+      [
+       "statement_needs_account"
+      ]
+     ],
+     "item": "bank_statements@savings_account",
+     "job": "job007",
+     "predicted": "unclear",
+     "reasons": [
+      "statements_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "outside_period",
+       "statement_needs_account"
+      ],
+      [
+       "possible_wrong_client",
+       "statement_needs_account"
+      ]
+     ],
+     "item": "bank_statements@main_current_account",
+     "job": "job008",
+     "predicted": "unclear",
+     "reasons": [
+      "statements_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "outside_period",
+       "statement_needs_account"
+      ],
+      [
+       "possible_wrong_client",
+       "statement_needs_account"
+      ]
+     ],
+     "item": "bank_statements@savings_account",
+     "job": "job008",
+     "predicted": "unclear",
+     "reasons": [
+      "statements_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "outside_period",
+       "statement_needs_account"
+      ],
+      [
+       "statement_needs_account"
+      ],
+      [
+       "statement_needs_account"
+      ],
+      [
+       "statement_needs_account"
+      ]
+     ],
+     "item": "bank_statements@main_current_account",
+     "job": "job015",
+     "predicted": "unclear",
+     "reasons": [
+      "statements_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "possible_wrong_client"
+      ],
+      [
+       "possible_wrong_client"
+      ]
+     ],
+     "item": "purchase_invoices",
+     "job": "job015",
+     "predicted": "unclear",
+     "reasons": [
+      "documents_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "possible_wrong_client"
+      ],
+      [
+       "outside_period"
+      ]
+     ],
+     "item": "purchase_invoices",
+     "job": "job019",
+     "predicted": "unclear",
+     "reasons": [
+      "documents_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "outside_period"
+      ],
+      [
+       "possible_wrong_client"
+      ]
+     ],
+     "item": "purchase_invoices",
+     "job": "job020",
+     "predicted": "unclear",
+     "reasons": [
+      "documents_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "possible_wrong_client",
+       "statement_needs_account"
+      ],
+      [
+       "statement_needs_account"
+      ],
+      [
+       "statement_needs_account"
+      ]
+     ],
+     "item": "bank_statements@main_current_account",
+     "job": "job023",
+     "predicted": "unclear",
+     "reasons": [
+      "statements_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "possible_wrong_client",
+       "statement_needs_account"
+      ],
+      [
+       "statement_needs_account"
+      ],
+      [
+       "statement_needs_account"
+      ]
+     ],
+     "item": "bank_statements@savings_account",
+     "job": "job023",
+     "predicted": "unclear",
+     "reasons": [
+      "statements_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "statement_needs_account"
+      ],
+      [
+       "statement_needs_account"
+      ],
+      [
+       "statement_needs_account"
+      ],
+      [
+       "outside_period",
+       "statement_needs_account"
+      ]
+     ],
+     "item": "bank_statements@savings_account",
+     "job": "job024",
+     "predicted": "unclear",
+     "reasons": [
+      "statements_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "possible_wrong_client"
+      ],
+      [
+       "possible_wrong_client"
+      ]
+     ],
+     "item": "purchase_invoices",
+     "job": "job024",
+     "predicted": "unclear",
+     "reasons": [
+      "documents_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "possible_wrong_client"
+      ]
+     ],
+     "item": "bank_statements@main_current_account",
+     "job": "job027",
+     "predicted": "unclear",
+     "reasons": [
+      "statements_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "possible_wrong_client"
+      ]
+     ],
+     "item": "bank_statements@main_current_account",
+     "job": "job028",
+     "predicted": "unclear",
+     "reasons": [
+      "statements_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "possible_wrong_client"
+      ],
+      [
+       "possible_wrong_client"
+      ]
+     ],
+     "item": "purchase_invoices",
+     "job": "job033",
+     "predicted": "unclear",
+     "reasons": [
+      "documents_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "statement_needs_account"
+      ],
+      [
+       "statement_needs_account"
+      ],
+      [
+       "statement_needs_account"
+      ]
+     ],
+     "item": "bank_statements@savings_account",
+     "job": "job035",
+     "predicted": "unclear",
+     "reasons": [
+      "statements_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "outside_period"
+      ],
+      [
+       "possible_wrong_client"
+      ]
+     ],
+     "item": "purchase_invoices",
+     "job": "job037",
+     "predicted": "unclear",
+     "reasons": [
+      "documents_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "statement_needs_account"
+      ],
+      [
+       "possible_wrong_client",
+       "statement_needs_account"
+      ]
+     ],
+     "item": "bank_statements@savings_account",
+     "job": "job039",
+     "predicted": "unclear",
+     "reasons": [
+      "statements_awaiting_review"
+     ],
+     "truth": "missing"
+    }
+   ],
+   "not_applicable_correct": 78,
+   "not_applicable_expected": 78,
+   "unclear_rate": 0.4825,
+   "unknown_not_unclear": 0,
+   "unknown_not_unclear_cases": []
+  },
+  "auto_noisy": {
+   "complete_rate_of_present": 0.1831,
+   "config": "auto_noisy",
+   "confusion": {
+    "missing": {
+     "complete": 0,
+     "missing": 45,
+     "not_applicable": 0,
+     "unclear": 27,
+     "waived": 0
+    },
+    "not_applicable": {
+     "complete": 0,
+     "missing": 0,
+     "not_applicable": 78,
+     "unclear": 0,
+     "waived": 0
+    },
+    "present": {
+     "complete": 13,
+     "missing": 0,
+     "not_applicable": 0,
+     "unclear": 58,
+     "waived": 0
+    },
+    "unknown": {
+     "complete": 0,
+     "missing": 0,
+     "not_applicable": 0,
+     "unclear": 28,
+     "waived": 0
+    }
+   },
+   "false_complete": 0,
+   "false_complete_cases": [],
+   "items": 249,
+   "missing": {
+    "expected": 72,
+    "precision": 1.0,
+    "predicted": 45,
+    "recall": 0.625,
+    "true_positive": 45
+   },
+   "missing_decision_errors": [
+    {
+     "candidates": [
+      [
+       "statement_period_reversed"
+      ]
+     ],
+     "item": "bank_statements@main_current_account",
+     "job": "job003",
+     "predicted": "unclear",
+     "reasons": [
+      "statements_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "possible_wrong_client",
+       "date_not_checked"
+      ],
+      [
+       "addressee_not_checked"
+      ]
+     ],
+     "item": "purchase_invoices",
+     "job": "job004",
+     "predicted": "unclear",
+     "reasons": [
+      "documents_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "statement_needs_account"
+      ],
+      [
+       "statement_needs_account"
+      ]
+     ],
+     "item": "bank_statements@savings_account",
+     "job": "job007",
+     "predicted": "unclear",
+     "reasons": [
+      "statements_awaiting_review",
+      "documents_could_not_be_read"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "outside_period",
+       "statement_needs_account"
+      ],
+      [
+       "possible_wrong_client",
+       "statement_needs_account"
+      ]
+     ],
+     "item": "bank_statements@main_current_account",
+     "job": "job008",
+     "predicted": "unclear",
+     "reasons": [
+      "statements_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "outside_period",
+       "statement_needs_account"
+      ],
+      [
+       "possible_wrong_client",
+       "statement_needs_account"
+      ]
+     ],
+     "item": "bank_statements@savings_account",
+     "job": "job008",
+     "predicted": "unclear",
+     "reasons": [
+      "statements_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [],
+     "item": "purchase_invoices",
+     "job": "job010",
+     "predicted": "unclear",
+     "reasons": [
+      "documents_could_not_be_read"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [],
+     "item": "bank_statements@main_current_account",
+     "job": "job012",
+     "predicted": "unclear",
+     "reasons": [
+      "documents_could_not_be_read",
+      "none_received"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [],
+     "item": "sales_invoices",
+     "job": "job012",
+     "predicted": "unclear",
+     "reasons": [
+      "documents_could_not_be_read"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "outside_period"
+      ]
+     ],
+     "item": "bank_statements",
+     "job": "job013",
+     "predicted": "unclear",
+     "reasons": [
+      "documents_could_not_be_read",
+      "only_outside_period"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "outside_period",
+       "statement_needs_account"
+      ],
+      [
+       "addressee_not_checked",
+       "statement_needs_account"
+      ],
+      [
+       "statement_needs_account"
+      ],
+      [
+       "statement_needs_account"
+      ]
+     ],
+     "item": "bank_statements@main_current_account",
+     "job": "job015",
+     "predicted": "unclear",
+     "reasons": [
+      "statements_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "addressee_not_checked"
+      ],
+      [
+       "possible_wrong_client"
+      ]
+     ],
+     "item": "purchase_invoices",
+     "job": "job015",
+     "predicted": "unclear",
+     "reasons": [
+      "documents_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "possible_wrong_client"
+      ],
+      [
+       "outside_period"
+      ]
+     ],
+     "item": "purchase_invoices",
+     "job": "job019",
+     "predicted": "unclear",
+     "reasons": [
+      "documents_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "outside_period"
+      ],
+      [
+       "possible_wrong_client"
+      ]
+     ],
+     "item": "purchase_invoices",
+     "job": "job020",
+     "predicted": "unclear",
+     "reasons": [
+      "documents_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "possible_wrong_client",
+       "statement_needs_account"
+      ],
+      [
+       "statement_needs_account"
+      ],
+      [
+       "statement_needs_account"
+      ]
+     ],
+     "item": "bank_statements@main_current_account",
+     "job": "job023",
+     "predicted": "unclear",
+     "reasons": [
+      "statements_awaiting_review",
+      "documents_could_not_be_read"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "possible_wrong_client",
+       "statement_needs_account"
+      ],
+      [
+       "statement_needs_account"
+      ],
+      [
+       "statement_needs_account"
+      ]
+     ],
+     "item": "bank_statements@savings_account",
+     "job": "job023",
+     "predicted": "unclear",
+     "reasons": [
+      "statements_awaiting_review",
+      "documents_could_not_be_read"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "addressee_not_checked",
+       "statement_needs_account"
+      ],
+      [
+       "statement_needs_account"
+      ],
+      [
+       "statement_needs_account"
+      ],
+      [
+       "statement_needs_account"
+      ]
+     ],
+     "item": "bank_statements@savings_account",
+     "job": "job024",
+     "predicted": "unclear",
+     "reasons": [
+      "statements_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "possible_wrong_client",
+       "date_not_checked"
+      ],
+      [
+       "possible_wrong_client",
+       "date_not_checked"
+      ]
+     ],
+     "item": "purchase_invoices",
+     "job": "job024",
+     "predicted": "unclear",
+     "reasons": [
+      "documents_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [],
+     "item": "purchase_invoices",
+     "job": "job026",
+     "predicted": "unclear",
+     "reasons": [
+      "awaiting_set_confirmation"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "possible_wrong_client"
+      ]
+     ],
+     "item": "bank_statements@main_current_account",
+     "job": "job027",
+     "predicted": "unclear",
+     "reasons": [
+      "statements_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "possible_wrong_client"
+      ]
+     ],
+     "item": "bank_statements@main_current_account",
+     "job": "job028",
+     "predicted": "unclear",
+     "reasons": [
+      "statements_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "addressee_not_checked"
+      ]
+     ],
+     "item": "bank_statements@main_current_account",
+     "job": "job032",
+     "predicted": "unclear",
+     "reasons": [
+      "statements_awaiting_review",
+      "documents_could_not_be_read"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "client_not_checkable",
+       "outside_period"
+      ]
+     ],
+     "item": "sales_invoices",
+     "job": "job032",
+     "predicted": "unclear",
+     "reasons": [
+      "documents_could_not_be_read"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "possible_wrong_client"
+      ],
+      [
+       "possible_wrong_client"
+      ]
+     ],
+     "item": "purchase_invoices",
+     "job": "job033",
+     "predicted": "unclear",
+     "reasons": [
+      "documents_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "statement_period_not_checked",
+       "statement_needs_account"
+      ],
+      [
+       "statement_needs_account"
+      ],
+      [
+       "statement_period_ambiguous",
+       "statement_needs_account"
+      ]
+     ],
+     "item": "bank_statements@savings_account",
+     "job": "job035",
+     "predicted": "unclear",
+     "reasons": [
+      "statements_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "outside_period"
+      ],
+      [
+       "addressee_not_checked"
+      ]
+     ],
+     "item": "purchase_invoices",
+     "job": "job037",
+     "predicted": "unclear",
+     "reasons": [
+      "documents_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "statement_period_not_checked"
+      ],
+      [
+       "statement_period_not_checked"
+      ]
+     ],
+     "item": "bank_statements@main_current_account",
+     "job": "job038",
+     "predicted": "unclear",
+     "reasons": [
+      "statements_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "statement_needs_account"
+      ],
+      [
+       "possible_wrong_client",
+       "statement_needs_account"
+      ]
+     ],
+     "item": "bank_statements@savings_account",
+     "job": "job039",
+     "predicted": "unclear",
+     "reasons": [
+      "statements_awaiting_review"
+     ],
+     "truth": "missing"
+    }
+   ],
+   "not_applicable_correct": 78,
+   "not_applicable_expected": 78,
+   "unclear_rate": 0.5944,
+   "unknown_not_unclear": 0,
+   "unknown_not_unclear_cases": []
+  },
+  "before_review_noisy": {
+   "complete_rate_of_present": 0.0,
+   "config": "before_review_noisy",
+   "confusion": {
+    "missing": {
+     "complete": 0,
+     "missing": 45,
+     "not_applicable": 0,
+     "unclear": 27,
+     "waived": 0
+    },
+    "not_applicable": {
+     "complete": 0,
+     "missing": 0,
+     "not_applicable": 78,
+     "unclear": 0,
+     "waived": 0
+    },
+    "present": {
+     "complete": 0,
+     "missing": 0,
+     "not_applicable": 0,
+     "unclear": 71,
+     "waived": 0
+    },
+    "unknown": {
+     "complete": 0,
+     "missing": 0,
+     "not_applicable": 0,
+     "unclear": 28,
+     "waived": 0
+    }
+   },
+   "false_complete": 0,
+   "false_complete_cases": [],
+   "items": 249,
+   "missing": {
+    "expected": 72,
+    "precision": 1.0,
+    "predicted": 45,
+    "recall": 0.625,
+    "true_positive": 45
+   },
+   "missing_decision_errors": [
+    {
+     "candidates": [
+      [
+       "statement_period_reversed"
+      ]
+     ],
+     "item": "bank_statements@main_current_account",
+     "job": "job003",
+     "predicted": "unclear",
+     "reasons": [
+      "statements_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "possible_wrong_client",
+       "date_not_checked"
+      ],
+      [
+       "addressee_not_checked"
+      ]
+     ],
+     "item": "purchase_invoices",
+     "job": "job004",
+     "predicted": "unclear",
+     "reasons": [
+      "documents_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "statement_needs_account"
+      ],
+      [
+       "statement_needs_account"
+      ]
+     ],
+     "item": "bank_statements@savings_account",
+     "job": "job007",
+     "predicted": "unclear",
+     "reasons": [
+      "statements_awaiting_review",
+      "documents_could_not_be_read"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "outside_period",
+       "statement_needs_account"
+      ],
+      [
+       "possible_wrong_client",
+       "statement_needs_account"
+      ]
+     ],
+     "item": "bank_statements@main_current_account",
+     "job": "job008",
+     "predicted": "unclear",
+     "reasons": [
+      "statements_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "outside_period",
+       "statement_needs_account"
+      ],
+      [
+       "possible_wrong_client",
+       "statement_needs_account"
+      ]
+     ],
+     "item": "bank_statements@savings_account",
+     "job": "job008",
+     "predicted": "unclear",
+     "reasons": [
+      "statements_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [],
+     "item": "purchase_invoices",
+     "job": "job010",
+     "predicted": "unclear",
+     "reasons": [
+      "documents_could_not_be_read"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [],
+     "item": "bank_statements@main_current_account",
+     "job": "job012",
+     "predicted": "unclear",
+     "reasons": [
+      "documents_could_not_be_read",
+      "none_received"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [],
+     "item": "sales_invoices",
+     "job": "job012",
+     "predicted": "unclear",
+     "reasons": [
+      "documents_could_not_be_read"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "outside_period"
+      ]
+     ],
+     "item": "bank_statements",
+     "job": "job013",
+     "predicted": "unclear",
+     "reasons": [
+      "documents_could_not_be_read",
+      "only_outside_period"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "outside_period",
+       "statement_needs_account"
+      ],
+      [
+       "addressee_not_checked",
+       "statement_needs_account"
+      ],
+      [
+       "statement_needs_account"
+      ],
+      [
+       "statement_needs_account"
+      ]
+     ],
+     "item": "bank_statements@main_current_account",
+     "job": "job015",
+     "predicted": "unclear",
+     "reasons": [
+      "statements_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "addressee_not_checked"
+      ],
+      [
+       "possible_wrong_client"
+      ]
+     ],
+     "item": "purchase_invoices",
+     "job": "job015",
+     "predicted": "unclear",
+     "reasons": [
+      "documents_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "possible_wrong_client"
+      ],
+      [
+       "outside_period"
+      ]
+     ],
+     "item": "purchase_invoices",
+     "job": "job019",
+     "predicted": "unclear",
+     "reasons": [
+      "documents_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "outside_period"
+      ],
+      [
+       "possible_wrong_client"
+      ]
+     ],
+     "item": "purchase_invoices",
+     "job": "job020",
+     "predicted": "unclear",
+     "reasons": [
+      "documents_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "possible_wrong_client",
+       "statement_needs_account"
+      ],
+      [
+       "statement_needs_account"
+      ],
+      [
+       "statement_needs_account"
+      ]
+     ],
+     "item": "bank_statements@main_current_account",
+     "job": "job023",
+     "predicted": "unclear",
+     "reasons": [
+      "statements_awaiting_review",
+      "documents_could_not_be_read"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "possible_wrong_client",
+       "statement_needs_account"
+      ],
+      [
+       "statement_needs_account"
+      ],
+      [
+       "statement_needs_account"
+      ]
+     ],
+     "item": "bank_statements@savings_account",
+     "job": "job023",
+     "predicted": "unclear",
+     "reasons": [
+      "statements_awaiting_review",
+      "documents_could_not_be_read"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "addressee_not_checked",
+       "statement_needs_account"
+      ],
+      [
+       "statement_needs_account"
+      ],
+      [
+       "statement_needs_account"
+      ],
+      [
+       "statement_needs_account"
+      ]
+     ],
+     "item": "bank_statements@savings_account",
+     "job": "job024",
+     "predicted": "unclear",
+     "reasons": [
+      "statements_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "possible_wrong_client",
+       "date_not_checked"
+      ],
+      [
+       "possible_wrong_client",
+       "date_not_checked"
+      ]
+     ],
+     "item": "purchase_invoices",
+     "job": "job024",
+     "predicted": "unclear",
+     "reasons": [
+      "documents_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "awaiting_review"
+      ]
+     ],
+     "item": "purchase_invoices",
+     "job": "job026",
+     "predicted": "unclear",
+     "reasons": [
+      "documents_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "possible_wrong_client"
+      ]
+     ],
+     "item": "bank_statements@main_current_account",
+     "job": "job027",
+     "predicted": "unclear",
+     "reasons": [
+      "statements_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "possible_wrong_client"
+      ]
+     ],
+     "item": "bank_statements@main_current_account",
+     "job": "job028",
+     "predicted": "unclear",
+     "reasons": [
+      "statements_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "addressee_not_checked"
+      ]
+     ],
+     "item": "bank_statements@main_current_account",
+     "job": "job032",
+     "predicted": "unclear",
+     "reasons": [
+      "statements_awaiting_review",
+      "documents_could_not_be_read"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "client_not_checkable",
+       "outside_period"
+      ]
+     ],
+     "item": "sales_invoices",
+     "job": "job032",
+     "predicted": "unclear",
+     "reasons": [
+      "documents_could_not_be_read"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "possible_wrong_client"
+      ],
+      [
+       "possible_wrong_client"
+      ]
+     ],
+     "item": "purchase_invoices",
+     "job": "job033",
+     "predicted": "unclear",
+     "reasons": [
+      "documents_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "statement_period_not_checked",
+       "statement_needs_account"
+      ],
+      [
+       "statement_needs_account"
+      ],
+      [
+       "statement_period_ambiguous",
+       "statement_needs_account"
+      ]
+     ],
+     "item": "bank_statements@savings_account",
+     "job": "job035",
+     "predicted": "unclear",
+     "reasons": [
+      "statements_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "outside_period"
+      ],
+      [
+       "addressee_not_checked"
+      ]
+     ],
+     "item": "purchase_invoices",
+     "job": "job037",
+     "predicted": "unclear",
+     "reasons": [
+      "documents_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "statement_period_not_checked"
+      ],
+      [
+       "statement_period_not_checked"
+      ]
+     ],
+     "item": "bank_statements@main_current_account",
+     "job": "job038",
+     "predicted": "unclear",
+     "reasons": [
+      "statements_awaiting_review"
+     ],
+     "truth": "missing"
+    },
+    {
+     "candidates": [
+      [
+       "statement_needs_account"
+      ],
+      [
+       "possible_wrong_client",
+       "statement_needs_account"
+      ]
+     ],
+     "item": "bank_statements@savings_account",
+     "job": "job039",
+     "predicted": "unclear",
+     "reasons": [
+      "statements_awaiting_review"
+     ],
+     "truth": "missing"
+    }
+   ],
+   "not_applicable_correct": 78,
+   "not_applicable_expected": 78,
+   "unclear_rate": 0.6853,
+   "unknown_not_unclear": 0,
+   "unknown_not_unclear_cases": []
+  },
+  "reviewed_labelled": {
+   "complete_rate_of_present": 0.6338,
+   "config": "reviewed_labelled",
+   "confusion": {
+    "missing": {
+     "complete": 0,
+     "missing": 72,
+     "not_applicable": 0,
+     "unclear": 0,
+     "waived": 0
+    },
+    "not_applicable": {
+     "complete": 0,
+     "missing": 0,
+     "not_applicable": 78,
+     "unclear": 0,
+     "waived": 0
+    },
+    "present": {
+     "complete": 45,
+     "missing": 0,
+     "not_applicable": 0,
+     "unclear": 26,
+     "waived": 0
+    },
+    "unknown": {
+     "complete": 0,
+     "missing": 0,
+     "not_applicable": 0,
+     "unclear": 28,
+     "waived": 0
+    }
+   },
+   "false_complete": 0,
+   "false_complete_cases": [],
+   "items": 249,
+   "missing": {
+    "expected": 72,
+    "precision": 1.0,
+    "predicted": 72,
+    "recall": 1.0,
+    "true_positive": 72
+   },
+   "missing_decision_errors": [],
+   "not_applicable_correct": 78,
+   "not_applicable_expected": 78,
+   "unclear_rate": 0.1818,
+   "unknown_not_unclear": 0,
+   "unknown_not_unclear_cases": []
+  },
+  "reviewed_noisy": {
+   "complete_rate_of_present": 0.6338,
+   "config": "reviewed_noisy",
+   "confusion": {
+    "missing": {
+     "complete": 0,
+     "missing": 72,
+     "not_applicable": 0,
+     "unclear": 0,
+     "waived": 0
+    },
+    "not_applicable": {
+     "complete": 0,
+     "missing": 0,
+     "not_applicable": 78,
+     "unclear": 0,
+     "waived": 0
+    },
+    "present": {
+     "complete": 45,
+     "missing": 0,
+     "not_applicable": 0,
+     "unclear": 26,
+     "waived": 0
+    },
+    "unknown": {
+     "complete": 0,
+     "missing": 0,
+     "not_applicable": 0,
+     "unclear": 28,
+     "waived": 0
+    }
+   },
+   "false_complete": 0,
+   "false_complete_cases": [],
+   "items": 249,
+   "missing": {
+    "expected": 72,
+    "precision": 1.0,
+    "predicted": 72,
+    "recall": 1.0,
+    "true_positive": 72
+   },
+   "missing_decision_errors": [],
+   "not_applicable_correct": 78,
+   "not_applicable_expected": 78,
+   "unclear_rate": 0.1818,
+   "unknown_not_unclear": 0,
+   "unknown_not_unclear_cases": []
+  }
+ }
+}
