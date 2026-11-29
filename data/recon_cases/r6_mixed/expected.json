@@ -1,0 +1,21 @@
+{
+  "synthetic": true,
+  "matched": [
+    "sales_invoice_01.txt",
+    "sales_invoice_03.txt",
+    "sales_invoice_05.txt",
+    "purchase_invoice_06.txt",
+    "sales_invoice_07.txt",
+    "purchase_invoice_08.txt"
+  ],
+  "unmatched": [
+    "purchase_invoice_02.txt",
+    "purchase_invoice_04.txt"
+  ],
+  "duplicates": [
+    "sales_invoice_01_copy.txt"
+  ],
+  "orphans": [
+    "2026-02-14 Costa Meeting"
+  ]
+}

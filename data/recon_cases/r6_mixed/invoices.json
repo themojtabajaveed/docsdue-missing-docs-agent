@@ -1,0 +1,65 @@
+[
+  {
+    "file": "sales_invoice_01.txt",
+    "doc_type": "sales_invoice",
+    "date": "2026-01-01",
+    "total": 2475.93,
+    "counterparty": "Calder & Webb (SYN)"
+  },
+  {
+    "file": "sales_invoice_01_copy.txt",
+    "doc_type": "sales_invoice",
+    "date": "2026-01-01",
+    "total": 2475.93,
+    "counterparty": "Calder & Webb (SYN)"
+  },
+  {
+    "file": "purchase_invoice_02.txt",
+    "doc_type": "purchase_invoice",
+    "date": "2026-01-02",
+    "total": 2494.93,
+    "counterparty": "Adobe Subscription (SYN)"
+  },
+  {
+    "file": "sales_invoice_03.txt",
+    "doc_type": "sales_invoice",
+    "date": "2026-02-24",
+    "total": 1034.14,
+    "counterparty": "Meridian Estates (SYN)"
+  },
+  {
+    "file": "purchase_invoice_04.txt",
+    "doc_type": "purchase_invoice",
+    "date": "2026-01-10",
+    "total": 181.9,
+    "counterparty": "Screwfix Direct (SYN)"
+  },
+  {
+    "file": "sales_invoice_05.txt",
+    "doc_type": "sales_invoice",
+    "date": "2026-02-19",
+    "total": 705.03,
+    "counterparty": "Calder & Webb (SYN)"
+  },
+  {
+    "file": "purchase_invoice_06.txt",
+    "doc_type": "purchase_invoice",
+    "date": "2026-01-25",
+    "total": 2089.3,
+    "counterparty": "Adobe Subscription (SYN)"
+  },
+  {
+    "file": "sales_invoice_07.txt",
+    "doc_type": "sales_invoice",
+    "date": "2026-02-07",
+    "total": 298.08,
+    "counterparty": "Meridian Estates (SYN)"
+  },
+  {
+    "file": "purchase_invoice_08.txt",
+    "doc_type": "purchase_invoice",
+    "date": "2026-01-24",
+    "total": 117.53,
+    "counterparty": "Toolstation (SYN)"
+  }
+]

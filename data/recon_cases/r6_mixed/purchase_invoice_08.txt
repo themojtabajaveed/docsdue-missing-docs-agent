@@ -1,0 +1,5 @@
+*** SYNTHETIC ***
+PURCHASE INVOICE
+Date: 2026-01-24
+Supplier: Toolstation (SYN)
+Total GBP: 117.53
