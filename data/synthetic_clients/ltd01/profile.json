@@ -1,0 +1,12 @@
+{
+  "synthetic": true,
+  "id": "ltd01",
+  "name": "Brightwater Design Ltd (SYNTHETIC)",
+  "client_type": "ltd_year_end",
+  "flags": {
+    "paid_dividends": true,
+    "has_employees": false
+  },
+  "first_period": "2025-04",
+  "months": 12
+}
