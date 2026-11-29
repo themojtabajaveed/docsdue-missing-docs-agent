@@ -1,0 +1,49 @@
+# Checklist rules: VAT-registered business, quarterly return pack
+# NOT tax advice. Derived from public gov.uk guidance.
+client_type: vat_quarterly
+period: vat_quarter
+sources:
+  - id: gov_vat_records
+    url: https://www.gov.uk/charge-reclaim-record-vat/keeping-vat-records
+    supports: "keep invoices issued and received, credit/debit notes, bank statements, cash books; some records digital (MTD); 6 years; cannot reclaim VAT on invalid/pro-forma invoice"
+required:
+  - id: sales_invoices
+    label: Copies of all sales invoices issued in the quarter
+    doc_types: [sales_invoice]
+    min_count: 1
+    source: gov_vat_records
+    severity: blocker
+  - id: purchase_invoices
+    label: Purchase invoices received in the quarter (valid VAT invoices to reclaim VAT)
+    doc_types: [purchase_invoice]
+    min_count: 1
+    source: gov_vat_records
+    severity: blocker
+    checks:
+      - vat_number_present   # VAT cannot be reclaimed on invalid invoices (gov.uk)
+      - not_proforma
+  - id: bank_statements
+    label: Bank statements for the 3 months of the quarter
+    doc_types: [bank_statement]
+    coverage: monthly
+    source: gov_vat_records
+    severity: blocker
+conditional:
+  - id: credit_notes
+    when: {issued_credit_notes: true}
+    label: Credit/debit notes
+    doc_types: [credit_note]
+    source: gov_vat_records
+    severity: blocker
+  - id: flat_rate
+    when: {vat_scheme: flat_rate}
+    label: Flat Rate Scheme turnover record
+    doc_types: [income_summary]
+    source: gov_vat_records
+    severity: warning
+  - id: retail_takings
+    when: {vat_scheme: retail}
+    label: Daily gross takings records
+    doc_types: [takings_record]
+    source: gov_vat_records
+    severity: blocker

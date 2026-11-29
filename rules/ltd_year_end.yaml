@@ -1,0 +1,73 @@
+# Checklist rules: UK limited company, year-end accounts + Company Tax Return
+# NOT tax advice. Derived from public gov.uk guidance.
+client_type: ltd_year_end
+period: accounting_period   # from Companies House accounting reference date
+sources:
+  - id: gov_company_records
+    url: https://www.gov.uk/running-a-limited-company/company-and-accounting-records
+    supports: "money in/out, assets, debts, stock, who bought from/sold to; receipts, invoices, bank statements; keep 6 years; up to GBP 3,000 fine for no records"
+  - id: companies_house_api
+    url: https://developer.company-information.service.gov.uk/
+    supports: "accounting reference date + filing deadlines (Day 2 integration)"
+required:
+  - id: bank_statements
+    label: Business bank statements for every month of the accounting period
+    doc_types: [bank_statement]
+    coverage: monthly
+    source: gov_company_records
+    severity: blocker
+  - id: sales_invoices
+    label: Sales invoices / sales records for the period
+    doc_types: [sales_invoice, income_summary]
+    min_count: 1
+    source: gov_company_records
+    severity: blocker
+  - id: purchase_docs
+    label: Purchase invoices and receipts for money spent
+    doc_types: [purchase_invoice, purchase_receipt]
+    min_count: 1
+    source: gov_company_records
+    severity: blocker
+  - id: prior_year_accounts
+    label: Previous year's filed accounts (or confirmation this is a first year)
+    doc_types: [prior_accounts]
+    min_count: 1
+    source: companies_house_api
+    severity: warning
+conditional:
+  - id: loans
+    when: {has_loans: true}
+    label: Lender / bank statement for each loan (a formal loan agreement is requested only if one exists - many small companies have none)
+    doc_types: [loan_statement]
+    source: gov_company_records
+    severity: blocker
+  - id: directors_loan
+    when: {directors_loan_account: true}
+    label: Director's loan account record
+    doc_types: [directors_loan_record]
+    source: gov_company_records
+    severity: blocker
+  - id: assets
+    when: {bought_assets: true}
+    label: Invoices for assets bought (equipment, vehicles)
+    doc_types: [asset_invoice]
+    source: gov_company_records
+    severity: blocker
+  - id: stock
+    when: {holds_stock: true}
+    label: Year-end stock count / stocktake sheet
+    doc_types: [stock_valuation]
+    source: gov_company_records
+    severity: blocker
+  - id: payroll
+    when: {has_employees: true}
+    label: Payroll summary for the period
+    doc_types: [payroll_summary]
+    source: gov_company_records
+    severity: blocker
+  - id: dividends
+    when: {paid_dividends: true}
+    label: Dividend vouchers / board minutes
+    doc_types: [dividend_voucher]
+    source: gov_company_records
+    severity: warning

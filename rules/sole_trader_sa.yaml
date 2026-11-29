@@ -1,0 +1,66 @@
+# Checklist rules: UK sole trader, Self Assessment (cash basis default)
+# NOT tax advice. This file lists RECORDS an accountant typically needs, derived from public HMRC guidance.
+client_type: sole_trader_sa
+period: tax_year            # 6 April - 5 April
+sources:
+  - id: hmrc_what_records
+    url: https://www.gov.uk/self-employed-records/what-records-to-keep
+    supports: "keep sales/income, expenses, proof (receipts, bank statements, invoices), personal income records"
+  - id: hmrc_overview
+    url: https://www.gov.uk/self-employed-records
+    supports: "cash basis default from 2024-25; traditional accounting needs extra records"
+  - id: hmrc_deadlines
+    url: https://www.gov.uk/self-assessment-tax-returns/deadlines
+    supports: "SA deadlines (used for reminder urgency only)"
+required:
+  - id: bank_statements
+    label: Bank statements covering every month of the tax year
+    doc_types: [bank_statement]
+    coverage: monthly          # one per month 6 Apr - 5 Apr (12 months)
+    source: hmrc_what_records
+    severity: blocker
+  - id: sales_records
+    label: Sales invoices or an income record for the year
+    doc_types: [sales_invoice, income_summary]
+    min_count: 1
+    source: hmrc_what_records
+    severity: blocker
+  - id: expense_receipts
+    label: Receipts or invoices for business expenses claimed
+    doc_types: [purchase_receipt, purchase_invoice]
+    min_count: 1
+    source: hmrc_what_records
+    severity: blocker
+conditional:
+  - id: traditional_extras
+    when: {accounting_method: traditional}
+    label: Debtors list, creditors list, year-end bank balances, stock/WIP value
+    doc_types: [debtors_creditors_list, stock_valuation]
+    source: hmrc_what_records
+    severity: blocker
+  - id: personal_employment_income
+    when: {has_employment_income: true}
+    label: P60 (or P45) for the tax year
+    doc_types: [p60, p45]
+    source: hmrc_what_records
+    severity: blocker
+  - id: dividend_interest
+    when: {has_investment_income: true}
+    label: Dividend vouchers / bank interest certificates
+    doc_types: [dividend_voucher, interest_certificate]
+    source: hmrc_what_records
+    severity: warning
+  - id: cis_statements
+    when: {is_cis_subcontractor: true}
+    label: CIS payment and deduction statements
+    doc_types: [cis_statement]
+    source: hmrc_what_records
+    severity: blocker
+  - id: vat_records
+    when: {vat_registered: true}
+    label: VAT records (see vat_quarterly rules)
+    doc_types: [vat_return]
+    source: hmrc_what_records
+    severity: warning
+validation:
+  retention_note: "Records are normally kept at least 5 years after the 31 Jan submission deadline (verify on gov.uk before client-facing use)."
