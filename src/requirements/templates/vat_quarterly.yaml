@@ -1,0 +1,86 @@
+# Built-in requirement template: VAT-registered business, quarterly VAT return pack.
+# A list of RECORDS to request, from public gov.uk guidance. It is not tax advice: a practitioner decides what applies to each client,
+# and nothing here says whether VAT can be reclaimed on any document.
+format: 2
+key: vat_quarterly
+title: VAT return pack (quarterly)
+period_kind: vat_quarter
+supported_for_pilot: true
+practitioner_reviewed: false
+notice: >-
+  Records to request for one VAT quarter, drawn from public gov.uk guidance on keeping VAT records. Not tax advice and not reviewed by a
+  practitioner yet: a practitioner confirms what applies to each client.
+sources:
+  - id: gov_vat_records
+    title: Keeping VAT records
+    url: https://www.gov.uk/charge-reclaim-record-vat/keeping-vat-records
+    supports: keep records of sales and purchases (invoices issued and received, credit and debit notes), and bank statements
+facts:
+  - key: bank_accounts
+    question: Which business bank accounts were used in this quarter?
+    type: list
+  - key: issued_credit_notes
+    question: Did the business issue or receive any credit or debit notes in this quarter?
+    type: boolean
+  - key: vat_scheme
+    question: Which VAT accounting scheme does the business use?
+    type: choice
+    options: [standard, cash_accounting, flat_rate, retail]
+items:
+  - key: sales_invoices
+    label: Sales invoices issued in the quarter
+    kind: collection
+    doc_types: [sales_invoice]
+    party: issuer
+    dated: in_period
+    source: gov_vat_records
+    severity: blocker
+    request: copies of the sales invoices the business issued between {period_start} and {period_end}
+  - key: purchase_invoices
+    label: Purchase invoices received in the quarter
+    kind: collection
+    doc_types: [purchase_invoice, purchase_receipt]
+    party: addressed_to
+    dated: in_period
+    source: gov_vat_records
+    severity: blocker
+    flags: [vat_number_visible]
+    request: copies of the purchase invoices and receipts for business spending between {period_start} and {period_end}
+  - key: bank_statements
+    label: Bank statements covering every day of the quarter
+    kind: coverage
+    doc_types: [bank_statement]
+    party: addressed_to
+    dated: coverage
+    per_account: true
+    source: gov_vat_records
+    severity: blocker
+    request: bank statements for {account} covering {gaps}
+  - key: credit_notes
+    label: Credit and debit notes for the quarter
+    kind: collection
+    doc_types: [credit_note]
+    party: unverifiable
+    dated: in_period
+    when: {fact: issued_credit_notes, equals: true}
+    source: gov_vat_records
+    severity: blocker
+    request: copies of the credit and debit notes issued or received between {period_start} and {period_end}
+  - key: flat_rate_turnover
+    label: Flat Rate Scheme turnover record for the quarter
+    kind: single
+    doc_types: [income_summary]
+    party: unverifiable
+    dated: not_checked
+    when: {fact: vat_scheme, equals: flat_rate}
+    source: gov_vat_records
+    severity: warning
+    request: the record of turnover for the quarter {period_start} to {period_end}
+  - key: retail_takings
+    label: Daily gross takings records for the quarter
+    kind: reviewer_assigned
+    evidence_hint: a till report or daily takings record; there is no automatic reading for this kind of record, so a reviewer links it
+    when: {fact: vat_scheme, equals: retail}
+    source: gov_vat_records
+    severity: blocker
+    request: the daily gross takings records for {period_start} to {period_end}

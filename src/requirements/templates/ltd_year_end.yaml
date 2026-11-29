@@ -1,0 +1,136 @@
+# Built-in requirement template: UK limited company, year-end accounts. Regression fixture: NOT supported for the pilot.
+# A list of RECORDS to request, from public gov.uk guidance. Not tax advice.
+format: 2
+key: ltd_year_end
+title: Year-end accounts records (limited company)
+period_kind: company_period
+supported_for_pilot: false
+practitioner_reviewed: false
+notice: >-
+  Records to request for one company accounting period, drawn from public gov.uk guidance on company and accounting records. Not tax advice,
+  not reviewed by a practitioner, and not part of the supported pilot workflow.
+sources:
+  - id: gov_company_records
+    title: Running a limited company - company and accounting records
+    url: https://www.gov.uk/running-a-limited-company/company-and-accounting-records
+    supports: keep records of money spent and received, assets, debts, stock, and who goods were bought from and sold to; keep receipts, invoices and bank statements
+facts:
+  - key: bank_accounts
+    question: Which business bank accounts did the company use in this period?
+    type: list
+  - key: first_period
+    question: Is this the company's first accounting period?
+    type: boolean
+  - key: has_loans
+    question: Did the company have any loans in this period?
+    type: boolean
+  - key: directors_loan_account
+    question: Does a director have a loan account with the company?
+    type: boolean
+  - key: bought_assets
+    question: Did the company buy equipment, vehicles or other assets in this period?
+    type: boolean
+  - key: holds_stock
+    question: Does the company hold stock at the period end?
+    type: boolean
+  - key: has_employees
+    question: Did the company run a payroll in this period?
+    type: boolean
+  - key: paid_dividends
+    question: Did the company pay dividends in this period?
+    type: boolean
+items:
+  - key: bank_statements
+    label: Business bank statements covering every day of the accounting period
+    kind: coverage
+    doc_types: [bank_statement]
+    party: addressed_to
+    dated: coverage
+    per_account: true
+    source: gov_company_records
+    severity: blocker
+    request: bank statements for {account} covering {gaps}
+  - key: sales_invoices
+    label: Sales invoices or sales records for the period
+    kind: collection
+    doc_types: [sales_invoice, income_summary]
+    party: issuer
+    dated: in_period
+    source: gov_company_records
+    severity: blocker
+    request: the sales invoices or sales records for {period_start} to {period_end}
+  - key: purchase_docs
+    label: Purchase invoices and receipts for money spent
+    kind: collection
+    doc_types: [purchase_invoice, purchase_receipt]
+    party: addressed_to
+    dated: in_period
+    source: gov_company_records
+    severity: blocker
+    request: purchase invoices and receipts for {period_start} to {period_end}
+  - key: prior_year_accounts
+    label: Previous year's filed accounts
+    kind: single
+    doc_types: [prior_accounts]
+    party: unverifiable
+    dated: not_checked
+    when: {fact: first_period, equals: false}
+    source: gov_company_records
+    severity: warning
+    request: a copy of the previous year's filed accounts
+  - key: loans
+    label: Lender statement for each loan
+    kind: collection
+    doc_types: [loan_statement]
+    party: addressed_to
+    dated: not_checked
+    when: {fact: has_loans, equals: true}
+    source: gov_company_records
+    severity: blocker
+    request: a statement from each lender showing the balance at {period_end}
+  - key: directors_loan
+    label: Director's loan account record
+    kind: reviewer_assigned
+    evidence_hint: the director's loan account ledger or summary; a reviewer links it
+    when: {fact: directors_loan_account, equals: true}
+    source: gov_company_records
+    severity: blocker
+    request: the director's loan account record for {period_start} to {period_end}
+  - key: assets
+    label: Invoices for assets bought in the period
+    kind: reviewer_assigned
+    evidence_hint: purchase invoices for equipment, vehicles or other assets; a reviewer links them
+    when: {fact: bought_assets, equals: true}
+    source: gov_company_records
+    severity: blocker
+    request: the invoices for assets bought between {period_start} and {period_end}
+  - key: stock
+    label: Year-end stock count or stock valuation
+    kind: single
+    doc_types: [stock_valuation]
+    party: unverifiable
+    dated: not_checked
+    when: {fact: holds_stock, equals: true}
+    source: gov_company_records
+    severity: blocker
+    request: the stock count or valuation at {period_end}
+  - key: payroll
+    label: Payroll summary for the period
+    kind: single
+    doc_types: [payroll_summary]
+    party: unverifiable
+    dated: not_checked
+    when: {fact: has_employees, equals: true}
+    source: gov_company_records
+    severity: blocker
+    request: the payroll summary for {period_start} to {period_end}
+  - key: dividends
+    label: Dividend vouchers or board minutes
+    kind: collection
+    doc_types: [dividend_voucher]
+    party: unverifiable
+    dated: in_period
+    when: {fact: paid_dividends, equals: true}
+    source: gov_company_records
+    severity: warning
+    request: dividend vouchers or board minutes for dividends paid between {period_start} and {period_end}

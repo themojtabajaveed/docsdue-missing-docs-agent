@@ -1,0 +1,111 @@
+# Built-in requirement template: UK sole trader, Self Assessment for one tax year. Regression fixture: NOT supported for the pilot.
+# A list of RECORDS to request, from public HMRC guidance. Not tax advice.
+format: 2
+key: sole_trader_sa
+title: Self Assessment records (sole trader)
+period_kind: uk_tax_year
+supported_for_pilot: false
+practitioner_reviewed: false
+notice: >-
+  Records to request for one tax year (6 April to 5 April), drawn from public HMRC guidance on records for the self-employed. Not tax advice,
+  not reviewed by a practitioner, and not part of the supported pilot workflow.
+sources:
+  - id: hmrc_what_records
+    title: Business records if you're self-employed - what records to keep
+    url: https://www.gov.uk/self-employed-records/what-records-to-keep
+    supports: keep records of sales and income, business expenses, and proof such as receipts, invoices and bank statements, plus personal income records
+facts:
+  - key: bank_accounts
+    question: Which bank accounts were used for the business in this tax year?
+    type: list
+  - key: accounting_method
+    question: Does the business use cash basis or traditional accounting?
+    type: choice
+    options: [cash_basis, traditional]
+  - key: has_employment_income
+    question: Did the client also have income from employment in this tax year?
+    type: boolean
+  - key: has_investment_income
+    question: Did the client receive dividends or bank interest in this tax year?
+    type: boolean
+  - key: is_cis_subcontractor
+    question: Was the client paid as a subcontractor under the Construction Industry Scheme?
+    type: boolean
+  - key: vat_registered
+    question: Is the business registered for VAT?
+    type: boolean
+items:
+  - key: bank_statements
+    label: Bank statements covering every day of the tax year
+    kind: coverage
+    doc_types: [bank_statement]
+    party: addressed_to
+    dated: coverage
+    per_account: true
+    source: hmrc_what_records
+    severity: blocker
+    request: bank statements for {account} covering {gaps}
+  - key: sales_records
+    label: Sales invoices or an income record for the year
+    kind: collection
+    doc_types: [sales_invoice, income_summary]
+    party: issuer
+    dated: in_period
+    source: hmrc_what_records
+    severity: blocker
+    request: the sales invoices or income records for {period_start} to {period_end}
+  - key: expense_receipts
+    label: Receipts or invoices for business expenses
+    kind: collection
+    doc_types: [purchase_receipt, purchase_invoice]
+    party: addressed_to
+    dated: in_period
+    source: hmrc_what_records
+    severity: blocker
+    request: receipts or invoices for business expenses between {period_start} and {period_end}
+  - key: traditional_extras
+    label: Year-end debtors and creditors list, and stock value
+    kind: reviewer_assigned
+    evidence_hint: a debtors and creditors list or a stock valuation at the year end; a reviewer links it
+    when: {fact: accounting_method, equals: traditional}
+    source: hmrc_what_records
+    severity: blocker
+    request: the list of money owed to and by the business, and the stock value, at {period_end}
+  - key: employment_income
+    label: P60 or P45 for the tax year
+    kind: single
+    doc_types: [p60, p45]
+    party: addressed_to
+    dated: not_checked
+    when: {fact: has_employment_income, equals: true}
+    source: hmrc_what_records
+    severity: blocker
+    request: the P60 (or P45) for the tax year ending {period_end}
+  - key: investment_income
+    label: Dividend vouchers and bank interest certificates
+    kind: collection
+    doc_types: [dividend_voucher, interest_certificate]
+    party: addressed_to
+    dated: not_checked
+    when: {fact: has_investment_income, equals: true}
+    source: hmrc_what_records
+    severity: warning
+    request: dividend vouchers and interest certificates for the tax year ending {period_end}
+  - key: cis_statements
+    label: CIS payment and deduction statements
+    kind: collection
+    doc_types: [cis_statement]
+    party: addressed_to
+    dated: in_period
+    when: {fact: is_cis_subcontractor, equals: true}
+    source: hmrc_what_records
+    severity: blocker
+    request: the CIS payment and deduction statements for {period_start} to {period_end}
+  - key: vat_records
+    label: VAT returns for the periods in this tax year
+    kind: reviewer_assigned
+    evidence_hint: copies or summaries of the VAT returns made in the year; a reviewer links them
+    when: {fact: vat_registered, equals: true}
+    source: hmrc_what_records
+    severity: warning
+    request: copies of the VAT returns for the periods in {period_start} to {period_end}
