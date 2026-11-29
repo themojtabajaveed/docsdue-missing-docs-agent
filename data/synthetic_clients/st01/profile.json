@@ -1,0 +1,12 @@
+{
+  "synthetic": true,
+  "id": "st01",
+  "name": "Priya Nair (SYNTHETIC) t/a Nair Photography",
+  "client_type": "sole_trader_sa",
+  "flags": {
+    "accounting_method": "cash",
+    "has_employment_income": false
+  },
+  "first_period": "2025-04",
+  "months": 12
+}

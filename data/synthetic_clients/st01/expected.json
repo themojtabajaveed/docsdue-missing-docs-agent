@@ -1,0 +1,148 @@
+{
+  "synthetic": true,
+  "note": "COMPLETE",
+  "present": [
+    {
+      "file": "bank_2025-04.csv",
+      "doc_type": "bank_statement",
+      "period": "2025-04"
+    },
+    {
+      "file": "bank_2025-05.csv",
+      "doc_type": "bank_statement",
+      "period": "2025-05"
+    },
+    {
+      "file": "bank_2025-06.csv",
+      "doc_type": "bank_statement",
+      "period": "2025-06"
+    },
+    {
+      "file": "bank_2025-07.csv",
+      "doc_type": "bank_statement",
+      "period": "2025-07"
+    },
+    {
+      "file": "bank_2025-08.csv",
+      "doc_type": "bank_statement",
+      "period": "2025-08"
+    },
+    {
+      "file": "bank_2025-09.csv",
+      "doc_type": "bank_statement",
+      "period": "2025-09"
+    },
+    {
+      "file": "bank_2025-10.csv",
+      "doc_type": "bank_statement",
+      "period": "2025-10"
+    },
+    {
+      "file": "bank_2025-11.csv",
+      "doc_type": "bank_statement",
+      "period": "2025-11"
+    },
+    {
+      "file": "bank_2025-12.csv",
+      "doc_type": "bank_statement",
+      "period": "2025-12"
+    },
+    {
+      "file": "bank_2026-01.csv",
+      "doc_type": "bank_statement",
+      "period": "2026-01"
+    },
+    {
+      "file": "bank_2026-02.csv",
+      "doc_type": "bank_statement",
+      "period": "2026-02"
+    },
+    {
+      "file": "bank_2026-03.csv",
+      "doc_type": "bank_statement",
+      "period": "2026-03"
+    },
+    {
+      "file": "sales_invoice_01.txt",
+      "doc_type": "sales_invoice",
+      "date": "2025-12-02",
+      "total": 406.54,
+      "supplier_or_customer": "Calder & Webb (SYN)",
+      "flags": []
+    },
+    {
+      "file": "sales_invoice_02.txt",
+      "doc_type": "sales_invoice",
+      "date": "2025-08-12",
+      "total": 913.28,
+      "supplier_or_customer": "Meridian Estates (SYN)",
+      "flags": []
+    },
+    {
+      "file": "sales_invoice_03.txt",
+      "doc_type": "sales_invoice",
+      "date": "2025-07-12",
+      "total": 1656.04,
+      "supplier_or_customer": "Meridian Estates (SYN)",
+      "flags": []
+    },
+    {
+      "file": "sales_invoice_04.txt",
+      "doc_type": "sales_invoice",
+      "date": "2025-12-20",
+      "total": 2128.88,
+      "supplier_or_customer": "Foxley Homes (SYN)",
+      "flags": []
+    },
+    {
+      "file": "sales_invoice_05.txt",
+      "doc_type": "sales_invoice",
+      "date": "2026-03-28",
+      "total": 421.65,
+      "supplier_or_customer": "Calder & Webb (SYN)",
+      "flags": []
+    },
+    {
+      "file": "purchase_receipt_01.txt",
+      "doc_type": "purchase_receipt",
+      "date": "2025-06-06",
+      "total": 2344.32,
+      "supplier_or_customer": "BT Business (SYN)",
+      "flags": []
+    },
+    {
+      "file": "purchase_receipt_02.txt",
+      "doc_type": "purchase_receipt",
+      "date": "2025-10-11",
+      "total": 118.0,
+      "supplier_or_customer": "Costa Meeting (SYN)",
+      "flags": []
+    },
+    {
+      "file": "purchase_receipt_03.txt",
+      "doc_type": "purchase_receipt",
+      "date": "2025-10-24",
+      "total": 1937.23,
+      "supplier_or_customer": "BT Business (SYN)",
+      "flags": []
+    },
+    {
+      "file": "purchase_receipt_04.txt",
+      "doc_type": "purchase_receipt",
+      "date": "2025-07-23",
+      "total": 684.33,
+      "supplier_or_customer": "BT Business (SYN)",
+      "flags": []
+    },
+    {
+      "file": "purchase_receipt_05.txt",
+      "doc_type": "purchase_receipt",
+      "date": "2025-05-28",
+      "total": 955.15,
+      "supplier_or_customer": "Screwfix Direct (SYN)",
+      "flags": []
+    }
+  ],
+  "expected_missing": [],
+  "status": "complete"
+}
