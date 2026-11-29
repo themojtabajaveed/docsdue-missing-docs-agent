@@ -1,0 +1,39 @@
+{
+ "code": {
+  "commit": "a7d3dc97da334a841d6a562c67da778bb955aa0c",
+  "dirty": false
+ },
+ "created_utc": "2026-10-12T18:32:01+00:00",
+ "dataset": {
+  "client": "Harlow Heldout Services (SYNTHETIC)",
+  "content_sha256": "1f9bc4406d6788e53e3a603efe3d7d448fee858c1fa4f96236146c3aedfe28d1",
+  "label_provenance": "generator_by_construction: labels are the values the generator wrote into each file. Not independently reviewed; see docs/EVAL_LABELLING.md",
+  "manifest_path": "data/eval/manifests/heldout_v1.json",
+  "manifest_version": 2,
+  "name": "heldout_v1",
+  "period": [
+   "2025-04-06",
+   "2026-04-05"
+  ],
+  "samples": 248,
+  "split": "heldout",
+  "synthetic": true
+ },
+ "evidence_kind": "offline_baseline_not_ai",
+ "final": true,
+ "model_ids": null,
+ "prices": null,
+ "prompt": {
+  "system_sha256": "9dbd44ffa056d09378ef7172694e7009638dc1a4f5a046db527ddba1ba861e99",
+  "version": "v2"
+ },
+ "provider_name": "regex_baseline",
+ "provider_spec": "regex_baseline",
+ "python": "3.12.3",
+ "repeat_reason": null,
+ "run_id": "heldout_v1__regex_baseline",
+ "threshold": {
+  "auto_accept_min_confidence": 0.6,
+  "source": "provisional_default_unset"
+ }
+}
