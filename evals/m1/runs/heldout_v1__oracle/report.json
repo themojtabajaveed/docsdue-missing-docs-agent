@@ -1,0 +1,647 @@
+{
+ "meta": {
+  "code": {
+   "commit": "a7d3dc97da334a841d6a562c67da778bb955aa0c",
+   "dirty": false
+  },
+  "created_utc": "2026-10-12T18:32:01+00:00",
+  "dataset": {
+   "client": "Harlow Heldout Services (SYNTHETIC)",
+   "content_sha256": "1f9bc4406d6788e53e3a603efe3d7d448fee858c1fa4f96236146c3aedfe28d1",
+   "label_provenance": "generator_by_construction: labels are the values the generator wrote into each file. Not independently reviewed; see docs/EVAL_LABELLING.md",
+   "manifest_path": "data/eval/manifests/heldout_v1.json",
+   "manifest_version": 2,
+   "name": "heldout_v1",
+   "period": [
+    "2025-04-06",
+    "2026-04-05"
+   ],
+   "samples": 248,
+   "split": "heldout",
+   "synthetic": true
+  },
+  "evidence_kind": "harness_selftest_oracle",
+  "final": true,
+  "model_ids": "oracle-v1",
+  "prices": null,
+  "prompt": {
+   "system_sha256": "9dbd44ffa056d09378ef7172694e7009638dc1a4f5a046db527ddba1ba861e99",
+   "version": "v2"
+  },
+  "provider_name": "oracle",
+  "provider_spec": "oracle",
+  "python": "3.12.3",
+  "repeat_reason": null,
+  "run_id": "heldout_v1__oracle",
+  "threshold": {
+   "auto_accept_min_confidence": 0.6,
+   "source": "provisional_default_unset"
+  }
+ },
+ "metrics": {
+  "all_fields": {
+   "conditional": 1.0,
+   "conditional_ci95": [
+    0.9834,
+    1.0
+   ],
+   "correct": 228,
+   "end_to_end": 1.0,
+   "end_to_end_ci95": [
+    0.9834,
+    1.0
+   ]
+  },
+  "by_category": {
+   "ambiguous_date": {
+    "all_fields_accuracy_end_to_end": 1.0,
+    "all_fields_correct": 12,
+    "expected_extract": 12,
+    "failed": 0,
+    "n": 12,
+    "processed": 12,
+    "unsupported": 0
+   },
+   "british_text": {
+    "all_fields_accuracy_end_to_end": 1.0,
+    "all_fields_correct": 16,
+    "expected_extract": 16,
+    "failed": 0,
+    "n": 16,
+    "processed": 16,
+    "unsupported": 0
+   },
+   "clean": {
+    "all_fields_accuracy_end_to_end": 1.0,
+    "all_fields_correct": 24,
+    "expected_extract": 24,
+    "failed": 0,
+    "n": 24,
+    "processed": 24,
+    "unsupported": 0
+   },
+   "junk": {
+    "all_fields_accuracy_end_to_end": 1.0,
+    "all_fields_correct": 10,
+    "expected_extract": 10,
+    "failed": 0,
+    "n": 10,
+    "processed": 10,
+    "unsupported": 0
+   },
+   "null_date": {
+    "all_fields_accuracy_end_to_end": 1.0,
+    "all_fields_correct": 8,
+    "expected_extract": 8,
+    "failed": 0,
+    "n": 8,
+    "processed": 8,
+    "unsupported": 0
+   },
+   "null_total": {
+    "all_fields_accuracy_end_to_end": 1.0,
+    "all_fields_correct": 8,
+    "expected_extract": 8,
+    "failed": 0,
+    "n": 8,
+    "processed": 8,
+    "unsupported": 0
+   },
+   "numeric_date": {
+    "all_fields_accuracy_end_to_end": 1.0,
+    "all_fields_correct": 16,
+    "expected_extract": 16,
+    "failed": 0,
+    "n": 16,
+    "processed": 16,
+    "unsupported": 0
+   },
+   "ocr_noise": {
+    "all_fields_accuracy_end_to_end": 1.0,
+    "all_fields_correct": 20,
+    "expected_extract": 20,
+    "failed": 0,
+    "n": 20,
+    "processed": 20,
+    "unsupported": 0
+   },
+   "pdf_multipage": {
+    "all_fields_accuracy_end_to_end": 1.0,
+    "all_fields_correct": 14,
+    "expected_extract": 14,
+    "failed": 0,
+    "n": 14,
+    "processed": 14,
+    "unsupported": 0
+   },
+   "pdf_scanned": {
+    "all_fields_accuracy_end_to_end": 1.0,
+    "all_fields_correct": 16,
+    "expected_extract": 16,
+    "failed": 0,
+    "n": 16,
+    "processed": 16,
+    "unsupported": 0
+   },
+   "pdf_text": {
+    "all_fields_accuracy_end_to_end": 1.0,
+    "all_fields_correct": 20,
+    "expected_extract": 20,
+    "failed": 0,
+    "n": 20,
+    "processed": 20,
+    "unsupported": 0
+   },
+   "photo_jpeg": {
+    "all_fields_accuracy_end_to_end": 1.0,
+    "all_fields_correct": 20,
+    "expected_extract": 20,
+    "failed": 0,
+    "n": 20,
+    "processed": 20,
+    "unsupported": 0
+   },
+   "photo_png": {
+    "all_fields_accuracy_end_to_end": 1.0,
+    "all_fields_correct": 20,
+    "expected_extract": 20,
+    "failed": 0,
+    "n": 20,
+    "processed": 20,
+    "unsupported": 0
+   },
+   "unsupported": {
+    "all_fields_accuracy_end_to_end": null,
+    "all_fields_correct": 0,
+    "expected_extract": 0,
+    "failed": 0,
+    "n": 20,
+    "processed": 0,
+    "unsupported": 20
+   },
+   "wrong_client": {
+    "all_fields_accuracy_end_to_end": 1.0,
+    "all_fields_correct": 12,
+    "expected_extract": 12,
+    "failed": 0,
+    "n": 12,
+    "processed": 12,
+    "unsupported": 0
+   },
+   "wrong_year": {
+    "all_fields_accuracy_end_to_end": 1.0,
+    "all_fields_correct": 12,
+    "expected_extract": 12,
+    "failed": 0,
+    "n": 12,
+    "processed": 12,
+    "unsupported": 0
+   }
+  },
+  "counts": {
+   "expected_extract": 228,
+   "expected_unsupported": 20,
+   "expected_unsupported_handled_correctly": 20,
+   "expected_unsupported_not_refused_or_wrong_reason": 0,
+   "failed": 0,
+   "failed_of_expected_extract": 0,
+   "manifest_total": 248,
+   "processed": 228,
+   "processed_of_expected_extract": 228,
+   "reasons": {
+    "unsupported": {
+     "corrupt_file": 6,
+     "empty_file": 2,
+     "encrypted_pdf": 4,
+     "too_many_pages": 2,
+     "unsupported_type": 6
+    }
+   },
+   "unexpectedly_unsupported": 0,
+   "unsupported": 20
+  },
+  "failures": [
+   {
+    "category": "unsupported",
+    "detail": "OSError: image file is truncated",
+    "expected": "unsupported",
+    "id": "heldout-229",
+    "reason": "corrupt_file",
+    "status": "unsupported"
+   },
+   {
+    "category": "unsupported",
+    "detail": "signature b'PK\\x03\\x04'",
+    "expected": "unsupported",
+    "id": "heldout-230",
+    "reason": "unsupported_type",
+    "status": "unsupported"
+   },
+   {
+    "category": "unsupported",
+    "detail": "",
+    "expected": "unsupported",
+    "id": "heldout-231",
+    "reason": "encrypted_pdf",
+    "status": "unsupported"
+   },
+   {
+    "category": "unsupported",
+    "detail": "PdfStreamError: Stream has ended unexpectedly",
+    "expected": "unsupported",
+    "id": "heldout-232",
+    "reason": "corrupt_file",
+    "status": "unsupported"
+   },
+   {
+    "category": "unsupported",
+    "detail": "signature b'GIF8'",
+    "expected": "unsupported",
+    "id": "heldout-233",
+    "reason": "unsupported_type",
+    "status": "unsupported"
+   },
+   {
+    "category": "unsupported",
+    "detail": "21 pages > 20",
+    "expected": "unsupported",
+    "id": "heldout-234",
+    "reason": "too_many_pages",
+    "status": "unsupported"
+   },
+   {
+    "category": "unsupported",
+    "detail": "OSError: image file is truncated (31 bytes not processed)",
+    "expected": "unsupported",
+    "id": "heldout-235",
+    "reason": "corrupt_file",
+    "status": "unsupported"
+   },
+   {
+    "category": "unsupported",
+    "detail": "",
+    "expected": "unsupported",
+    "id": "heldout-236",
+    "reason": "encrypted_pdf",
+    "status": "unsupported"
+   },
+   {
+    "category": "unsupported",
+    "detail": "signature b'PK\\x03\\x04'",
+    "expected": "unsupported",
+    "id": "heldout-237",
+    "reason": "unsupported_type",
+    "status": "unsupported"
+   },
+   {
+    "category": "unsupported",
+    "detail": "",
+    "expected": "unsupported",
+    "id": "heldout-238",
+    "reason": "empty_file",
+    "status": "unsupported"
+   },
+   {
+    "category": "unsupported",
+    "detail": "OSError: image file is truncated",
+    "expected": "unsupported",
+    "id": "heldout-239",
+    "reason": "corrupt_file",
+    "status": "unsupported"
+   },
+   {
+    "category": "unsupported",
+    "detail": "signature b'PK\\x03\\x04'",
+    "expected": "unsupported",
+    "id": "heldout-240",
+    "reason": "unsupported_type",
+    "status": "unsupported"
+   },
+   {
+    "category": "unsupported",
+    "detail": "",
+    "expected": "unsupported",
+    "id": "heldout-241",
+    "reason": "encrypted_pdf",
+    "status": "unsupported"
+   },
+   {
+    "category": "unsupported",
+    "detail": "PdfStreamError: Stream has ended unexpectedly",
+    "expected": "unsupported",
+    "id": "heldout-242",
+    "reason": "corrupt_file",
+    "status": "unsupported"
+   },
+   {
+    "category": "unsupported",
+    "detail": "signature b'\\x7fELF'",
+    "expected": "unsupported",
+    "id": "heldout-243",
+    "reason": "unsupported_type",
+    "status": "unsupported"
+   },
+   {
+    "category": "unsupported",
+    "detail": "21 pages > 20",
+    "expected": "unsupported",
+    "id": "heldout-244",
+    "reason": "too_many_pages",
+    "status": "unsupported"
+   },
+   {
+    "category": "unsupported",
+    "detail": "OSError: image file is truncated (0 bytes not processed)",
+    "expected": "unsupported",
+    "id": "heldout-245",
+    "reason": "corrupt_file",
+    "status": "unsupported"
+   },
+   {
+    "category": "unsupported",
+    "detail": "",
+    "expected": "unsupported",
+    "id": "heldout-246",
+    "reason": "encrypted_pdf",
+    "status": "unsupported"
+   },
+   {
+    "category": "unsupported",
+    "detail": "signature b'PK\\x03\\x04'",
+    "expected": "unsupported",
+    "id": "heldout-247",
+    "reason": "unsupported_type",
+    "status": "unsupported"
+   },
+   {
+    "category": "unsupported",
+    "detail": "",
+    "expected": "unsupported",
+    "id": "heldout-248",
+    "reason": "empty_file",
+    "status": "unsupported"
+   }
+  ],
+  "field_errors": [],
+  "fields": {
+   "counterparty": {
+    "conditional": 1.0,
+    "conditional_ci95": [
+     0.9834,
+     1.0
+    ],
+    "correct": 228,
+    "counts": {
+     "correct_null": 9,
+     "correct_value": 219,
+     "hallucinated": 0,
+     "missed": 0,
+     "no_prediction": 0,
+     "wrong_value": 0
+    },
+    "end_to_end": 1.0,
+    "end_to_end_ci95": [
+     0.9834,
+     1.0
+    ],
+    "hallucination_rate_conditional": 0.0,
+    "n_truth_null": 9,
+    "n_truth_value": 219
+   },
+   "counterparty_as_printed": {
+    "conditional": 0.9474,
+    "conditional_ci95": [
+     0.9103,
+     0.9696
+    ],
+    "correct": 216,
+    "counts": {
+     "correct_null": 9,
+     "correct_value": 207,
+     "hallucinated": 0,
+     "missed": 0,
+     "no_prediction": 0,
+     "wrong_value": 12
+    },
+    "end_to_end": 0.9474,
+    "end_to_end_ci95": [
+     0.9103,
+     0.9696
+    ],
+    "note": "truth = the string actually printed in the file where it differs from the label (OCR-damaged supplier names); secondary view, the label-based row is primary"
+   },
+   "date": {
+    "conditional": 1.0,
+    "conditional_ci95": [
+     0.9834,
+     1.0
+    ],
+    "correct": 228,
+    "counts": {
+     "correct_null": 18,
+     "correct_value": 210,
+     "hallucinated": 0,
+     "missed": 0,
+     "no_prediction": 0,
+     "wrong_value": 0
+    },
+    "end_to_end": 1.0,
+    "end_to_end_ci95": [
+     0.9834,
+     1.0
+    ],
+    "hallucination_rate_conditional": 0.0,
+    "n_truth_null": 18,
+    "n_truth_value": 210
+   },
+   "doc_type": {
+    "conditional": 1.0,
+    "conditional_ci95": [
+     0.9834,
+     1.0
+    ],
+    "correct": 228,
+    "counts": {
+     "correct_null": 0,
+     "correct_value": 228,
+     "hallucinated": 0,
+     "missed": 0,
+     "no_prediction": 0,
+     "wrong_value": 0
+    },
+    "end_to_end": 1.0,
+    "end_to_end_ci95": [
+     0.9834,
+     1.0
+    ],
+    "hallucination_rate_conditional": null,
+    "n_truth_null": 0,
+    "n_truth_value": 228
+   },
+   "total": {
+    "conditional": 1.0,
+    "conditional_ci95": [
+     0.9834,
+     1.0
+    ],
+    "correct": 228,
+    "counts": {
+     "correct_null": 18,
+     "correct_value": 210,
+     "hallucinated": 0,
+     "missed": 0,
+     "no_prediction": 0,
+     "wrong_value": 0
+    },
+    "end_to_end": 1.0,
+    "end_to_end_ci95": [
+     0.9834,
+     1.0
+    ],
+    "hallucination_rate_conditional": 0.0,
+    "n_truth_null": 18,
+    "n_truth_value": 210
+   }
+  },
+  "issue_errors": [],
+  "issues": {
+   "accuracy_conditional": 1.0,
+   "accuracy_end_to_end": 1.0,
+   "confusion": {
+    "none": {
+     "no_prediction": 0,
+     "none": 194,
+     "not_a_business_doc": 0,
+     "wrong_client": 0,
+     "wrong_year": 0
+    },
+    "not_a_business_doc": {
+     "no_prediction": 0,
+     "none": 0,
+     "not_a_business_doc": 10,
+     "wrong_client": 0,
+     "wrong_year": 0
+    },
+    "wrong_client": {
+     "no_prediction": 0,
+     "none": 0,
+     "not_a_business_doc": 0,
+     "wrong_client": 12,
+     "wrong_year": 0
+    },
+    "wrong_year": {
+     "no_prediction": 0,
+     "none": 0,
+     "not_a_business_doc": 0,
+     "wrong_client": 0,
+     "wrong_year": 12
+    }
+   },
+   "false_alarm": {
+    "count": 0,
+    "of": 194,
+    "rate": 0.0
+   },
+   "issue_missed_as_none": {
+    "count": 0,
+    "note": "a document with a real problem (wrong year/client/not a business doc) that the system called fine; processed documents only",
+    "of": 34,
+    "rate": 0.0
+   },
+   "per_class": {
+    "none": {
+     "precision": 1.0,
+     "predicted": 194,
+     "recall_conditional": 1.0,
+     "recall_end_to_end": 1.0,
+     "tp": 194,
+     "truth": 194
+    },
+    "not_a_business_doc": {
+     "precision": 1.0,
+     "predicted": 10,
+     "recall_conditional": 1.0,
+     "recall_end_to_end": 1.0,
+     "tp": 10,
+     "truth": 10
+    },
+    "wrong_client": {
+     "precision": 1.0,
+     "predicted": 12,
+     "recall_conditional": 1.0,
+     "recall_end_to_end": 1.0,
+     "tp": 12,
+     "truth": 12
+    },
+    "wrong_year": {
+     "precision": 1.0,
+     "predicted": 12,
+     "recall_conditional": 1.0,
+     "recall_end_to_end": 1.0,
+     "tp": 12,
+     "truth": 12
+    }
+   }
+  },
+  "latency": {
+   "max_ms": 0.1,
+   "mean_ms": 0.0,
+   "n": 228,
+   "p50_ms": 0.0,
+   "p95_ms": 0.1
+  },
+  "processing_coverage": {
+   "ci95": [
+    0.9834,
+    1.0
+   ],
+   "of": 228,
+   "processed": 228,
+   "rate": 1.0
+  },
+  "reconciliation": {
+   "identity": "processed 228 + failed 0 + unsupported 20 = 248 vs manifest total 248",
+   "ok": true,
+   "problems": []
+  },
+  "review": {
+   "ambiguous_unclear": {
+    "auto_accepted": 12,
+    "docs": 12,
+    "rule": "documents flagged ambiguous in the manifest are 'unclear': auto-accepting one counts as a silent error even if the value matches"
+   },
+   "auto_accepted": 178,
+   "definition": "auto-accepted = processed, doc_type not 'other', date/total/counterparty all non-null, issue check says none, min confidence >= tau; everything else (incl. failures and refusals) goes to a person. silent error = auto-accepted but any field wrong or issue wrong",
+   "needs_review": 70,
+   "review_rate": 0.2823,
+   "silent_error_rate_of_all": 0.0484,
+   "silent_error_rate_of_auto_accepted": 0.0674,
+   "silent_errors": 12,
+   "tau": 0.6
+  },
+  "schema_version": 1,
+  "silent_error_ids": [
+   "heldout-167",
+   "heldout-168",
+   "heldout-169",
+   "heldout-170",
+   "heldout-171",
+   "heldout-172",
+   "heldout-173",
+   "heldout-174",
+   "heldout-175",
+   "heldout-176",
+   "heldout-177",
+   "heldout-178"
+  ],
+  "tokens_and_cost": {
+   "calls": 228,
+   "calls_with_usage": 0,
+   "complete": false,
+   "input_tokens": 0,
+   "note": "no prices supplied: cost not computed (nothing is invented)",
+   "output_tokens": 0,
+   "usd": null
+  }
+ }
+}
