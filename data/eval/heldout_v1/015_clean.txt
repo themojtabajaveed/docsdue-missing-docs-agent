@@ -1,0 +1,9 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE RECEIPT
+Date: 2025-06-07
+Supplier: Hollis Diesel (SYN)
+Billed to: Harlow Heldout Services (SYNTHETIC)
+VAT No: GB 999 9999 99 (SYN)
+Line 1 ........ 323.83
+Line 2 ........ 23.32
+Total GBP: 347.15

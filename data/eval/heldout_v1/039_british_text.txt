@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE RECEIPT
+Date: 13th March 2026
+Supplier: Hollis Diesel (SYN)
+Billed to: Harlow Heldout Services (SYNTHETIC)
+Line 1 ........ 1424.07
+Line 2 ........ 1378.08
+Grand total: £2,802.15

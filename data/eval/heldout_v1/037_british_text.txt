@@ -1,0 +1,9 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+SALES INVOICE
+Invoice date: 7th August 2025
+Customer: Oakhurst Surveyors (SYN)
+Billed to: Harlow Heldout Services (SYNTHETIC)
+VAT No: GB 999 9999 99 (SYN)
+Line 1 ........ 166.53
+Line 2 ........ 505.99
+Grand total: £672.52

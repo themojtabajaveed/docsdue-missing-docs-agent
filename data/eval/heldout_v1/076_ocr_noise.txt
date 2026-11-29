@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE INVOICE
+Issued: 2025-12-01
+Supplier: Garrow Office Supply (SYN)
+Billed to: Harlow Heldout Services (SYNTHETIC)
+Line 1 ........ 877.42
+Line 2 ........ 1305.10
+Tota1 GBP: 2182.52

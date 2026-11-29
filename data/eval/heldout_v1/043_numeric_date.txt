@@ -1,0 +1,9 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE RECEIPT
+Date: 15/02/26
+Supplier: Fenwick Hardware (SYN)
+Billed to: Harlow Heldout Services (SYNTHETIC)
+VAT No: GB 999 9999 99 (SYN)
+Line 1 ........ 2635.70
+Line 2 ........ 258.14
+Amount due: 2893.84 GBP

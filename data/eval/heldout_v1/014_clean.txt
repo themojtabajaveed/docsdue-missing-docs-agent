@@ -1,0 +1,9 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE INVOICE
+Date: 2025-06-27
+Supplier: Lathom Trade Centre (SYN)
+Billed to: Harlow Heldout Services (SYNTHETIC)
+VAT No: GB 999 9999 99 (SYN)
+Line 1 ........ 769.31
+Line 2 ........ 436.24
+Amount due: 1205.55

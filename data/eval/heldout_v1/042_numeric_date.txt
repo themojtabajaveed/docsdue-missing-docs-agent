@@ -1,0 +1,9 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE INVOICE
+Issued: 17/06/25
+Supplier: Marlow Printers (SYN)
+Billed to: Harlow Heldout Services (SYNTHETIC)
+VAT No: GB 999 9999 99 (SYN)
+Line 1 ........ 514.00
+Line 2 ........ 165.68
+Grand total: 679.68 GBP

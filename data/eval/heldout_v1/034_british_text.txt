@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+SALES INVOICE
+Issued: 31st January 2026
+Customer: Quarry Dental (SYN)
+Billed to: Harlow Heldout Services (SYNTHETIC)
+Line 1 ........ 553.99
+Line 2 ........ 185.31
+Grand total: £739.30

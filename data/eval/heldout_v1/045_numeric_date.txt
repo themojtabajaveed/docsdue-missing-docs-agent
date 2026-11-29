@@ -1,0 +1,9 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE INVOICE
+Date: 21/11/25
+Supplier: Nethergate Courier (SYN)
+Billed to: Harlow Heldout Services (SYNTHETIC)
+VAT No: GB 999 9999 99 (SYN)
+Line 1 ........ 920.98
+Line 2 ........ 1741.12
+Amount due: 2662.10 GBP

@@ -1,0 +1,9 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+SALES INVOICE
+Invoice date: 2025-04-18
+Customer: Pemberton & Rye (SYN)
+Billed to: Harlow Heldout Services (SYNTHETIC)
+VAT No: GB 999 9999 99 (SYN)
+Line 1 ........ 2862.23
+Line 2 ........ 209.90
+Grand total: 3072.13

@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+5ALES INV0ICE
+Issued: 2025-05-27
+Customer: Pemberton & Rye (5YN)
+Billed to: Harlow Heldout Services (SYNTHETIC)
+Line 1 ........ 306.21
+Line 2 ........ 1089.21
+Tota1 GBP: 1395.42

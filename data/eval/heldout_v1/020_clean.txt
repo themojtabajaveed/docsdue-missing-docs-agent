@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE INVOICE
+Invoice date: 2025-07-01
+Supplier: Lathom Trade Centre (SYN)
+Billed to: Harlow Heldout Services (SYNTHETIC)
+Line 1 ........ 1527.58
+Line 2 ........ 213.95
+Amount due: 1741.53

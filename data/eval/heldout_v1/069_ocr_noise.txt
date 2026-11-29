@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+5ALES INVOICE
+Date: 2026-02-11
+Customer: Rudgwick Lettings (5YN)
+Billed to: Harlow Heldout Services (SYNTHETIC)
+Line 1 ........ 445.42
+Line 2 ........ 1122.48
+Tota1 GBP: 1567.90

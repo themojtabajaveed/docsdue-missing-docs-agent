@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE RECEIPT
+Paid on: 29th September 2025
+Supplier: Hollis Diesel (SYN)
+Billed to: Harlow Heldout Services (SYNTHETIC)
+Line 1 ........ 672.09
+Line 2 ........ 2186.05
+Grand total: £2,858.14

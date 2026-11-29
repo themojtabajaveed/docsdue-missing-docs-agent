@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE INVOICE
+Issued: 2025-09-15
+Supplier: Ivywell Broadband (SYN)
+Billed to: Harlow Heldout Services (SYNTHETIC)
+Line 1 ........ 698.18
+Line 2 ........ 248.53
+Grand total: 946.71

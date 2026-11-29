@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE RECEIPT
+Date: 2025-06-20
+Supplier: Lathom Trade Centre (5YN)
+Billed to: Harlow Heldout Services (SYNTHETIC)
+Line 1 ........ 26.97
+Line 2 ........ 559.37
+Tota1 GBP: 586.34

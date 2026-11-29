@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE RECEIPT
+Date: 2026-01-21
+Supplier: Jessop Packaging (SYN)
+Billed to: Harlow Heldout Services (SYNTHETIC)
+Line 1 ........ 356.19
+Line 2 ........ 632.92
+Tota1 GBP: 989.11

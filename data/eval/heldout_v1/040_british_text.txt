@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+SALES INVOICE
+Issued: 16th March 2026
+Customer: Thornley Architects (SYN)
+Billed to: Harlow Heldout Services (SYNTHETIC)
+Line 1 ........ 384.90
+Line 2 ........ 766.67
+Total GBP: £1,151.57

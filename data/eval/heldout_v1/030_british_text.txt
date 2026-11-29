@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE RECEIPT
+Paid on: 14th February 2026
+Supplier: Kilner Cloud (SYN)
+Billed to: Harlow Heldout Services (SYNTHETIC)
+Line 1 ........ 671.12
+Line 2 ........ 976.53
+Total GBP: £1,647.65

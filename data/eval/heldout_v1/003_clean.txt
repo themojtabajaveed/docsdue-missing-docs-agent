@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE RECEIPT
+Paid on: 2026-01-21
+Supplier: Garrow Office Supply (SYN)
+Billed to: Harlow Heldout Services (SYNTHETIC)
+Line 1 ........ 160.22
+Line 2 ........ 1101.34
+Amount due: 1261.56

@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+5ALES INVOICE
+Date: 2025-09-07
+Customer: 0akhurst Surveyors (SYN)
+Billed to: Harlow Heldout Services (SYNTHETIC)
+Line 1 ........ 1288.89
+Line 2 ........ 414.78
+Tota1 GBP: 1703.67

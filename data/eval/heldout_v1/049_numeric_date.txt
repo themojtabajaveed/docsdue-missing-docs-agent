@@ -1,0 +1,9 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE RECEIPT
+Date: 17/08/25
+Supplier: Garrow Office Supply (SYN)
+Billed to: Harlow Heldout Services (SYNTHETIC)
+VAT No: GB 999 9999 99 (SYN)
+Line 1 ........ 944.91
+Line 2 ........ 290.23
+Total GBP: 1235.14 GBP

@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+SALES INVOICE
+Invoice date: 2026-01-23
+Customer: Oakhurst Surveyors (SYN)
+Billed to: Harlow Heldout Services (SYNTHETIC)
+Line 1 ........ 65.32
+Line 2 ........ 2850.37
+Tota1 GBP: 2915.69

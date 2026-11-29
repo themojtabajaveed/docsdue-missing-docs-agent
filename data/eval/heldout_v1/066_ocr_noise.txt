@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+SALES INVOICE
+Date: 2025-05-18
+Customer: Sandown Care (SYN)
+Billed to: Harlow Heldout Services (SYNTHETIC)
+Line 1 ........ 49.23
+Line 2 ........ 335.51
+Tota1 GBP: 384.74

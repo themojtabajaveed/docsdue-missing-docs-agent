@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHA5E INVOICE
+Issued: 2025-06-09
+Supplier: Nethergate Courier (SYN)
+Billed to: Harlow Heldout Services (SYNTHETIC)
+Line 1 ........ 2429.95
+Line 2 ........ 542.59
+Tota1 GBP: 2972.54

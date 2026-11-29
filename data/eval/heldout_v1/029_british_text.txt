@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE INVOICE
+Date: 29th June 2025
+Supplier: Lathom Trade Centre (SYN)
+Billed to: Harlow Heldout Services (SYNTHETIC)
+Line 1 ........ 219.91
+Line 2 ........ 1310.94
+Total GBP: £1,530.85

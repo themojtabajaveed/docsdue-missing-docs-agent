@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+SALES INVOICE
+Invoice date: 2025-08-06
+Customer: Quarry Dental (SYN)
+Billed to: Harlow Heldout Services (SYNTHETIC)
+Line 1 ........ 345.53
+Line 2 ........ 435.10
+Amount due: 780.63

@@ -1,0 +1,9 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHA5E INV0ICE
+Issued: 2025-08-11
+Supplier: Ki1ner Cloud (5YN)
+Billed to: Harlow Heldout Services (SYNTHETIC)
+VAT No: GB 999 9999 99 (SYN)
+Line 1 ........ 575.33
+Line 2 ........ 17.72
+Tota1 GBP: 593.05

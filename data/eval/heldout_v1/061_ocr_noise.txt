@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHA5E INV0ICE
+Invoice date: 2025-10-17
+Supplier: Ho1lis Diesel (5YN)
+Billed to: Harlow Heldout Services (SYNTHETIC)
+Line 1 ........ 734.90
+Line 2 ........ 2126.64
+Tota1 GBP: 2861.54
