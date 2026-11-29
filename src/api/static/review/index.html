@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>{{product}}: review</title>
+<link rel="stylesheet" href="/review/static/app.css">
+<script src="/review/static/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="shell">
+  <nav class="rail" aria-label="Main">
+    <p class="mark">{{symbol}}<span class="visually-hidden">{{product}}</span></p>
+    <a href="#/queue" data-nav="queue"><span class="ico" aria-hidden="true">&#9636;</span><span>Queue</span></a>
+    <a href="#/clients" data-nav="clients"><span class="ico" aria-hidden="true">&#9827;</span><span>Clients</span></a>
+    <a href="#/drafts" data-nav="drafts"><span class="ico" aria-hidden="true">&#9993;</span><span>Drafts</span></a>
+    <a href="#/history" data-nav="history"><span class="ico" aria-hidden="true">&#9719;</span><span>History</span></a>
+    <p class="me" id="me" title=""></p>
+  </nav>
+  <div class="page">
+    <div id="status" class="status" role="status" aria-live="polite"></div>
+    <main id="main" tabindex="-1">
+      <noscript><p>This screen needs JavaScript. The client upload page works without it.</p></noscript>
+      <p id="boot">Loading…</p>
+    </main>
+    <footer class="foot">Synthetic demo data · runs on this machine only · the system never sends email: you send an approved chase from your own mailbox</footer>
+  </div>
+</div>
+</body>
+</html>
