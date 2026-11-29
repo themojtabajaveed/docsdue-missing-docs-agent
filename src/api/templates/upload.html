@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block title %}{% if errors %}Error: {% endif %}Send documents to {{ practice }}{% endblock %}
+{% block main %}
+{% if errors %}
+<div class="error-summary" role="alert" aria-labelledby="error-title" tabindex="-1">
+  <h2 id="error-title">There is a problem</h2>
+  <ul>{% for e in errors %}<li><a href="#files">{{ e }}</a></li>{% endfor %}</ul>
+</div>
+{% endif %}
+{% if received %}
+<div class="notice" role="status"><h2>Received</h2><ul>{% for r in received %}<li>{{ r }}</li>{% endfor %}</ul></div>
+{% endif %}
+<h1>Send documents to {{ practice }}</h1>
+<p>For the period <strong>{{ period }}</strong>.</p>
+{% if remaining > 0 %}
+<form method="post" action="/u/{{ token }}/files" enctype="multipart/form-data" novalidate>
+  <div class="field{% if errors %} field-error{% endif %}">
+    <label for="files">Choose files</label>
+    <p class="hint" id="files-hint">PDF, PNG, JPEG photos or CSV files. Up to 20 MB each, and up to {{ max_files }} at a time. You can send {{ remaining }} more {{ "file" if remaining == 1 else "files" }} with this link. You can take a photo with your phone.</p>
+    <input id="files" name="files" type="file" multiple accept=".pdf,.png,.jpg,.jpeg,.csv,application/pdf,image/png,image/jpeg,text/csv" aria-describedby="files-hint">
+  </div>
+  <button type="submit">Send files</button>
+</form>
+{% else %}
+<p class="notice">This link has received all the files it can take. Ask your accountant if you need to send more.</p>
+{% endif %}
+<p class="small">This link works until {{ expires }}.</p>
+<section aria-labelledby="sent-title" id="received">
+  <h2 id="sent-title">Files you have sent</h2>
+  {% if files %}
+  <ul class="files">
+    {% for f in files %}
+    <li class="file state-{{ f.state }}"><span class="name">{{ f.filename }}</span> <span class="label">{{ f.label }}</span><span class="msg">{{ f.message }}</span></li>
+    {% endfor %}
+  </ul>
+  {% if pending %}<p>Checking usually takes less than a minute. <a href="/u/{{ token }}">Check again</a></p>{% endif %}
+  {% else %}
+  <p>None yet.</p>
+  {% endif %}
+</section>
+{% endblock %}

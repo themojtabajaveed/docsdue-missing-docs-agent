@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block title %}{% if error %}Error: {% endif %}Enter your access code{% endblock %}
+{% block main %}
+{% if error %}
+<div class="error-summary" role="alert" aria-labelledby="error-title" tabindex="-1">
+  <h2 id="error-title">There is a problem</h2>
+  <ul><li><a href="#code">{{ error }}</a></li></ul>
+</div>
+{% endif %}
+<h1>Enter your access code</h1>
+<form method="post" action="/u/{{ token }}/code" novalidate>
+  <div class="field{% if error %} field-error{% endif %}">
+    <label for="code">Access code</label>
+    <p class="hint" id="code-hint">Your accountant sent you this code separately from the link, for example in a text message. It has 8 letters and numbers.</p>
+    {% if error %}<p class="error-text" id="code-error"><span class="visually-hidden">Error:</span> {{ error }}</p>{% endif %}
+    <input id="code" name="code" type="text" inputmode="text" autocomplete="one-time-code" autocapitalize="characters" spellcheck="false" maxlength="16"
+           aria-describedby="code-hint{% if error %} code-error{% endif %}" required>
+  </div>
+  <button type="submit">Continue</button>
+</form>
+<p class="small">After 5 wrong attempts the link is locked to protect your documents.</p>
+{% endblock %}

@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex, nofollow">
+<title>{% block title %}{% endblock %}</title>
+<link rel="stylesheet" href="/u/static/upload.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the main content</a>
+<header class="bar"><p class="brand">Secure document upload</p></header>
+<main id="main" tabindex="-1">
+{% block main %}{% endblock %}
+</main>
+<footer class="foot"><p>Anyone who has this link can send files to it, so please do not share it. Files are checked for viruses before anyone opens them.</p></footer>
+</body>
+</html>
