@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE RECEIPT
+Paid on: 2024-06-30
+Supplier: Corvin Stationery (SYN)
+Billed to: Marlowe Dev Trading (SYNTHETIC)
+Line 1 ........ 682.79
+Line 2 ........ 2453.73
+Total GBP: 3136.52

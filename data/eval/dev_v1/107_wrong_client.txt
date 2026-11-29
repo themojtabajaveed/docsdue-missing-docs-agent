@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE RECEIPT
+Paid on: 2025-05-23
+Supplier: Greystone Telecom (SYN)
+Billed to: Orchard Lane Cafe Ltd (SYNTHETIC)
+Line 1 ........ 2674.61
+Line 2 ........ 13.93
+Grand total: 2688.54

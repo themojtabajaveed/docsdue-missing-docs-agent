@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE INVOICE
+Invoice date: 2026-01-22
+Supplier: Greystone Telecom (SYN)
+Billed to: Ridgeway Plumbing Ltd (SYNTHETIC)
+Line 1 ........ 747.41
+Line 2 ........ 2065.07
+Grand total: 2812.48
