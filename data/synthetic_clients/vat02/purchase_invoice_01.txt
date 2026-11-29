@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL DATA - NOT A REAL TRANSACTION ***
+PURCHASE INVOICE
+Number: VAT02-PUR-001
+Date: 2026-02-26
+Supplier: Adobe Subscription (SYN)
+Total GBP: 1967.6
+VAT 20%: 327.93
+[Photo quality: poor. Supplier VAT number not visible]

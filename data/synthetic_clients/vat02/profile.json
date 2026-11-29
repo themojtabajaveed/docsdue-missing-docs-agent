@@ -1,0 +1,12 @@
+{
+  "synthetic": true,
+  "id": "vat02",
+  "name": "Harbour Fitness Ltd (SYNTHETIC)",
+  "client_type": "vat_quarterly",
+  "flags": {
+    "vat_scheme": "standard",
+    "issued_credit_notes": true
+  },
+  "first_period": "2026-01",
+  "months": 3
+}

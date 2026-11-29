@@ -1,0 +1,103 @@
+{
+  "synthetic": true,
+  "note": "March statement + credit note missing; one purchase invoice has NO VAT number (unclear/invalid for reclaim)",
+  "present": [
+    {
+      "file": "bank_2026-01.csv",
+      "doc_type": "bank_statement",
+      "period": "2026-01"
+    },
+    {
+      "file": "bank_2026-02.csv",
+      "doc_type": "bank_statement",
+      "period": "2026-02"
+    },
+    {
+      "file": "sales_invoice_01.txt",
+      "doc_type": "sales_invoice",
+      "date": "2026-03-17",
+      "total": 1022.53,
+      "supplier_or_customer": "Meridian Estates (SYN)",
+      "flags": []
+    },
+    {
+      "file": "sales_invoice_02.txt",
+      "doc_type": "sales_invoice",
+      "date": "2026-03-01",
+      "total": 702.89,
+      "supplier_or_customer": "Northgate Dental (SYN)",
+      "flags": []
+    },
+    {
+      "file": "sales_invoice_03.txt",
+      "doc_type": "sales_invoice",
+      "date": "2026-03-26",
+      "total": 1962.79,
+      "supplier_or_customer": "Foxley Homes (SYN)",
+      "flags": []
+    },
+    {
+      "file": "sales_invoice_04.txt",
+      "doc_type": "sales_invoice",
+      "date": "2026-01-17",
+      "total": 310.42,
+      "supplier_or_customer": "Meridian Estates (SYN)",
+      "flags": []
+    },
+    {
+      "file": "sales_invoice_05.txt",
+      "doc_type": "sales_invoice",
+      "date": "2026-01-17",
+      "total": 623.87,
+      "supplier_or_customer": "Penrose Cafe (SYN)",
+      "flags": []
+    },
+    {
+      "file": "purchase_invoice_01.txt",
+      "doc_type": "purchase_invoice",
+      "date": "2026-02-26",
+      "total": 1967.6,
+      "supplier_or_customer": "Adobe Subscription (SYN)",
+      "flags": [
+        "no_vat_number"
+      ]
+    },
+    {
+      "file": "purchase_invoice_02.txt",
+      "doc_type": "purchase_invoice",
+      "date": "2026-02-15",
+      "total": 244.91,
+      "supplier_or_customer": "Shell Fuel (SYN)",
+      "flags": []
+    },
+    {
+      "file": "purchase_invoice_03.txt",
+      "doc_type": "purchase_invoice",
+      "date": "2026-03-08",
+      "total": 629.11,
+      "supplier_or_customer": "Costa Meeting (SYN)",
+      "flags": []
+    },
+    {
+      "file": "purchase_invoice_04.txt",
+      "doc_type": "purchase_invoice",
+      "date": "2026-02-03",
+      "total": 1660.66,
+      "supplier_or_customer": "BT Business (SYN)",
+      "flags": []
+    },
+    {
+      "file": "purchase_invoice_05.txt",
+      "doc_type": "purchase_invoice",
+      "date": "2026-03-25",
+      "total": 2380.52,
+      "supplier_or_customer": "Costa Meeting (SYN)",
+      "flags": []
+    }
+  ],
+  "expected_missing": [
+    "bank_statement:2026-03",
+    "credit_note"
+  ],
+  "status": "incomplete"
+}
