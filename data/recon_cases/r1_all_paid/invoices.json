@@ -1,0 +1,44 @@
+[
+  {
+    "file": "sales_invoice_01.txt",
+    "doc_type": "sales_invoice",
+    "date": "2026-02-24",
+    "total": 2175.1,
+    "counterparty": "Calder & Webb (SYN)"
+  },
+  {
+    "file": "purchase_invoice_02.txt",
+    "doc_type": "purchase_invoice",
+    "date": "2026-02-07",
+    "total": 1308.98,
+    "counterparty": "BT Business (SYN)"
+  },
+  {
+    "file": "sales_invoice_03.txt",
+    "doc_type": "sales_invoice",
+    "date": "2026-01-31",
+    "total": 2025.44,
+    "counterparty": "Meridian Estates (SYN)"
+  },
+  {
+    "file": "purchase_invoice_04.txt",
+    "doc_type": "purchase_invoice",
+    "date": "2026-01-20",
+    "total": 307.78,
+    "counterparty": "Toolstation (SYN)"
+  },
+  {
+    "file": "sales_invoice_05.txt",
+    "doc_type": "sales_invoice",
+    "date": "2026-02-26",
+    "total": 1383.64,
+    "counterparty": "Meridian Estates (SYN)"
+  },
+  {
+    "file": "purchase_invoice_06.txt",
+    "doc_type": "purchase_invoice",
+    "date": "2026-01-26",
+    "total": 1520.96,
+    "counterparty": "Screwfix Direct (SYN)"
+  }
+]

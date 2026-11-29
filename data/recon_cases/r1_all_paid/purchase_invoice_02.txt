@@ -1,0 +1,5 @@
+*** SYNTHETIC ***
+PURCHASE INVOICE
+Date: 2026-02-07
+Supplier: BT Business (SYN)
+Total GBP: 1308.98

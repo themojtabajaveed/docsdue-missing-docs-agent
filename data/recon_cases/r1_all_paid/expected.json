@@ -1,0 +1,14 @@
+{
+  "synthetic": true,
+  "matched": [
+    "sales_invoice_01.txt",
+    "purchase_invoice_02.txt",
+    "sales_invoice_03.txt",
+    "purchase_invoice_04.txt",
+    "sales_invoice_05.txt",
+    "purchase_invoice_06.txt"
+  ],
+  "unmatched": [],
+  "duplicates": [],
+  "orphans": []
+}
