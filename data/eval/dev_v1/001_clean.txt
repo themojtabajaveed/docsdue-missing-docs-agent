@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+SALES INVOICE
+Date: 2025-12-19
+Customer: Cardew Dental (SYN)
+Billed to: Marlowe Dev Trading (SYNTHETIC)
+Line 1 ........ 948.86
+Line 2 ........ 863.27
+Total GBP: 1812.13

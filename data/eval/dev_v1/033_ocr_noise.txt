@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE RECEIPT
+Paid on: 2025-05-06
+Supplier: Wex1ey Packaging (5YN)
+Billed to: Marlowe Dev Trading (SYNTHETIC)
+Line 1 ........ 1192.43
+Line 2 ........ 475.15
+Tota1 GBP: 1667.58

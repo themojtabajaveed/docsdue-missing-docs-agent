@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+SALES INVOICE
+Date: 2025-12-03
+Customer: Brook & Hale (SYN)
+Billed to: Marlowe Dev Trading (SYNTHETIC)
+Line 1 ........ 718.37
+Line 2 ........ 480.71
+Total GBP: 1199.08

@@ -1,0 +1,9 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE INV0ICE
+Date: 2025-09-23
+Supplier: Ambrose Trade Supp1ies (SYN)
+Billed to: Marlowe Dev Trading (SYNTHETIC)
+VAT No: GB 999 9999 99 (SYN)
+Line 1 ........ 29.85
+Line 2 ........ 2987.58
+Tota1 GBP: 3017.43

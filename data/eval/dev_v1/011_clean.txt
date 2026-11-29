@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE INVOICE
+Issued: 2025-07-26
+Supplier: Wexley Packaging (SYN)
+Billed to: Marlowe Dev Trading (SYNTHETIC)
+Line 1 ........ 1591.23
+Line 2 ........ 96.26
+Total GBP: 1687.49

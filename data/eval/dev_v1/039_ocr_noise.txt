@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE RECEIPT
+Date: 2026-01-05
+Supplier: Corvin 5tationery (SYN)
+Billed to: Marlowe Dev Trading (SYNTHETIC)
+Line 1 ........ 92.07
+Line 2 ........ 59.49
+Tota1 GBP: 151.56

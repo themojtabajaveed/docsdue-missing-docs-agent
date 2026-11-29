@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE INVOICE
+Invoice date: 2025-07-22
+Supplier: Greystone Telecom (SYN)
+Billed to: Marlowe Dev Trading (SYNTHETIC)
+Line 1 ........ 291.76
+Line 2 ........ 1344.32
+Grand total: 1636.08

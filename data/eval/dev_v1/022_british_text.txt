@@ -1,0 +1,9 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE INVOICE
+Issued: 25th November 2025
+Supplier: Pellam Fuels (SYN)
+Billed to: Marlowe Dev Trading (SYNTHETIC)
+VAT No: GB 999 9999 99 (SYN)
+Line 1 ........ 1325.27
+Line 2 ........ 1640.58
+Grand total: £2,965.85

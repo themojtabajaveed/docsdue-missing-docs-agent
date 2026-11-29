@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE RECEIPT
+Paid on: 10/08/25
+Supplier: Greystone Telecom (SYN)
+Billed to: Marlowe Dev Trading (SYNTHETIC)
+Line 1 ........ 426.12
+Line 2 ........ 199.84
+Amount due: 625.96 GBP

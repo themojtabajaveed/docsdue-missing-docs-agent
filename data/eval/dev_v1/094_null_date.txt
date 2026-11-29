@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+SALES INVOICE
+Invoice date: ________
+Customer: Brook & Hale (SYN)
+Billed to: Marlowe Dev Trading (SYNTHETIC)
+Line 1 ........ 1411.43
+Line 2 ........ 1115.20
+Grand total: 2526.63

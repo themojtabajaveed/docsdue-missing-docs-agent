@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE INVOICE
+Issued: 2025-10-16
+Supplier: Ambrose Trade Supplies (SYN)
+Billed to: Marlowe Dev Trading (SYNTHETIC)
+Line 1 ........ 46.25
+Line 2 ........ 51.69
+Total GBP: 97.94

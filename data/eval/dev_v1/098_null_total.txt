@@ -1,0 +1,6 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+SALES INVOICE
+Issued: 2025-06-30
+Customer: Cardew Dental (SYN)
+Billed to: Marlowe Dev Trading (SYNTHETIC)
+Amount due: ________

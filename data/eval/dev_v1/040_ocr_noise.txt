@@ -1,0 +1,9 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+5ALES INV0ICE
+Date: 2025-10-31
+Customer: Dunmore Lettings (5YN)
+Billed to: Marlowe Dev Trading (SYNTHETIC)
+VAT No: GB 999 9999 99 (SYN)
+Line 1 ........ 2354.47
+Line 2 ........ 794.78
+Tota1 GBP: 3149.25

@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+SALES INVOICE
+Date: 2024-09-11
+Customer: Elmstead Care (SYN)
+Billed to: Marlowe Dev Trading (SYNTHETIC)
+Line 1 ........ 1013.54
+Line 2 ........ 149.82
+Amount due: 1163.36

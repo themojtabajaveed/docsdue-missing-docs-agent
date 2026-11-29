@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE RECEIPT
+Paid on: 30th September 2025
+Supplier: Tarn Software (SYN)
+Billed to: Marlowe Dev Trading (SYNTHETIC)
+Line 1 ........ 296.73
+Line 2 ........ 42.15
+Amount due: £338.88

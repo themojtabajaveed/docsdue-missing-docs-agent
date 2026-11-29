@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE INVOICE
+Invoice date: 20/12/25
+Supplier: Tarn Software (SYN)
+Billed to: Marlowe Dev Trading (SYNTHETIC)
+Line 1 ........ 231.39
+Line 2 ........ 2204.34
+Total GBP: 2435.73 GBP

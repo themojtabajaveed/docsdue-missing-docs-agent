@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE RECEIPT
+Date: 2025-08-19
+Supplier: Ha1den Tools (SYN)
+Billed to: Marlowe Dev Trading (SYNTHETIC)
+Line 1 ........ 1361.28
+Line 2 ........ 683.13
+Tota1 GBP: 2044.41

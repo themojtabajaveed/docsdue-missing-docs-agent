@@ -1,0 +1,9 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE INVOICE
+Invoice date: 2026-02-21
+Supplier: Greystone Telecom (SYN)
+Billed to: Marlowe Dev Trading (SYNTHETIC)
+VAT No: GB 999 9999 99 (SYN)
+Line 1 ........ 1861.27
+Line 2 ........ 806.14
+Total GBP: 2667.41

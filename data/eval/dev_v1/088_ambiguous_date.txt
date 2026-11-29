@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+SALES INVOICE
+Issued: 06/01/26
+Customer: Elmstead Care (SYN)
+Billed to: Marlowe Dev Trading (SYNTHETIC)
+Line 1 ........ 170.99
+Line 2 ........ 1023.74
+Grand total: 1194.73 GBP

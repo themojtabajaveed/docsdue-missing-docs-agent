@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+5ALES INV0ICE
+Issued: 2025-06-15
+Customer: Elmstead Care (SYN)
+Billed to: Marlowe Dev Trading (SYNTHETIC)
+Line 1 ........ 33.24
+Line 2 ........ 2614.87
+Tota1 GBP: 2648.11

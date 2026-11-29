@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+SALES INVOICE
+Invoice date: 2025-10-23
+Customer: Ashby Surveyors (SYN)
+Billed to: Marlowe Dev Trading (SYNTHETIC)
+Line 1 ........ 2177.54
+Line 2 ........ 439.15
+Total GBP: 2616.69

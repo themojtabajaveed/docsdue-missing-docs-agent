@@ -1,0 +1,7 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE RECEIPT
+Supplier: Ambrose Trade Supplies (SYN)
+Billed to: Marlowe Dev Trading (SYNTHETIC)
+Line 1 ........ 172.74
+Line 2 ........ 767.39
+Total GBP: 940.13

@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE INVOICE
+Issued: 25th November 2025
+Supplier: Linwood Print (SYN)
+Billed to: Marlowe Dev Trading (SYNTHETIC)
+Line 1 ........ 1127.59
+Line 2 ........ 1972.89
+Amount due: £3,100.48

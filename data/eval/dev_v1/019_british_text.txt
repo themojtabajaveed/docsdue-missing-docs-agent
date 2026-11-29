@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE INVOICE
+Invoice date: 13th March 2026
+Supplier: Linwood Print (SYN)
+Billed to: Marlowe Dev Trading (SYNTHETIC)
+Line 1 ........ 69.78
+Line 2 ........ 26.34
+Total GBP: £96.12

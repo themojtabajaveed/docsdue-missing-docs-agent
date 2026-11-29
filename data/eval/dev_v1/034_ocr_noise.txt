@@ -1,0 +1,9 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+5ALES INVOICE
+Date: 2025-10-03
+Customer: Brook & Ha1e (SYN)
+Billed to: Marlowe Dev Trading (SYNTHETIC)
+VAT No: GB 999 9999 99 (SYN)
+Line 1 ........ 982.10
+Line 2 ........ 2203.03
+Tota1 GBP: 3185.13

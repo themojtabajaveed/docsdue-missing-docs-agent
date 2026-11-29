@@ -1,0 +1,6 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE INVOICE
+Issued: 2025-11-03
+Supplier: Tarn Software (SYN)
+Billed to: Marlowe Dev Trading (SYNTHETIC)
+Total GBP: ________

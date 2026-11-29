@@ -1,0 +1,7 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+SALES INVOICE
+Customer: Dunmore Lettings (SYN)
+Billed to: Marlowe Dev Trading (SYNTHETIC)
+Line 1 ........ 456.35
+Line 2 ........ 2122.54
+Amount due: 2578.89

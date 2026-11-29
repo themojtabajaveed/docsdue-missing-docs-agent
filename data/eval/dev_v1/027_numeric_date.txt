@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHASE INVOICE
+Issued: 29/01/26
+Supplier: Halden Tools (SYN)
+Billed to: Marlowe Dev Trading (SYNTHETIC)
+Line 1 ........ 558.54
+Line 2 ........ 2471.37
+Grand total: 3029.91 GBP

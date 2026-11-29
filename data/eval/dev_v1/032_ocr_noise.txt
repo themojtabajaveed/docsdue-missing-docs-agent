@@ -1,0 +1,8 @@
+*** SYNTHETIC DOCUMENT - FICTIONAL ***
+PURCHA5E INV0ICE
+Issued: 2025-12-22
+Supplier: Linwood Print (5YN)
+Billed to: Marlowe Dev Trading (SYNTHETIC)
+Line 1 ........ 482.80
+Line 2 ........ 1229.22
+Tota1 GBP: 1712.02
