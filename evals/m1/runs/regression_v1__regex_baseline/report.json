@@ -1,0 +1,711 @@
+{
+ "meta": {
+  "code": {
+   "commit": "5f739c3f8a9164717ad5b5d2d3bea309ca5559e8",
+   "dirty": false
+  },
+  "created_utc": "2026-10-11T18:45:23+00:00",
+  "dataset": {
+   "client": "Evalset Client (SYNTHETIC)",
+   "content_sha256": "caa3da41b0ee426c6c86785f837e819fe21f4ab952b9b37662e25b4a98e864d0",
+   "label_provenance": "legacy_by_construction: labels written by scripts/generate_evalset.py (seed 2026) in M0 and left unchanged. Not independently reviewed",
+   "manifest_path": "data/eval/manifests/regression_v1.json",
+   "manifest_version": 1,
+   "name": "regression_v1",
+   "period": [
+    "2025-04-06",
+    "2026-04-05"
+   ],
+   "samples": 53,
+   "split": "regression",
+   "synthetic": true
+  },
+  "evidence_kind": "offline_baseline_not_ai",
+  "final": false,
+  "model_ids": null,
+  "prices": null,
+  "prompt": {
+   "system_sha256": "9dbd44ffa056d09378ef7172694e7009638dc1a4f5a046db527ddba1ba861e99",
+   "version": "v2"
+  },
+  "provider_name": "regex_baseline",
+  "provider_spec": "regex_baseline",
+  "python": "3.12.3",
+  "repeat_reason": null,
+  "run_id": "regression_v1__regex_baseline",
+  "threshold": {
+   "auto_accept_min_confidence": 0.6,
+   "source": "provisional_default_unset"
+  }
+ },
+ "metrics": {
+  "all_fields": {
+   "conditional": 0.5714,
+   "conditional_ci95": [
+    0.4086,
+    0.7202
+   ],
+   "correct": 20,
+   "end_to_end": 0.3774,
+   "end_to_end_ci95": [
+    0.2594,
+    0.5119
+   ]
+  },
+  "by_category": {
+   "british_text_date": {
+    "all_fields_accuracy_end_to_end": 0.0,
+    "all_fields_correct": 0,
+    "expected_extract": 7,
+    "failed": 0,
+    "n": 7,
+    "processed": 7,
+    "unsupported": 0
+   },
+   "clean": {
+    "all_fields_accuracy_end_to_end": 1.0,
+    "all_fields_correct": 20,
+    "expected_extract": 20,
+    "failed": 0,
+    "n": 20,
+    "processed": 20,
+    "unsupported": 0
+   },
+   "clean_img": {
+    "all_fields_accuracy_end_to_end": 0.0,
+    "all_fields_correct": 0,
+    "expected_extract": 4,
+    "failed": 4,
+    "n": 4,
+    "processed": 0,
+    "unsupported": 0
+   },
+   "junk": {
+    "all_fields_accuracy_end_to_end": 0.0,
+    "all_fields_correct": 0,
+    "expected_extract": 4,
+    "failed": 4,
+    "n": 4,
+    "processed": 0,
+    "unsupported": 0
+   },
+   "numeric_date": {
+    "all_fields_accuracy_end_to_end": 0.0,
+    "all_fields_correct": 0,
+    "expected_extract": 7,
+    "failed": 0,
+    "n": 7,
+    "processed": 7,
+    "unsupported": 0
+   },
+   "ocr_noise": {
+    "all_fields_accuracy_end_to_end": 0.0,
+    "all_fields_correct": 0,
+    "expected_extract": 7,
+    "failed": 6,
+    "n": 7,
+    "processed": 1,
+    "unsupported": 0
+   },
+   "ocr_noise_img": {
+    "all_fields_accuracy_end_to_end": 0.0,
+    "all_fields_correct": 0,
+    "expected_extract": 4,
+    "failed": 4,
+    "n": 4,
+    "processed": 0,
+    "unsupported": 0
+   }
+  },
+  "counts": {
+   "expected_extract": 53,
+   "expected_unsupported": 0,
+   "expected_unsupported_handled_correctly": 0,
+   "expected_unsupported_not_refused_or_wrong_reason": 0,
+   "failed": 18,
+   "failed_of_expected_extract": 18,
+   "manifest_total": 53,
+   "processed": 35,
+   "processed_of_expected_extract": 35,
+   "reasons": {
+    "failed": {
+     "provider_cannot_take_input": 8,
+     "schema_invalid": 10
+    }
+   },
+   "unexpectedly_unsupported": 0,
+   "unsupported": 0
+  },
+  "failures": [
+   {
+    "category": "ocr_noise",
+    "detail": "doc_type 'sales_inv0ice' not in vocabulary",
+    "expected": "extract",
+    "id": "reg-doc23_sales_invoice_ocr_noise",
+    "reason": "schema_invalid",
+    "status": "failed"
+   },
+   {
+    "category": "ocr_noise",
+    "detail": "doc_type 'purchase_inv0ice' not in vocabulary",
+    "expected": "extract",
+    "id": "reg-doc24_purchase_invoice_ocr_noise",
+    "reason": "schema_invalid",
+    "status": "failed"
+   },
+   {
+    "category": "ocr_noise",
+    "detail": "doc_type 'sales_inv0ice' not in vocabulary",
+    "expected": "extract",
+    "id": "reg-doc26_sales_invoice_ocr_noise",
+    "reason": "schema_invalid",
+    "status": "failed"
+   },
+   {
+    "category": "ocr_noise",
+    "detail": "doc_type 'purcha5e_invoice' not in vocabulary",
+    "expected": "extract",
+    "id": "reg-doc27_purchase_invoice_ocr_noise",
+    "reason": "schema_invalid",
+    "status": "failed"
+   },
+   {
+    "category": "ocr_noise",
+    "detail": "doc_type 'purcha5e_receipt' not in vocabulary",
+    "expected": "extract",
+    "id": "reg-doc28_purchase_receipt_ocr_noise",
+    "reason": "schema_invalid",
+    "status": "failed"
+   },
+   {
+    "category": "ocr_noise",
+    "detail": "doc_type 'sales_inv0ice' not in vocabulary",
+    "expected": "extract",
+    "id": "reg-doc29_sales_invoice_ocr_noise",
+    "reason": "schema_invalid",
+    "status": "failed"
+   },
+   {
+    "category": "clean_img",
+    "detail": "provider 'regex_baseline' does not accept image/png; nothing was sent",
+    "expected": "extract",
+    "id": "reg-doc30_sales_invoice_clean_img",
+    "reason": "provider_cannot_take_input",
+    "status": "failed"
+   },
+   {
+    "category": "clean_img",
+    "detail": "provider 'regex_baseline' does not accept image/png; nothing was sent",
+    "expected": "extract",
+    "id": "reg-doc31_purchase_invoice_clean_img",
+    "reason": "provider_cannot_take_input",
+    "status": "failed"
+   },
+   {
+    "category": "ocr_noise_img",
+    "detail": "provider 'regex_baseline' does not accept image/png; nothing was sent",
+    "expected": "extract",
+    "id": "reg-doc32_purchase_receipt_ocr_noise_img",
+    "reason": "provider_cannot_take_input",
+    "status": "failed"
+   },
+   {
+    "category": "ocr_noise_img",
+    "detail": "provider 'regex_baseline' does not accept image/png; nothing was sent",
+    "expected": "extract",
+    "id": "reg-doc33_sales_invoice_ocr_noise_img",
+    "reason": "provider_cannot_take_input",
+    "status": "failed"
+   },
+   {
+    "category": "ocr_noise_img",
+    "detail": "provider 'regex_baseline' does not accept image/png; nothing was sent",
+    "expected": "extract",
+    "id": "reg-doc34_purchase_invoice_ocr_noise_img",
+    "reason": "provider_cannot_take_input",
+    "status": "failed"
+   },
+   {
+    "category": "ocr_noise_img",
+    "detail": "provider 'regex_baseline' does not accept image/png; nothing was sent",
+    "expected": "extract",
+    "id": "reg-doc35_purchase_receipt_ocr_noise_img",
+    "reason": "provider_cannot_take_input",
+    "status": "failed"
+   },
+   {
+    "category": "clean_img",
+    "detail": "provider 'regex_baseline' does not accept image/png; nothing was sent",
+    "expected": "extract",
+    "id": "reg-doc36_sales_invoice_clean_img",
+    "reason": "provider_cannot_take_input",
+    "status": "failed"
+   },
+   {
+    "category": "clean_img",
+    "detail": "provider 'regex_baseline' does not accept image/png; nothing was sent",
+    "expected": "extract",
+    "id": "reg-doc37_purchase_invoice_clean_img",
+    "reason": "provider_cannot_take_input",
+    "status": "failed"
+   },
+   {
+    "category": "junk",
+    "detail": "doc_type 'takeaway_menu_-_mango_tree_thai_(syn)' not in vocabulary",
+    "expected": "extract",
+    "id": "reg-doc50_other_junk",
+    "reason": "schema_invalid",
+    "status": "failed"
+   },
+   {
+    "category": "junk",
+    "detail": "doc_type 'hi,_are_we_still_on_for_thursday?_thanks,_sam_(synthetic_message)' not in vocabulary",
+    "expected": "extract",
+    "id": "reg-doc51_other_junk",
+    "reason": "schema_invalid",
+    "status": "failed"
+   },
+   {
+    "category": "junk",
+    "detail": "doc_type 'holiday_booking_confirmation_-_costa_del_sol_(syn)' not in vocabulary",
+    "expected": "extract",
+    "id": "reg-doc52_other_junk",
+    "reason": "schema_invalid",
+    "status": "failed"
+   },
+   {
+    "category": "junk",
+    "detail": "doc_type 'gym_membership_reminder_(syn)_-_personal' not in vocabulary",
+    "expected": "extract",
+    "id": "reg-doc53_other_junk",
+    "reason": "schema_invalid",
+    "status": "failed"
+   }
+  ],
+  "field_errors": [
+   {
+    "category": "british_text_date",
+    "field": "date",
+    "id": "reg-doc09_sales_invoice_british_text_date",
+    "outcome": "missed",
+    "predicted": null,
+    "truth": "2025-10-05"
+   },
+   {
+    "category": "british_text_date",
+    "field": "total",
+    "id": "reg-doc09_sales_invoice_british_text_date",
+    "outcome": "missed",
+    "predicted": null,
+    "truth": 3136.52
+   },
+   {
+    "category": "british_text_date",
+    "field": "date",
+    "id": "reg-doc10_purchase_invoice_british_text_date",
+    "outcome": "missed",
+    "predicted": null,
+    "truth": "2025-10-19"
+   },
+   {
+    "category": "british_text_date",
+    "field": "total",
+    "id": "reg-doc10_purchase_invoice_british_text_date",
+    "outcome": "missed",
+    "predicted": null,
+    "truth": 3198.91
+   },
+   {
+    "category": "british_text_date",
+    "field": "date",
+    "id": "reg-doc11_purchase_receipt_british_text_date",
+    "outcome": "missed",
+    "predicted": null,
+    "truth": "2026-03-02"
+   },
+   {
+    "category": "british_text_date",
+    "field": "total",
+    "id": "reg-doc11_purchase_receipt_british_text_date",
+    "outcome": "missed",
+    "predicted": null,
+    "truth": 281.17
+   },
+   {
+    "category": "british_text_date",
+    "field": "date",
+    "id": "reg-doc12_sales_invoice_british_text_date",
+    "outcome": "missed",
+    "predicted": null,
+    "truth": "2025-05-25"
+   },
+   {
+    "category": "british_text_date",
+    "field": "total",
+    "id": "reg-doc12_sales_invoice_british_text_date",
+    "outcome": "missed",
+    "predicted": null,
+    "truth": 1801.54
+   },
+   {
+    "category": "british_text_date",
+    "field": "date",
+    "id": "reg-doc13_purchase_invoice_british_text_date",
+    "outcome": "missed",
+    "predicted": null,
+    "truth": "2025-09-04"
+   },
+   {
+    "category": "british_text_date",
+    "field": "total",
+    "id": "reg-doc13_purchase_invoice_british_text_date",
+    "outcome": "missed",
+    "predicted": null,
+    "truth": 1485.54
+   },
+   {
+    "category": "british_text_date",
+    "field": "date",
+    "id": "reg-doc14_purchase_receipt_british_text_date",
+    "outcome": "missed",
+    "predicted": null,
+    "truth": "2026-01-30"
+   },
+   {
+    "category": "british_text_date",
+    "field": "total",
+    "id": "reg-doc14_purchase_receipt_british_text_date",
+    "outcome": "missed",
+    "predicted": null,
+    "truth": 1016.44
+   },
+   {
+    "category": "british_text_date",
+    "field": "date",
+    "id": "reg-doc15_sales_invoice_british_text_date",
+    "outcome": "missed",
+    "predicted": null,
+    "truth": "2025-10-15"
+   },
+   {
+    "category": "british_text_date",
+    "field": "total",
+    "id": "reg-doc15_sales_invoice_british_text_date",
+    "outcome": "missed",
+    "predicted": null,
+    "truth": 1188.79
+   },
+   {
+    "category": "numeric_date",
+    "field": "date",
+    "id": "reg-doc16_sales_invoice_numeric_date",
+    "outcome": "missed",
+    "predicted": null,
+    "truth": "2025-05-26"
+   },
+   {
+    "category": "numeric_date",
+    "field": "date",
+    "id": "reg-doc17_purchase_invoice_numeric_date",
+    "outcome": "missed",
+    "predicted": null,
+    "truth": "2025-06-08"
+   },
+   {
+    "category": "numeric_date",
+    "field": "date",
+    "id": "reg-doc18_purchase_receipt_numeric_date",
+    "outcome": "missed",
+    "predicted": null,
+    "truth": "2025-12-17"
+   },
+   {
+    "category": "numeric_date",
+    "field": "date",
+    "id": "reg-doc19_sales_invoice_numeric_date",
+    "outcome": "missed",
+    "predicted": null,
+    "truth": "2025-08-20"
+   },
+   {
+    "category": "numeric_date",
+    "field": "date",
+    "id": "reg-doc20_purchase_invoice_numeric_date",
+    "outcome": "missed",
+    "predicted": null,
+    "truth": "2025-12-28"
+   },
+   {
+    "category": "numeric_date",
+    "field": "date",
+    "id": "reg-doc21_purchase_receipt_numeric_date",
+    "outcome": "missed",
+    "predicted": null,
+    "truth": "2026-01-29"
+   },
+   {
+    "category": "numeric_date",
+    "field": "date",
+    "id": "reg-doc22_sales_invoice_numeric_date",
+    "outcome": "missed",
+    "predicted": null,
+    "truth": "2025-05-05"
+   },
+   {
+    "category": "ocr_noise",
+    "field": "total",
+    "id": "reg-doc25_purchase_receipt_ocr_noise",
+    "outcome": "missed",
+    "predicted": null,
+    "truth": 680.0
+   }
+  ],
+  "fields": {
+   "counterparty": {
+    "conditional": 1.0,
+    "conditional_ci95": [
+     0.9011,
+     1.0
+    ],
+    "correct": 35,
+    "counts": {
+     "correct_null": 0,
+     "correct_value": 35,
+     "hallucinated": 0,
+     "missed": 0,
+     "no_prediction": 18,
+     "wrong_value": 0
+    },
+    "end_to_end": 0.6604,
+    "end_to_end_ci95": [
+     0.5259,
+     0.7731
+    ],
+    "hallucination_rate_conditional": null,
+    "n_truth_null": 4,
+    "n_truth_value": 49
+   },
+   "counterparty_as_printed": {
+    "conditional": 1.0,
+    "conditional_ci95": [
+     0.9011,
+     1.0
+    ],
+    "correct": 35,
+    "counts": {
+     "correct_null": 0,
+     "correct_value": 35,
+     "hallucinated": 0,
+     "missed": 0,
+     "no_prediction": 18,
+     "wrong_value": 0
+    },
+    "end_to_end": 0.6604,
+    "end_to_end_ci95": [
+     0.5259,
+     0.7731
+    ],
+    "note": "truth = the string actually printed in the file where it differs from the label (OCR-damaged supplier names); secondary view, the label-based row is primary"
+   },
+   "date": {
+    "conditional": 0.6,
+    "conditional_ci95": [
+     0.4357,
+     0.7445
+    ],
+    "correct": 21,
+    "counts": {
+     "correct_null": 0,
+     "correct_value": 21,
+     "hallucinated": 0,
+     "missed": 14,
+     "no_prediction": 18,
+     "wrong_value": 0
+    },
+    "end_to_end": 0.3962,
+    "end_to_end_ci95": [
+     0.2759,
+     0.5306
+    ],
+    "hallucination_rate_conditional": null,
+    "n_truth_null": 4,
+    "n_truth_value": 49
+   },
+   "doc_type": {
+    "conditional": 1.0,
+    "conditional_ci95": [
+     0.9011,
+     1.0
+    ],
+    "correct": 35,
+    "counts": {
+     "correct_null": 0,
+     "correct_value": 35,
+     "hallucinated": 0,
+     "missed": 0,
+     "no_prediction": 18,
+     "wrong_value": 0
+    },
+    "end_to_end": 0.6604,
+    "end_to_end_ci95": [
+     0.5259,
+     0.7731
+    ],
+    "hallucination_rate_conditional": null,
+    "n_truth_null": 0,
+    "n_truth_value": 53
+   },
+   "total": {
+    "conditional": 0.7714,
+    "conditional_ci95": [
+     0.6098,
+     0.8793
+    ],
+    "correct": 27,
+    "counts": {
+     "correct_null": 0,
+     "correct_value": 27,
+     "hallucinated": 0,
+     "missed": 8,
+     "no_prediction": 18,
+     "wrong_value": 0
+    },
+    "end_to_end": 0.5094,
+    "end_to_end_ci95": [
+     0.3788,
+     0.6388
+    ],
+    "hallucination_rate_conditional": null,
+    "n_truth_null": 4,
+    "n_truth_value": 49
+   }
+  },
+  "issue_errors": [],
+  "issues": {
+   "accuracy_conditional": 1.0,
+   "accuracy_end_to_end": 0.6604,
+   "confusion": {
+    "none": {
+     "no_prediction": 14,
+     "none": 23,
+     "not_a_business_doc": 0,
+     "wrong_client": 0,
+     "wrong_year": 0
+    },
+    "not_a_business_doc": {
+     "no_prediction": 4,
+     "none": 0,
+     "not_a_business_doc": 0,
+     "wrong_client": 0,
+     "wrong_year": 0
+    },
+    "wrong_client": {
+     "no_prediction": 0,
+     "none": 0,
+     "not_a_business_doc": 0,
+     "wrong_client": 6,
+     "wrong_year": 0
+    },
+    "wrong_year": {
+     "no_prediction": 0,
+     "none": 0,
+     "not_a_business_doc": 0,
+     "wrong_client": 0,
+     "wrong_year": 6
+    }
+   },
+   "false_alarm": {
+    "count": 0,
+    "of": 23,
+    "rate": 0.0
+   },
+   "issue_missed_as_none": {
+    "count": 0,
+    "note": "a document with a real problem (wrong year/client/not a business doc) that the system called fine; processed documents only",
+    "of": 12,
+    "rate": 0.0
+   },
+   "per_class": {
+    "none": {
+     "precision": 1.0,
+     "predicted": 23,
+     "recall_conditional": 1.0,
+     "recall_end_to_end": 0.6216,
+     "tp": 23,
+     "truth": 37
+    },
+    "not_a_business_doc": {
+     "precision": null,
+     "predicted": 0,
+     "recall_conditional": null,
+     "recall_end_to_end": 0.0,
+     "tp": 0,
+     "truth": 4
+    },
+    "wrong_client": {
+     "precision": 1.0,
+     "predicted": 6,
+     "recall_conditional": 1.0,
+     "recall_end_to_end": 1.0,
+     "tp": 6,
+     "truth": 6
+    },
+    "wrong_year": {
+     "precision": 1.0,
+     "predicted": 6,
+     "recall_conditional": 1.0,
+     "recall_end_to_end": 1.0,
+     "tp": 6,
+     "truth": 6
+    }
+   }
+  },
+  "latency": {
+   "max_ms": 0.6,
+   "mean_ms": 0.0,
+   "n": 45,
+   "p50_ms": 0.0,
+   "p95_ms": 0.1
+  },
+  "processing_coverage": {
+   "ci95": [
+    0.5259,
+    0.7731
+   ],
+   "of": 53,
+   "processed": 35,
+   "rate": 0.6604
+  },
+  "reconciliation": {
+   "identity": "processed 35 + failed 18 + unsupported 0 = 53 vs manifest total 53",
+   "ok": true,
+   "problems": []
+  },
+  "review": {
+   "ambiguous_unclear": {
+    "auto_accepted": 0,
+    "docs": 1,
+    "rule": "documents flagged ambiguous in the manifest are 'unclear': auto-accepting one counts as a silent error even if the value matches"
+   },
+   "auto_accepted": 8,
+   "definition": "auto-accepted = processed, doc_type not 'other', date/total/counterparty all non-null, issue check says none, min confidence >= tau; everything else (incl. failures and refusals) goes to a person. silent error = auto-accepted but any field wrong or issue wrong",
+   "needs_review": 45,
+   "review_rate": 0.8491,
+   "silent_error_rate_of_all": 0.0,
+   "silent_error_rate_of_auto_accepted": 0.0,
+   "silent_errors": 0,
+   "tau": 0.6
+  },
+  "schema_version": 1,
+  "silent_error_ids": [],
+  "tokens_and_cost": {
+   "calls": 45,
+   "calls_with_usage": 0,
+   "complete": false,
+   "input_tokens": 0,
+   "note": "no prices supplied: cost not computed (nothing is invented)",
+   "output_tokens": 0,
+   "usd": null
+  }
+ }
+}
