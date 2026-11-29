@@ -1,0 +1,140 @@
+{
+  "synthetic": true,
+  "note": "Sept statement, payroll, stocktake, loan statement missing",
+  "present": [
+    {
+      "file": "bank_2025-04.csv",
+      "doc_type": "bank_statement",
+      "period": "2025-04"
+    },
+    {
+      "file": "bank_2025-05.csv",
+      "doc_type": "bank_statement",
+      "period": "2025-05"
+    },
+    {
+      "file": "bank_2025-06.csv",
+      "doc_type": "bank_statement",
+      "period": "2025-06"
+    },
+    {
+      "file": "bank_2025-07.csv",
+      "doc_type": "bank_statement",
+      "period": "2025-07"
+    },
+    {
+      "file": "bank_2025-08.csv",
+      "doc_type": "bank_statement",
+      "period": "2025-08"
+    },
+    {
+      "file": "bank_2025-10.csv",
+      "doc_type": "bank_statement",
+      "period": "2025-10"
+    },
+    {
+      "file": "bank_2025-11.csv",
+      "doc_type": "bank_statement",
+      "period": "2025-11"
+    },
+    {
+      "file": "bank_2025-12.csv",
+      "doc_type": "bank_statement",
+      "period": "2025-12"
+    },
+    {
+      "file": "bank_2026-01.csv",
+      "doc_type": "bank_statement",
+      "period": "2026-01"
+    },
+    {
+      "file": "bank_2026-02.csv",
+      "doc_type": "bank_statement",
+      "period": "2026-02"
+    },
+    {
+      "file": "bank_2026-03.csv",
+      "doc_type": "bank_statement",
+      "period": "2026-03"
+    },
+    {
+      "file": "sales_invoice_01.txt",
+      "doc_type": "sales_invoice",
+      "date": "2026-02-27",
+      "total": 1270.62,
+      "supplier_or_customer": "Calder & Webb (SYN)",
+      "flags": []
+    },
+    {
+      "file": "sales_invoice_02.txt",
+      "doc_type": "sales_invoice",
+      "date": "2025-12-25",
+      "total": 1557.12,
+      "supplier_or_customer": "Calder & Webb (SYN)",
+      "flags": []
+    },
+    {
+      "file": "sales_invoice_03.txt",
+      "doc_type": "sales_invoice",
+      "date": "2025-06-27",
+      "total": 1072.33,
+      "supplier_or_customer": "Meridian Estates (SYN)",
+      "flags": []
+    },
+    {
+      "file": "sales_invoice_04.txt",
+      "doc_type": "sales_invoice",
+      "date": "2025-05-06",
+      "total": 1272.36,
+      "supplier_or_customer": "Northgate Dental (SYN)",
+      "flags": []
+    },
+    {
+      "file": "purchase_invoice_01.txt",
+      "doc_type": "purchase_invoice",
+      "date": "2025-06-08",
+      "total": 815.03,
+      "supplier_or_customer": "Costa Meeting (SYN)",
+      "flags": []
+    },
+    {
+      "file": "purchase_invoice_02.txt",
+      "doc_type": "purchase_invoice",
+      "date": "2025-09-10",
+      "total": 2277.11,
+      "supplier_or_customer": "Toolstation (SYN)",
+      "flags": []
+    },
+    {
+      "file": "purchase_invoice_03.txt",
+      "doc_type": "purchase_invoice",
+      "date": "2025-05-18",
+      "total": 646.42,
+      "supplier_or_customer": "Costa Meeting (SYN)",
+      "flags": []
+    },
+    {
+      "file": "purchase_invoice_04.txt",
+      "doc_type": "purchase_invoice",
+      "date": "2025-08-20",
+      "total": 352.9,
+      "supplier_or_customer": "Adobe Subscription (SYN)",
+      "flags": []
+    },
+    {
+      "file": "prior_accounts.txt",
+      "doc_type": "prior_accounts"
+    },
+    {
+      "file": "loan_agreement.txt",
+      "doc_type": "loan_agreement"
+    }
+  ],
+  "expected_missing": [
+    "bank_statement:2025-09",
+    "payroll_summary",
+    "stock_valuation",
+    "loan_statement"
+  ],
+  "status": "incomplete"
+}

@@ -1,0 +1,13 @@
+{
+  "synthetic": true,
+  "id": "ltd02",
+  "name": "Oakfield Catering Ltd (SYNTHETIC)",
+  "client_type": "ltd_year_end",
+  "flags": {
+    "has_employees": true,
+    "holds_stock": true,
+    "has_loans": true
+  },
+  "first_period": "2025-04",
+  "months": 12
+}
