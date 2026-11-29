@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>{{product}}: staff</title>
+<link rel="stylesheet" href="/staff/static/app.css">
+<script src="/staff/static/app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <p class="brand">{{product}} <span class="tag">SYNTHETIC DATA</span></p>
+  <nav aria-label="Main"><a href="#/board" id="nav-board">Jobs</a></nav>
+  <p id="who" class="who"></p>
+</header>
+<p class="banner" role="note">This screen never sends a message: you send an approved chase yourself, from your own mailbox.</p>
+<div id="status" class="status" role="status" aria-live="polite"></div>
+<main id="main" tabindex="-1">
+  <noscript><p>This screen needs JavaScript. The client upload page works without it.</p></noscript>
+  <p id="boot">Loading…</p>
+</main>
+</body>
+</html>
