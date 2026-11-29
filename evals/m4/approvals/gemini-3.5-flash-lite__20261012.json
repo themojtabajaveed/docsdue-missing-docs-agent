@@ -1,0 +1,20 @@
+{
+ "decision": "approved",
+ "decided_on": "2026-10-12",
+ "decided_by": "the reviewer, relayed by the founder in the build session",
+ "provider": "gemini",
+ "model_id": "gemini-3.5-flash-lite",
+ "key_env": "GEMINI_API_KEY",
+ "supports_pdf": true,
+ "supports_images": true,
+ "purpose": "synthetic",
+ "prompt_version": "v3",
+ "schema_version": 3,
+ "eval_run_id": "dev_v1__v3__gemini-gemini-3.5-flash-lite__20261012T130040Z",
+ "eval_report": "evals/m4/runs/dev_v1__v3__gemini-gemini-3.5-flash-lite__20261012T130040Z/report.json",
+ "eval_report_sha256": "1742ef0ab1fdd722b7c06414115547d80ef0f631fc1a2b90cf7c213ef211a9c5",
+ "approve_config_command": "python -m extraction.ops approve-config --provider gemini --model gemini-3.5-flash-lite --key-env GEMINI_API_KEY --pdf --images --eval-report evals/m4/runs/dev_v1__v3__gemini-gemini-3.5-flash-lite__20261012T130040Z/report.json --approved-by 'Reviewer approval relayed by the founder on 12 Oct 2026, naming run dev_v1__v3__gemini-gemini-3.5-flash-lite__20261012T130040Z'",
+ "executed_against": "a disposable PostgreSQL 16 database built from migrations 0001-0007 in the build container (no deployed database exists yet). The command passed every check of extraction.ops.check_report without --allow-test-endpoint; see the transcript beside this file.",
+ "where_this_applies": "This file is the durable record of the decision. A database row does not outlive its database: on any database created later (staging, demo, pilot), the operator runs the same command against the same report, and the database records the config with this run id and report hash.",
+ "limits": "Synthetic data only (purpose 'synthetic'). Free-tier Gemini may use inputs to improve Google products (brief section 6, R17), so no real client document may go through this config. Approval says the eval gate was met on dev_v1; it is not a claim about real-document accuracy (R39)."
+}

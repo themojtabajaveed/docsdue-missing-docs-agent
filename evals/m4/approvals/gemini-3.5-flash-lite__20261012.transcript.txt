@@ -1,0 +1,47 @@
+applying 0001_identity
+applying 0002_audit
+applying 0003_clients_jobs
+applying 0004_storage_objects
+applying 0005_intake
+applying 0006_links_previews
+applying 0007_extraction
+$ python -m extraction.ops list-configs
+[]
+
+exit status: 0
+
+$ python -m extraction.ops approve-config --provider gemini --model gemini-3.5-flash-lite --key-env GEMINI_API_KEY --pdf --images --eval-report evals/m4/runs/dev_v1__v3__gemini-gemini-3.5-flash-lite__20261012T130040Z/report.json --approved-by 'Reviewer approval relayed by the founder on 12 Oct 2026, naming run dev_v1__v3__gemini-gemini-3.5-flash-lite__20261012T130040Z'
+{
+ "config_id": "ba7dc537-18fd-4ce4-9b94-fbc7677f47a8",
+ "provider": "gemini",
+ "model_id": "gemini-3.5-flash-lite",
+ "eval_run_id": "dev_v1__v3__gemini-gemini-3.5-flash-lite__20261012T130040Z",
+ "eval_report_sha256": "1742ef0ab1fdd722b7c06414115547d80ef0f631fc1a2b90cf7c213ef211a9c5",
+ "test_endpoint": false,
+ "purpose": "synthetic",
+ "prompt_version": "v3"
+}
+
+exit status: 0
+
+$ python -m extraction.ops list-configs
+[
+ {
+  "id": "ba7dc537-18fd-4ce4-9b94-fbc7677f47a8",
+  "provider": "gemini",
+  "model_id": "gemini-3.5-flash-lite",
+  "key_env": "GEMINI_API_KEY",
+  "prompt_version": "v3",
+  "schema_version": 3,
+  "purpose": "synthetic",
+  "status": "approved",
+  "eval_run_id": "dev_v1__v3__gemini-gemini-3.5-flash-lite__20261012T130040Z",
+  "test_endpoint": false,
+  "approved_by": "Reviewer approval relayed by the founder on 12 Oct 2026, naming run dev_v1__v3__gemini-gemini-3.5-flash-lite__20261012T130040Z",
+  "created_at": "2026-10-12 14:30:19.575223+00:00",
+  "retired_at": null
+ }
+]
+
+exit status: 0
+
