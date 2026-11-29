@@ -1,0 +1,39 @@
+{
+ "code": {
+  "commit": "f59525c011001e0f42681341df15ad821916658c",
+  "dirty": false
+ },
+ "created_utc": "2026-10-12T14:38:20+00:00",
+ "dataset": {
+  "client": "Marlowe Dev Trading (SYNTHETIC)",
+  "content_sha256": "d536dfea97925c0817495ba4bf50491badf2257be7eee89fb135df5389a85d7c",
+  "label_provenance": "generator_by_construction: labels are the values the generator wrote into each file. Not independently reviewed; see docs/EVAL_LABELLING.md",
+  "manifest_path": "data/eval/manifests/dev_v1.json",
+  "manifest_version": 2,
+  "name": "dev_v1",
+  "period": [
+   "2025-04-06",
+   "2026-04-05"
+  ],
+  "samples": 126,
+  "split": "dev",
+  "synthetic": true
+ },
+ "evidence_kind": "offline_baseline_not_ai",
+ "final": false,
+ "model_ids": null,
+ "prices": null,
+ "prompt": {
+  "system_sha256": "9dbd44ffa056d09378ef7172694e7009638dc1a4f5a046db527ddba1ba861e99",
+  "version": "v2"
+ },
+ "provider_name": "regex_baseline",
+ "provider_spec": "regex_baseline",
+ "python": "3.12.3",
+ "repeat_reason": null,
+ "run_id": "dev_v1__regex_baseline",
+ "threshold": {
+  "auto_accept_min_confidence": 0.6,
+  "source": "provisional_default_unset"
+ }
+}
