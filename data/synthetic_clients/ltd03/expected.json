@@ -1,0 +1,140 @@
+{
+  "synthetic": true,
+  "note": "Van purchase invoice, DLA record, dividend vouchers missing",
+  "present": [
+    {
+      "file": "bank_2025-04.csv",
+      "doc_type": "bank_statement",
+      "period": "2025-04"
+    },
+    {
+      "file": "bank_2025-05.csv",
+      "doc_type": "bank_statement",
+      "period": "2025-05"
+    },
+    {
+      "file": "bank_2025-06.csv",
+      "doc_type": "bank_statement",
+      "period": "2025-06"
+    },
+    {
+      "file": "bank_2025-07.csv",
+      "doc_type": "bank_statement",
+      "period": "2025-07"
+    },
+    {
+      "file": "bank_2025-08.csv",
+      "doc_type": "bank_statement",
+      "period": "2025-08"
+    },
+    {
+      "file": "bank_2025-09.csv",
+      "doc_type": "bank_statement",
+      "period": "2025-09"
+    },
+    {
+      "file": "bank_2025-10.csv",
+      "doc_type": "bank_statement",
+      "period": "2025-10"
+    },
+    {
+      "file": "bank_2025-11.csv",
+      "doc_type": "bank_statement",
+      "period": "2025-11"
+    },
+    {
+      "file": "bank_2025-12.csv",
+      "doc_type": "bank_statement",
+      "period": "2025-12"
+    },
+    {
+      "file": "bank_2026-01.csv",
+      "doc_type": "bank_statement",
+      "period": "2026-01"
+    },
+    {
+      "file": "bank_2026-02.csv",
+      "doc_type": "bank_statement",
+      "period": "2026-02"
+    },
+    {
+      "file": "bank_2026-03.csv",
+      "doc_type": "bank_statement",
+      "period": "2026-03"
+    },
+    {
+      "file": "sales_invoice_01.txt",
+      "doc_type": "sales_invoice",
+      "date": "2026-02-13",
+      "total": 1948.18,
+      "supplier_or_customer": "Meridian Estates (SYN)",
+      "flags": []
+    },
+    {
+      "file": "sales_invoice_02.txt",
+      "doc_type": "sales_invoice",
+      "date": "2025-08-19",
+      "total": 1970.5,
+      "supplier_or_customer": "Calder & Webb (SYN)",
+      "flags": []
+    },
+    {
+      "file": "sales_invoice_03.txt",
+      "doc_type": "sales_invoice",
+      "date": "2025-05-23",
+      "total": 165.98,
+      "supplier_or_customer": "Northgate Dental (SYN)",
+      "flags": []
+    },
+    {
+      "file": "sales_invoice_04.txt",
+      "doc_type": "sales_invoice",
+      "date": "2025-05-03",
+      "total": 1326.32,
+      "supplier_or_customer": "Meridian Estates (SYN)",
+      "flags": []
+    },
+    {
+      "file": "purchase_invoice_01.txt",
+      "doc_type": "purchase_invoice",
+      "date": "2025-11-06",
+      "total": 134.26,
+      "supplier_or_customer": "Shell Fuel (SYN)",
+      "flags": []
+    },
+    {
+      "file": "purchase_invoice_02.txt",
+      "doc_type": "purchase_invoice",
+      "date": "2025-06-21",
+      "total": 1852.04,
+      "supplier_or_customer": "Costa Meeting (SYN)",
+      "flags": []
+    },
+    {
+      "file": "purchase_invoice_03.txt",
+      "doc_type": "purchase_invoice",
+      "date": "2025-10-15",
+      "total": 936.24,
+      "supplier_or_customer": "Shell Fuel (SYN)",
+      "flags": []
+    },
+    {
+      "file": "purchase_invoice_04.txt",
+      "doc_type": "purchase_invoice",
+      "date": "2025-10-22",
+      "total": 939.01,
+      "supplier_or_customer": "Costa Meeting (SYN)",
+      "flags": []
+    },
+    {
+      "file": "prior_accounts.txt",
+      "doc_type": "prior_accounts"
+    }
+  ],
+  "expected_missing": [
+    "asset_invoice",
+    "directors_loan_record",
+    "dividend_voucher"
+  ],
+  "status": "incomplete"
+}

@@ -1,0 +1,13 @@
+{
+  "synthetic": true,
+  "id": "ltd03",
+  "name": "Kestrel Logistics Ltd (SYNTHETIC)",
+  "client_type": "ltd_year_end",
+  "flags": {
+    "bought_assets": true,
+    "directors_loan_account": true,
+    "paid_dividends": true
+  },
+  "first_period": "2025-04",
+  "months": 12
+}
