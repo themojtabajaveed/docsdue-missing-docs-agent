@@ -1,0 +1,5 @@
+*** SYNTHETIC ***
+PURCHASE INVOICE
+Date: 2026-02-01
+Supplier: Screwfix Direct (SYN)
+Total GBP: 1205.15

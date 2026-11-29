@@ -1,0 +1,37 @@
+[
+  {
+    "file": "sales_invoice_01.txt",
+    "doc_type": "sales_invoice",
+    "date": "2026-01-07",
+    "total": 676.26,
+    "counterparty": "Meridian Estates (SYN)"
+  },
+  {
+    "file": "purchase_invoice_02.txt",
+    "doc_type": "purchase_invoice",
+    "date": "2026-02-01",
+    "total": 1205.15,
+    "counterparty": "Screwfix Direct (SYN)"
+  },
+  {
+    "file": "sales_invoice_03.txt",
+    "doc_type": "sales_invoice",
+    "date": "2026-01-29",
+    "total": 1433.49,
+    "counterparty": "Foxley Homes (SYN)"
+  },
+  {
+    "file": "purchase_invoice_04.txt",
+    "doc_type": "purchase_invoice",
+    "date": "2026-02-19",
+    "total": 2464.38,
+    "counterparty": "Toolstation (SYN)"
+  },
+  {
+    "file": "sales_invoice_05.txt",
+    "doc_type": "sales_invoice",
+    "date": "2026-01-08",
+    "total": 1637.79,
+    "counterparty": "Calder & Webb (SYN)"
+  }
+]
